@@ -1,12 +1,11 @@
 # Meadow example calculations: percolation-feature analysis
 
-This is a minimal Zenodo-ready example package for the meadow-site image analysis used in the percolation-column manuscript.
+This is an example package for the image analysis used in the percolation-column manuscript.
 
 ## Files
 
 - `meadow_example_calculations.ipynb` - Jupyter Notebook with the meadow-only analysis.
 - `requirements.txt` - Python packages needed to run the notebook.
-- `PUT_MEADOW_IMAGE_HERE.txt` - placeholder reminding where to put the input image.
 
 ## Input image
 
