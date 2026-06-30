@@ -1,0 +1,2 @@
+image_file,analysis_radius_m,circle_center_x_px,circle_center_y_px,circle_radius_px,scale_m_per_px,mapped_features_n,area_min_cm2,area_max_cm2,area_mean_cm2,area_median_cm2,area_sd_cm2,relative_surface_coverage_percent,total_black_area_whole_image_cm2,mean_nearest_neighbour_distance_m
+meadow_3m_areas.jpg,3.0,2384.8568195180437,2580.435793583393,2003.934015572189,0.0014970552806068324,92,28.238798866229303,234.6285597861544,110.99319334217215,109.8735805092771,43.604051644345056,3.6115346978587213,10211.373787479833,0.3821783056885221
