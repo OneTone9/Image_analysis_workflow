@@ -61,3 +61,18 @@ The figure style follows the original analysis notebook:
 3. Run all cells.
 4. Check the generated `meadow_example_calculations/` folder.
 
+
+## Three-site analysis (Glacies revision)
+
+The original meadow notebook remains unchanged. From the repository directory, run:
+
+```bash
+python -m pip install -r requirements.txt
+python all_sites_analysis.py
+````
+
+This processes the three annotated JPEGs in `Data samples/` using the original RGB thresholds, 3 x 3 morphological opening, five-pixel minimum component size, and centroid inclusion within a nominal 3 m radius. The script exports feature coordinates and areas, descriptive summaries, nearest-neighbour distances, KDE figures, and Ripley's L curves to `results/`. The KDE is a descriptive, uncorrected intensity estimate using a Gaussian bandwidth factor of 0.15. Image coordinates retain positive y downward. Review the detection-check images before using the statistics.
+
+The new L estimator uses translation edge correction for a circular window and n(n-1) normalization. It compares the observations with 999 uniform simulations conditioned on the number of mapped features, using seed 20261221 and radii 0.05–1.00 m at 0.05 m increments. The 95% pointwise envelope is not a simultaneous significance band; the separate global Monte Carlo p-value uses the mean squared deviation from L(r)=r over the entire radius grid. The historical uncorrected curve is also exported. These are exploratory within-plot analyses, not tests of causal site differences. The slope is excluded because its features are linear rather than discrete funnels.
+
+This repository contains the annotated images and spatial-analysis code, not original meteorological time series, snow-pit records or individual field measurement logs. The associated manuscript reports the available field summaries. The revision branch should be checked against the manuscript before publication.
