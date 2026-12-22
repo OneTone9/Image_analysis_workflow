@@ -7,6 +7,11 @@
 - Artifact ZIP SHA-256: a8c5e0d47e35dae7be64e62575fcb048bbd9198d27e834f3a7a05c0d7428f7a9
 - CSVs in this directory are exact copies from the artifact. The original output includes detection checks, area histograms, KDE maps and the combined Ripley plot. Actions artifacts may expire; the CSVs here remain versioned and figures can be regenerated.
 
+## Subsequent verification
+- Actions run [51084150433](https://github.com/OneTone9/Image_analysis_workflow/actions/runs/51084150433), on commit `e15dd087f189aa5b489efa4484facb3ec1c70e34` (22 December 2026), completed successfully.
+- Artifact [17558705371](https://github.com/OneTone9/Image_analysis_workflow/actions/runs/51084150433/artifacts/17558705371), ZIP SHA-256 `c723ab90fe6c231d25f07460648a0aa4110dee16374d069431df6717ee79f950`.
+- All 13 CSV files matched the original archived numerical values. Twelve CSVs and all ten PNGs matched byte for byte; the field Ripley L CSV differed only in numeric text serialization. Parsed numeric values were identical.
+
 ## Reproduce
 From the repository root, using Python 3.11 (CI used 3.11.18):
 ```bash
@@ -20,4 +25,4 @@ On Windows activate with `.venv\\Scripts\\activate`. The inputs are the three ma
 ## Interpretation and limitations
 Each circular plot has nominal area π × 3² = 28.27 m². Components are included by centroid; area is the entire included component, not a clipped border area. KDE is descriptive and uncorrected; intensity has units features/m². Ripley L uses translation correction and conditional uniform simulations (n fixed, seed 20261221, 999 draws, radii 0.05–1.00 m). Pointwise 95% envelopes are not simultaneous. The separate global p-value compares mean squared departure from L(r)=r over the radius grid. It is an exploratory within-plot test, not a test of replicated site effects. Finite feature extent, annotation subjectivity, scale distortion and non-overlap can affect apparent pattern. The slope is not included in point-pattern inference.
 
-The raw meteorological time series, snow-pit logs, column sampling sheets and paired ruler measurements are not included; only reported manuscript summaries are available for those quantities. Do not treat reconstructed summaries as raw observations. No license has been selected or modified.
+Recovered meteorological observations and four snow-pit profiles (23 December 2024) are archived separately in [`../observational_data/`](../observational_data/). See the data README for source reconciliation, corrections, gaps, and limitations; the original Pushkino snow-depth series, individual column sampling records and paired ruler measurements are not included. Do not treat reported manuscript summaries as raw observations. No license has been selected or modified.
