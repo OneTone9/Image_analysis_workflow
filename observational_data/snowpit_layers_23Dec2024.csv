@@ -1,0 +1,22 @@
+﻿measurement_date,site,layer_from_surface,top_cm_above_ground,bottom_cm_above_ground,density_kg_m3,layer_description_EN,snow_temperature_C,column_temperature_C,original_top_cm,original_thickness_cm,original_SWE_mm,original_description,source_sheet,source_row,correction_note,thickness_cm,layer_SWE_mm
+2024-12-23,Slope,1,21,20.7,300,Surface crust,-1.8,0,21,0.3000000000000007,0.9000000000000021,Корка ,24 dec,3,Date confirmed by author,0.3,0.9
+2024-12-23,Slope,2,20.7,15,168,Fine-grained settled snow,-1.6,0,20.7,5.699999999999999,9.575999999999999,Мелкозерничтый осевший уплотненный,24 dec,4,Date confirmed by author,5.7,9.576
+2024-12-23,Slope,3,15,7,218,Denser settled fine-grained snow,-1.1,0,15,8,17.44,Боле плотный осевший мелкозернистый снег,24 dec,5,Date confirmed by author,8,17.44
+2024-12-23,Slope,4,7,6,310,Partly decomposed crust,-0.8,0,7,1,3.1,Корка разрушенная,24 dec,6,Date confirmed by author,1,3.1
+2024-12-23,Slope,5,6,0,240,Moist faceted snow,0,0,6,6,14.4,Липкий среднезернистый с огранкой,24 dec,7,Date confirmed by author,6,14.4
+2024-12-23,Field,1,20,19.7,300,Surface crust,-1.2,0,20,0.3000000000000007,0.9000000000000021,Корка ,24 dec,13,Date confirmed by author,0.3,0.9
+2024-12-23,Field,2,19.7,13,180,Fine-grained settled snow,-1.4,0,19.7,6.699999999999999,12.059999999999997,Мелкозерничтый осевший уплотненный,24 dec,14,Date confirmed by author,6.7,12.06
+2024-12-23,Field,3,13,7,226,Denser settled fine-grained snow,-1,0,13,6,13.56,Более плотный осевший мелкозернистый снег,24 dec,15,Date confirmed by author,6,13.56
+2024-12-23,Field,4,7,6,310,Partly decomposed crust,-0.6,0,7,1,3.1,Корка разрушенная,24 dec,16,Date confirmed by author,1,3.1
+2024-12-23,Field,5,6,0,240,Moist faceted snow,0,0,6,6,14.4,Липкий среднезернистый с огранкой,24 dec,17,Date confirmed by author,6,14.4
+2024-12-23,Forest,1,21,20.7,300,Surface crust,-2,0,21,0.3000000000000007,0.9000000000000021,Корка ,24 dec,22,Date confirmed by author,0.3,0.9
+2024-12-23,Forest,2,20.7,14,170,Fine-grained settled snow,-1.8,0,20.7,6.699999999999999,11.389999999999997,Мелкозерничтый осевший уплотненный,24 dec,23,Date confirmed by author,6.7,11.39
+2024-12-23,Forest,3,14,6,220,Denser settled fine-grained snow,-1,0,14,8,17.6,Более плотный осевший мелкозернистый снег,24 dec,24,Date confirmed by author,8,17.6
+2024-12-23,Forest,4,6,5,310,Partly decomposed crust,-0.8,-0.5,6,1,3.1,Корка разрушенная,24 dec,25,Date confirmed by author,1,3.1
+2024-12-23,Forest,5,5,0,240,Moist faceted snow,-1,-1,6,6,14.4,Липкий среднезернистый с огранкой,24 dec,26,Date confirmed by author; basal top corrected 6 to 5 cm,5,12.0
+2024-12-23,Meadow,1,24,23.7,300,Surface crust,-1.9,0,24,0.3000000000000007,0.9000000000000021,Crust,24 dec,31,Date confirmed by author,0.3,0.9
+2024-12-23,Meadow,2,23.7,17,168,Fine-grained settled snow,-1.7,0,23.7,6.699999999999999,11.255999999999998,"Fine-grained, settled, compacted snow",24 dec,32,Date confirmed by author,6.7,11.256
+2024-12-23,Meadow,3,17,10,218,Denser settled fine-grained snow,-1.2,0,17,7,15.26,"Denser, settled fine-grained snow",24 dec,33,Date confirmed by author,7,15.26
+2024-12-23,Meadow,4,10,9,310,Partly decomposed crust,-1,0,10,1,3.1,Disintegrated crust,24 dec,34,Date confirmed by author,1,3.1
+2024-12-23,Meadow,5,9,3,240,Moist faceted snow,-0.9,0,9,6,14.4,"Wet, medium-grained faceted snow",24 dec,35,Date confirmed by author,6,14.4
+2024-12-23,Meadow,6,3,0,300,Patchy basal crust,0,0,3,3,9,Early-season crust (patchy),24 dec,36,Date confirmed by author,3,9.0

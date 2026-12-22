@@ -1,0 +1,1961 @@
+﻿station,local_timestamp,air_temperature_C,wind_speed_m_s,wind_direction_original_RU,precipitation_mm,accumulation_hours,precipitation_status,precipitation_original_token,snow_depth_candidate_cm,column_mapping_status,source_sheet,source_row
+Sergiev Posad,2024-11-01 00:00:00,-0.3,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,2
+Sergiev Posad,2024-11-01 01:00:00,-0.3,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,3
+Sergiev Posad,2024-11-01 02:00:00,0,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,4
+Sergiev Posad,2024-11-01 03:00:00,0.4,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,5
+Sergiev Posad,2024-11-01 04:00:00,0.2,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,6
+Sergiev Posad,2024-11-01 05:00:00,0.1,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,7
+Sergiev Posad,2024-11-01 06:00:00,0.1,1,Ветер дующий с юго-юго-запада,0,12,none,Осадков нет,,aligned,SP,8
+Sergiev Posad,2024-11-01 07:00:00,0.2,1,Ветер дующий с юга,,,missing,,,aligned,SP,9
+Sergiev Posad,2024-11-01 08:00:00,0.3,1,Ветер дующий с юга,,,missing,,,aligned,SP,10
+Sergiev Posad,2024-11-01 09:00:00,0.4,1,Ветер дующий с юго-юго-запада,0,12,none,Осадков нет,,aligned,SP,11
+Sergiev Posad,2024-11-01 10:00:00,0.6,1,Ветер дующий с юга,,,missing,,,aligned,SP,12
+Sergiev Posad,2024-11-01 11:00:00,1.1,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,13
+Sergiev Posad,2024-11-01 12:00:00,1.9,1,Ветер дующий с юга,,,missing,,,aligned,SP,14
+Sergiev Posad,2024-11-01 13:00:00,2.1,1,Ветер дующий с юго-востока,,,missing,,,aligned,SP,15
+Sergiev Posad,2024-11-01 14:00:00,2.2,1,Ветер дующий с востока,,,missing,,,aligned,SP,16
+Sergiev Posad,2024-11-01 15:00:00,2.5,2,Ветер дующий с востока,,,missing,,,aligned,SP,17
+Sergiev Posad,2024-11-01 16:00:00,2.7,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,18
+Sergiev Posad,2024-11-01 17:00:00,3.1,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,19
+Sergiev Posad,2024-11-01 18:00:00,5.1,2,Ветер дующий с юга,2,12,measured,2,,aligned,SP,20
+Sergiev Posad,2024-11-01 19:00:00,7.4,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,21
+Sergiev Posad,2024-11-01 20:00:00,3.9,1,Ветер дующий с северо-северо-востока,,,missing,,,aligned,SP,22
+Sergiev Posad,2024-11-01 21:00:00,3.8,1,Ветер дующий с западо-северо-запада,3,12,measured,3,,aligned,SP,23
+Sergiev Posad,2024-11-01 22:00:00,2.9,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,24
+Sergiev Posad,2024-11-01 23:00:00,1.3,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,25
+Sergiev Posad,2024-11-02 00:00:00,1,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,26
+Sergiev Posad,2024-11-02 01:00:00,0.5,1,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,27
+Sergiev Posad,2024-11-02 02:00:00,0.2,1,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,28
+Sergiev Posad,2024-11-02 03:00:00,0.2,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,29
+Sergiev Posad,2024-11-02 04:00:00,0,1,Ветер дующий с северо-северо-запада,,,missing,,,aligned,SP,30
+Sergiev Posad,2024-11-02 05:00:00,-0.2,1,Ветер дующий с северо-северо-востока,,,missing,,,aligned,SP,31
+Sergiev Posad,2024-11-02 06:00:00,-0.5,1,Ветер дующий с востока,2,12,measured,2,,aligned,SP,32
+Sergiev Posad,2024-11-02 07:00:00,-0.7,1,Ветер дующий с севера,,,missing,,,aligned,SP,33
+Sergiev Posad,2024-11-02 08:00:00,-1.4,1,Ветер дующий с северо-северо-запада,,,missing,,,aligned,SP,34
+Sergiev Posad,2024-11-02 09:00:00,-1.9,1,Ветер дующий с севера,0,12,none,Осадков нет,,aligned,SP,35
+Sergiev Posad,2024-11-02 10:00:00,-1.6,3,Ветер дующий с северо-северо-запада,,,missing,,,aligned,SP,36
+Sergiev Posad,2024-11-02 11:00:00,-1.8,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,37
+Sergiev Posad,2024-11-02 12:00:00,-1.6,4,Ветер дующий с северо-запада,,,missing,,,aligned,SP,38
+Sergiev Posad,2024-11-02 13:00:00,-1,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,39
+Sergiev Posad,2024-11-02 14:00:00,-0.9,4,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,40
+Sergiev Posad,2024-11-02 15:00:00,-0.6,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,41
+Sergiev Posad,2024-11-02 23:00:00,-2.5,4,Ветер дующий с запада,,,missing,,,aligned,SP,42
+Sergiev Posad,2024-11-03 00:00:00,-2.3,4,Ветер дующий с запада,,,missing,,,aligned,SP,43
+Sergiev Posad,2024-11-03 01:00:00,-1.9,5,Ветер дующий с запада,,,missing,,,aligned,SP,44
+Sergiev Posad,2024-11-03 02:00:00,-1.7,3,Ветер дующий с запада,,,missing,,,aligned,SP,45
+Sergiev Posad,2024-11-03 11:00:00,-0.1,4,Ветер дующий с запада,,,missing,,,aligned,SP,46
+Sergiev Posad,2024-11-03 12:00:00,-0.1,4,Ветер дующий с запада,,,missing,,,aligned,SP,47
+Sergiev Posad,2024-11-03 13:00:00,0,4,Ветер дующий с запада,,,missing,,,aligned,SP,48
+Sergiev Posad,2024-11-03 14:00:00,0.1,4,Ветер дующий с запада,,,missing,,,aligned,SP,49
+Sergiev Posad,2024-11-03 15:00:00,-0.1,3,Ветер дующий с запада,,,missing,,,aligned,SP,50
+Sergiev Posad,2024-11-04 00:00:00,-1.4,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,51
+Sergiev Posad,2024-11-04 01:00:00,-1.5,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,52
+Sergiev Posad,2024-11-04 02:00:00,-1.7,1,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,53
+Sergiev Posad,2024-11-04 03:00:00,-1.8,2,Ветер дующий с востока,,,missing,,,aligned,SP,54
+Sergiev Posad,2024-11-04 04:00:00,-1.9,2,Ветер дующий с востока,,,missing,,,aligned,SP,55
+Sergiev Posad,2024-11-04 05:00:00,-2,3,Ветер дующий с востока,,,missing,,,aligned,SP,56
+Sergiev Posad,2024-11-04 06:00:00,-2,2,Ветер дующий с востока,0,12,none,Осадков нет,,aligned,SP,57
+Sergiev Posad,2024-11-04 07:00:00,-2.1,2,Ветер дующий с востоко-северо-востока,,,missing,,,aligned,SP,58
+Sergiev Posad,2024-11-04 08:00:00,-2.1,1,Ветер дующий с северо-востока,,,missing,,,aligned,SP,59
+Sergiev Posad,2024-11-04 09:00:00,-2,2,Ветер дующий с северо-востока,0,12,none,Осадков нет,,aligned,SP,60
+Sergiev Posad,2024-11-04 10:00:00,-1.5,2,Ветер дующий с северо-северо-востока,,,missing,,,aligned,SP,61
+Sergiev Posad,2024-11-04 11:00:00,-1.4,2,Ветер дующий с северо-северо-востока,,,missing,,,aligned,SP,62
+Sergiev Posad,2024-11-04 12:00:00,-1,1,Ветер дующий с северо-северо-востока,,,missing,,,aligned,SP,63
+Sergiev Posad,2024-11-04 13:00:00,-1.4,2,Ветер дующий с севера,,,missing,,,aligned,SP,64
+Sergiev Posad,2024-11-04 14:00:00,-1.3,2,Ветер дующий с северо-северо-востока,,,missing,,,aligned,SP,65
+Sergiev Posad,2024-11-04 15:00:00,-1.3,1,Ветер дующий с северо-северо-запада,,,missing,,,aligned,SP,66
+Sergiev Posad,2024-11-04 16:00:00,-1.8,1,Ветер дующий с севера,,,missing,,,aligned,SP,67
+Sergiev Posad,2024-11-04 17:00:00,-2.4,1,Ветер дующий с северо-запада,,,missing,,,aligned,SP,68
+Sergiev Posad,2024-11-04 18:00:00,-2.1,2,Ветер дующий с северо-запада,0,12,none,Осадков нет,,aligned,SP,69
+Sergiev Posad,2024-11-04 19:00:00,-2.9,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,70
+Sergiev Posad,2024-11-04 20:00:00,-2.5,2,Ветер дующий с северо-северо-запада,,,missing,,,aligned,SP,71
+Sergiev Posad,2024-11-04 21:00:00,-2.8,2,Ветер дующий с западо-северо-запада,0,12,none,Осадков нет,,aligned,SP,72
+Sergiev Posad,2024-11-04 22:00:00,-2.6,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,73
+Sergiev Posad,2024-11-04 23:00:00,-2.9,1,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,74
+Sergiev Posad,2024-11-05 00:00:00,-2.9,2,Ветер дующий с запада,,,missing,,,aligned,SP,75
+Sergiev Posad,2024-11-05 01:00:00,-2.8,2,Ветер дующий с запада,,,missing,,,aligned,SP,76
+Sergiev Posad,2024-11-05 02:00:00,-2.1,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,77
+Sergiev Posad,2024-11-05 03:00:00,-2.1,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,78
+Sergiev Posad,2024-11-05 04:00:00,-2.2,1,Ветер дующий с северо-запада,,,missing,,,aligned,SP,79
+Sergiev Posad,2024-11-05 05:00:00,-2.2,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,80
+Sergiev Posad,2024-11-05 06:00:00,-2.4,2,Ветер дующий с северо-запада,0,12,none,Осадков нет,,aligned,SP,81
+Sergiev Posad,2024-11-05 07:00:00,-2.3,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,82
+Sergiev Posad,2024-11-05 08:00:00,-2.4,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,83
+Sergiev Posad,2024-11-05 09:00:00,-2,2,Ветер дующий с западо-северо-запада,0,12,none,Осадков нет,,aligned,SP,84
+Sergiev Posad,2024-11-05 10:00:00,-1.7,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,85
+Sergiev Posad,2024-11-05 11:00:00,-1.5,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,86
+Sergiev Posad,2024-11-05 12:00:00,-1.3,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,87
+Sergiev Posad,2024-11-05 13:00:00,-1.2,4,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,88
+Sergiev Posad,2024-11-05 14:00:00,-1.3,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,89
+Sergiev Posad,2024-11-05 15:00:00,-1.2,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,90
+Sergiev Posad,2024-11-05 16:00:00,-1.3,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,91
+Sergiev Posad,2024-11-05 17:00:00,-1.6,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,92
+Sergiev Posad,2024-11-05 18:00:00,-1.9,2,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,SP,93
+Sergiev Posad,2024-11-05 19:00:00,-2.4,1,Ветер дующий с запада,,,missing,,,aligned,SP,94
+Sergiev Posad,2024-11-05 20:00:00,-2.5,1,Ветер дующий с запада,,,missing,,,aligned,SP,95
+Sergiev Posad,2024-11-05 21:00:00,-2.4,1,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,SP,96
+Sergiev Posad,2024-11-05 22:00:00,-2.5,2,Ветер дующий с запада,,,missing,,,aligned,SP,97
+Sergiev Posad,2024-11-05 23:00:00,-2.7,1,Ветер дующий с запада,,,missing,,,aligned,SP,98
+Sergiev Posad,2024-11-06 00:00:00,-2.7,0,Штиль безветрие,,,missing,,,aligned,SP,99
+Sergiev Posad,2024-11-06 01:00:00,-3.2,1,Ветер дующий с запада,,,missing,,,aligned,SP,100
+Sergiev Posad,2024-11-06 02:00:00,-3.2,1,Ветер дующий с запада,,,missing,,,aligned,SP,101
+Sergiev Posad,2024-11-06 03:00:00,-3,0,Штиль безветрие,,,missing,,,aligned,SP,102
+Sergiev Posad,2024-11-06 04:00:00,-3.1,1,Ветер дующий с запада,,,missing,,,aligned,SP,103
+Sergiev Posad,2024-11-06 05:00:00,-2.9,1,Ветер дующий с запада,,,missing,,,aligned,SP,104
+Sergiev Posad,2024-11-06 06:00:00,-2.8,1,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,SP,105
+Sergiev Posad,2024-11-06 07:00:00,-2.7,1,Ветер дующий с запада,,,missing,,,aligned,SP,106
+Sergiev Posad,2024-11-06 08:00:00,-2.6,2,Ветер дующий с запада,,,missing,,,aligned,SP,107
+Sergiev Posad,2024-11-06 09:00:00,-2.7,2,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,SP,108
+Sergiev Posad,2024-11-06 10:00:00,-2.1,2,Ветер дующий с запада,,,missing,,,aligned,SP,109
+Sergiev Posad,2024-11-06 11:00:00,-1.6,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,110
+Sergiev Posad,2024-11-06 12:00:00,-1.4,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,111
+Sergiev Posad,2024-11-06 13:00:00,-0.9,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,112
+Sergiev Posad,2024-11-06 14:00:00,-0.5,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,113
+Sergiev Posad,2024-11-06 15:00:00,-0.3,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,114
+Sergiev Posad,2024-11-06 16:00:00,-0.5,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,115
+Sergiev Posad,2024-11-06 17:00:00,-0.3,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,116
+Sergiev Posad,2024-11-06 18:00:00,-0.1,2,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,SP,117
+Sergiev Posad,2024-11-06 19:00:00,0.4,3,Ветер дующий с запада,,,missing,,,aligned,SP,118
+Sergiev Posad,2024-11-06 20:00:00,0.8,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,119
+Sergiev Posad,2024-11-06 21:00:00,1.1,3,Ветер дующий с западо-северо-запада,0,12,none,Осадков нет,,aligned,SP,120
+Sergiev Posad,2024-11-06 22:00:00,1.2,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,121
+Sergiev Posad,2024-11-06 23:00:00,1.3,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,122
+Sergiev Posad,2024-11-07 00:00:00,1.4,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,123
+Sergiev Posad,2024-11-07 01:00:00,1.4,4,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,124
+Sergiev Posad,2024-11-07 02:00:00,1.4,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,125
+Sergiev Posad,2024-11-07 03:00:00,1.3,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,126
+Sergiev Posad,2024-11-07 04:00:00,1.3,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,127
+Sergiev Posad,2024-11-07 05:00:00,1.4,4,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,128
+Sergiev Posad,2024-11-07 06:00:00,1.5,3,Ветер дующий с западо-северо-запада,0,12,none,Осадков нет,,aligned,SP,129
+Sergiev Posad,2024-11-07 07:00:00,1.6,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,130
+Sergiev Posad,2024-11-07 08:00:00,1.6,2,Ветер дующий с запада,,,missing,,,aligned,SP,131
+Sergiev Posad,2024-11-07 09:00:00,1.7,2,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,SP,132
+Sergiev Posad,2024-11-07 10:00:00,1.8,3,Ветер дующий с запада,,,missing,,,aligned,SP,133
+Sergiev Posad,2024-11-07 11:00:00,2.1,2,Ветер дующий с запада,,,missing,,,aligned,SP,134
+Sergiev Posad,2024-11-07 12:00:00,2.4,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,135
+Sergiev Posad,2024-11-07 13:00:00,2.7,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,136
+Sergiev Posad,2024-11-07 14:00:00,3,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,137
+Sergiev Posad,2024-11-07 15:00:00,3.2,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,138
+Sergiev Posad,2024-11-07 16:00:00,3.3,2,Ветер дующий с запада,,,missing,,,aligned,SP,139
+Sergiev Posad,2024-11-07 17:00:00,3.2,2,Ветер дующий с запада,,,missing,,,aligned,SP,140
+Sergiev Posad,2024-11-07 18:00:00,3.3,1,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,SP,141
+Sergiev Posad,2024-11-07 19:00:00,3.4,2,Ветер дующий с запада,,,missing,,,aligned,SP,142
+Sergiev Posad,2024-11-07 20:00:00,3.5,1,Ветер дующий с запада,,,missing,,,aligned,SP,143
+Sergiev Posad,2024-11-07 21:00:00,3.5,2,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,SP,144
+Sergiev Posad,2024-11-07 22:00:00,3.8,2,Ветер дующий с запада,,,missing,,,aligned,SP,145
+Sergiev Posad,2024-11-07 23:00:00,4,2,Ветер дующий с запада,,,missing,,,aligned,SP,146
+Sergiev Posad,2024-11-08 00:00:00,4.1,3,Ветер дующий с запада,,,missing,,,aligned,SP,147
+Sergiev Posad,2024-11-08 01:00:00,4.1,3,Ветер дующий с запада,,,missing,,,aligned,SP,148
+Sergiev Posad,2024-11-08 02:00:00,3.9,3,Ветер дующий с запада,,,missing,,,aligned,SP,149
+Sergiev Posad,2024-11-08 03:00:00,3.8,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,150
+Sergiev Posad,2024-11-08 04:00:00,3.7,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,151
+Sergiev Posad,2024-11-08 05:00:00,3.6,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,152
+Sergiev Posad,2024-11-08 06:00:00,3.4,3,Ветер дующий с северо-запада,0,12,none,Осадков нет,,aligned,SP,153
+Sergiev Posad,2024-11-08 07:00:00,3.4,2,Ветер дующий с северо-северо-запада,,,missing,,,aligned,SP,154
+Sergiev Posad,2024-11-08 08:00:00,3.1,1,Ветер дующий с северо-северо-запада,,,missing,,,aligned,SP,155
+Sergiev Posad,2024-11-08 09:00:00,3,1,Ветер дующий с северо-северо-востока,0,12,none,Осадков нет,,aligned,SP,156
+Sergiev Posad,2024-11-08 10:00:00,3,1,Ветер дующий с северо-северо-востока,,,missing,,,aligned,SP,157
+Sergiev Posad,2024-11-08 11:00:00,3.1,1,Ветер дующий с севера,,,missing,,,aligned,SP,158
+Sergiev Posad,2024-11-08 12:00:00,3.4,1,Ветер дующий с севера,,,missing,,,aligned,SP,159
+Sergiev Posad,2024-11-08 13:00:00,3.4,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,160
+Sergiev Posad,2024-11-08 14:00:00,3.5,1,Ветер дующий с северо-запада,,,missing,,,aligned,SP,161
+Sergiev Posad,2024-11-08 15:00:00,3.4,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,162
+Sergiev Posad,2024-11-08 16:00:00,3.4,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,163
+Sergiev Posad,2024-11-09 04:00:00,2.2,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,164
+Sergiev Posad,2024-11-09 05:00:00,2.2,4,Ветер дующий с запада,,,missing,,,aligned,SP,165
+Sergiev Posad,2024-11-09 06:00:00,2.1,4,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,SP,166
+Sergiev Posad,2024-11-09 07:00:00,2.1,5,Ветер дующий с запада,,,missing,,,aligned,SP,167
+Sergiev Posad,2024-11-09 08:00:00,2.2,5,Ветер дующий с запада,,,missing,,,aligned,SP,168
+Sergiev Posad,2024-11-09 10:00:00,3,5,Ветер дующий с запада,,,missing,,,aligned,SP,169
+Sergiev Posad,2024-11-09 11:00:00,3.6,5,Ветер дующий с запада,,,missing,,,aligned,SP,170
+Sergiev Posad,2024-11-09 12:00:00,4.4,5,Ветер дующий с запада,,,missing,,,aligned,SP,171
+Sergiev Posad,2024-11-09 13:00:00,5.8,5,Ветер дующий с запада,,,missing,,,aligned,SP,172
+Sergiev Posad,2024-11-09 14:00:00,5.7,4,Ветер дующий с запада,,,missing,,,aligned,SP,173
+Sergiev Posad,2024-11-09 15:00:00,5.6,4,Ветер дующий с запада,,,missing,,,aligned,SP,174
+Sergiev Posad,2024-11-09 16:00:00,5.7,3,Ветер дующий с запада,,,missing,,,aligned,SP,175
+Sergiev Posad,2024-11-09 17:00:00,5.7,3,Ветер дующий с запада,,,missing,,,aligned,SP,176
+Sergiev Posad,2024-11-09 18:00:00,5.7,3,Ветер дующий с западо-северо-запада,0,12,none,Осадков нет,,aligned,SP,177
+Sergiev Posad,2024-11-09 19:00:00,5.5,4,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,178
+Sergiev Posad,2024-11-09 20:00:00,5.1,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,179
+Sergiev Posad,2024-11-09 21:00:00,5.1,3,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,SP,180
+Sergiev Posad,2024-11-09 22:00:00,5.2,3,Ветер дующий с запада,,,missing,,,aligned,SP,181
+Sergiev Posad,2024-11-09 23:00:00,5.3,2,Ветер дующий с запада,,,missing,,,aligned,SP,182
+Sergiev Posad,2024-11-10 00:00:00,5.6,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,183
+Sergiev Posad,2024-11-10 01:00:00,5.1,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,184
+Sergiev Posad,2024-11-10 02:00:00,4.7,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,185
+Sergiev Posad,2024-11-10 03:00:00,4.1,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,186
+Sergiev Posad,2024-11-10 04:00:00,4.2,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,187
+Sergiev Posad,2024-11-10 05:00:00,3.1,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,188
+Sergiev Posad,2024-11-10 06:00:00,2.7,2,Ветер дующий с северо-запада,0,12,none,Осадков нет,,aligned,SP,189
+Sergiev Posad,2024-11-10 07:00:00,1.9,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,190
+Sergiev Posad,2024-11-10 08:00:00,1.5,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,191
+Sergiev Posad,2024-11-10 09:00:00,1.1,2,Ветер дующий с западо-северо-запада,0,12,none,Осадков нет,,aligned,SP,192
+Sergiev Posad,2024-11-10 10:00:00,1.6,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,193
+Sergiev Posad,2024-11-10 11:00:00,1.9,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,194
+Sergiev Posad,2024-11-10 12:00:00,2.2,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,195
+Sergiev Posad,2024-11-10 13:00:00,2.8,1,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,196
+Sergiev Posad,2024-11-10 14:00:00,3.1,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,197
+Sergiev Posad,2024-11-10 15:00:00,2.6,3,Ветер дующий с запада,,,missing,,,aligned,SP,198
+Sergiev Posad,2024-11-10 16:00:00,1.8,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,199
+Sergiev Posad,2024-11-10 17:00:00,1.5,1,Ветер дующий с северо-запада,,,missing,,,aligned,SP,200
+Sergiev Posad,2024-11-10 18:00:00,1.4,1,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,SP,201
+Sergiev Posad,2024-11-10 19:00:00,1.2,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,202
+Sergiev Posad,2024-11-10 20:00:00,1.2,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,203
+Sergiev Posad,2024-11-10 21:00:00,1,1,Ветер дующий с севера,0,12,none,Осадков нет,,aligned,SP,204
+Sergiev Posad,2024-11-10 22:00:00,0.1,0,Штиль безветрие,,,missing,,,aligned,SP,205
+Sergiev Posad,2024-11-10 23:00:00,-1.6,1,Ветер дующий с запада,,,missing,,,aligned,SP,206
+Sergiev Posad,2024-11-11 00:00:00,-2.4,1,Ветер дующий с запада,,,missing,,,aligned,SP,207
+Sergiev Posad,2024-11-11 01:00:00,-2.6,1,Ветер дующий с запада,,,missing,,,aligned,SP,208
+Sergiev Posad,2024-11-11 02:00:00,-3.1,1,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,209
+Sergiev Posad,2024-11-11 03:00:00,-2.4,1,Ветер дующий с запада,,,missing,,,aligned,SP,210
+Sergiev Posad,2024-11-11 04:00:00,-2.1,1,Ветер дующий с запада,,,missing,,,aligned,SP,211
+Sergiev Posad,2024-11-11 05:00:00,-2.1,1,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,212
+Sergiev Posad,2024-11-11 06:00:00,-2.1,1,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,SP,213
+Sergiev Posad,2024-11-11 07:00:00,-1.9,1,Ветер дующий с запада,,,missing,,,aligned,SP,214
+Sergiev Posad,2024-11-11 08:00:00,-1.9,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,215
+Sergiev Posad,2024-11-11 09:00:00,-1.9,1,Ветер дующий с северо-запада,0,12,none,Осадков нет,,aligned,SP,216
+Sergiev Posad,2024-11-11 10:00:00,-1.7,1,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,217
+Sergiev Posad,2024-11-11 11:00:00,-1.3,1,Ветер дующий с запада,,,missing,,,aligned,SP,218
+Sergiev Posad,2024-11-11 12:00:00,-0.9,1,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,219
+Sergiev Posad,2024-11-11 18:00:00,-1.1,1,Ветер дующий с северо-востока,0,12,none,Осадков нет,,aligned,SP,220
+Sergiev Posad,2024-11-11 19:00:00,-1.2,0,Штиль безветрие,,,missing,,,aligned,SP,221
+Sergiev Posad,2024-11-11 20:00:00,-1.1,0,Штиль безветрие,,,missing,,,aligned,SP,222
+Sergiev Posad,2024-11-11 21:00:00,-1.2,0,Штиль безветрие,0,12,none,Осадков нет,,aligned,SP,223
+Sergiev Posad,2024-11-11 22:00:00,-1.1,0,Штиль безветрие,,,missing,,,aligned,SP,224
+Sergiev Posad,2024-11-11 23:00:00,-1,0,Штиль безветрие,,,missing,,,aligned,SP,225
+Sergiev Posad,2024-11-12 00:00:00,-0.7,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,226
+Sergiev Posad,2024-11-12 01:00:00,-0.7,1,Ветер дующий с юга,,,missing,,,aligned,SP,227
+Sergiev Posad,2024-11-12 02:00:00,-0.9,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,228
+Sergiev Posad,2024-11-12 03:00:00,-1,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,229
+Sergiev Posad,2024-11-12 04:00:00,-1.1,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,230
+Sergiev Posad,2024-11-12 05:00:00,-1.2,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,231
+Sergiev Posad,2024-11-12 06:00:00,-1.3,1,Ветер дующий с юго-юго-запада,0,12,none,Осадков нет,,aligned,SP,232
+Sergiev Posad,2024-11-12 07:00:00,-1.3,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,233
+Sergiev Posad,2024-11-12 08:00:00,-1.4,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,234
+Sergiev Posad,2024-11-12 09:00:00,-1.3,2,Ветер дующий с юго-юго-запада,0,12,none,Осадков нет,,aligned,SP,235
+Sergiev Posad,2024-11-12 10:00:00,-1.1,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,236
+Sergiev Posad,2024-11-12 11:00:00,-0.9,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,237
+Sergiev Posad,2024-11-12 12:00:00,-0.9,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,238
+Sergiev Posad,2024-11-12 13:00:00,-0.8,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,239
+Sergiev Posad,2024-11-12 14:00:00,-0.8,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,240
+Sergiev Posad,2024-11-12 15:00:00,-0.8,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,241
+Sergiev Posad,2024-11-12 16:00:00,-1,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,242
+Sergiev Posad,2024-11-12 17:00:00,-1,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,243
+Sergiev Posad,2024-11-12 18:00:00,-1.2,2,Ветер дующий с юго-юго-запада,0,12,none,Осадков нет,,aligned,SP,244
+Sergiev Posad,2024-11-12 19:00:00,-1.1,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,245
+Sergiev Posad,2024-11-12 20:00:00,-0.9,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,246
+Sergiev Posad,2024-11-12 21:00:00,-0.9,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,SP,247
+Sergiev Posad,2024-11-12 22:00:00,-0.8,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,248
+Sergiev Posad,2024-11-12 23:00:00,-0.7,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,249
+Sergiev Posad,2024-11-13 00:00:00,-0.7,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,250
+Sergiev Posad,2024-11-13 01:00:00,-0.5,2,Ветер дующий с запада,,,missing,,,aligned,SP,251
+Sergiev Posad,2024-11-13 02:00:00,-0.5,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,252
+Sergiev Posad,2024-11-13 03:00:00,-0.4,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,253
+Sergiev Posad,2024-11-13 04:00:00,-0.4,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,254
+Sergiev Posad,2024-11-13 05:00:00,-0.4,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,255
+Sergiev Posad,2024-11-13 06:00:00,-0.4,3,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,SP,256
+Sergiev Posad,2024-11-13 07:00:00,-0.4,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,257
+Sergiev Posad,2024-11-13 08:00:00,-0.4,3,Ветер дующий с запада,,,missing,,,aligned,SP,258
+Sergiev Posad,2024-11-13 09:00:00,-0.4,2,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,SP,259
+Sergiev Posad,2024-11-13 10:00:00,-0.2,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,260
+Sergiev Posad,2024-11-13 11:00:00,0,3,Ветер дующий с запада,,,missing,,,aligned,SP,261
+Sergiev Posad,2024-11-13 12:00:00,0.4,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,262
+Sergiev Posad,2024-11-13 13:00:00,0.7,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,263
+Sergiev Posad,2024-11-13 14:00:00,1,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,264
+Sergiev Posad,2024-11-13 15:00:00,0.8,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,265
+Sergiev Posad,2024-11-13 16:00:00,0.8,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,266
+Sergiev Posad,2024-11-13 17:00:00,0.6,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,267
+Sergiev Posad,2024-11-13 18:00:00,0.5,2,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,SP,268
+Sergiev Posad,2024-11-13 19:00:00,0.3,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,269
+Sergiev Posad,2024-11-13 20:00:00,0.1,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,270
+Sergiev Posad,2024-11-13 21:00:00,-0.1,3,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,SP,271
+Sergiev Posad,2024-11-13 22:00:00,-0.2,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,272
+Sergiev Posad,2024-11-13 23:00:00,-0.4,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,273
+Sergiev Posad,2024-11-14 00:00:00,-0.6,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,274
+Sergiev Posad,2024-11-14 01:00:00,-0.8,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,275
+Sergiev Posad,2024-11-14 02:00:00,-1.3,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,276
+Sergiev Posad,2024-11-14 03:00:00,-1.6,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,277
+Sergiev Posad,2024-11-14 04:00:00,-1.7,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,278
+Sergiev Posad,2024-11-14 05:00:00,-2,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,279
+Sergiev Posad,2024-11-14 06:00:00,-2.1,2,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,SP,280
+Sergiev Posad,2024-11-14 07:00:00,-2.1,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,281
+Sergiev Posad,2024-11-14 08:00:00,-2,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,282
+Sergiev Posad,2024-11-14 09:00:00,-1.8,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,SP,283
+Sergiev Posad,2024-11-14 10:00:00,-1.4,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,284
+Sergiev Posad,2024-11-14 11:00:00,-1.2,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,285
+Sergiev Posad,2024-11-14 12:00:00,-1,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,286
+Sergiev Posad,2024-11-14 13:00:00,-1.1,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,287
+Sergiev Posad,2024-11-14 14:00:00,-1.1,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,288
+Sergiev Posad,2024-11-14 15:00:00,-1,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,289
+Sergiev Posad,2024-11-14 16:00:00,-1,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,290
+Sergiev Posad,2024-11-14 17:00:00,-1.3,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,291
+Sergiev Posad,2024-11-14 18:00:00,-1.3,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,SP,292
+Sergiev Posad,2024-11-14 19:00:00,-1.2,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,293
+Sergiev Posad,2024-11-14 20:00:00,-1.2,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,294
+Sergiev Posad,2024-11-14 21:00:00,-1.2,1,Ветер дующий с юга,0.5,12,measured,0.5,,aligned,SP,295
+Sergiev Posad,2024-11-14 22:00:00,-1.2,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,296
+Sergiev Posad,2024-11-14 23:00:00,-1.1,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,297
+Sergiev Posad,2024-11-15 00:00:00,-1.1,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,298
+Sergiev Posad,2024-11-15 01:00:00,-1.1,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,299
+Sergiev Posad,2024-11-15 02:00:00,-1.2,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,300
+Sergiev Posad,2024-11-15 03:00:00,-1.2,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,301
+Sergiev Posad,2024-11-15 04:00:00,-1.5,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,302
+Sergiev Posad,2024-11-15 05:00:00,-1.8,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,303
+Sergiev Posad,2024-11-15 06:00:00,-1.7,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,SP,304
+Sergiev Posad,2024-11-15 07:00:00,-1.5,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,305
+Sergiev Posad,2024-11-15 08:00:00,-1.4,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,306
+Sergiev Posad,2024-11-15 09:00:00,-1.2,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,SP,307
+Sergiev Posad,2024-11-15 10:00:00,-0.8,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,308
+Sergiev Posad,2024-11-15 11:00:00,-0.6,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,309
+Sergiev Posad,2024-11-15 12:00:00,-0.4,3,Ветер дующий с запада,,,missing,,,aligned,SP,310
+Sergiev Posad,2024-11-15 13:00:00,-0.3,3,Ветер дующий с запада,,,missing,,,aligned,SP,311
+Sergiev Posad,2024-11-15 14:00:00,-0.2,2,Ветер дующий с запада,,,missing,,,aligned,SP,312
+Sergiev Posad,2024-11-15 15:00:00,-0.3,3,Ветер дующий с запада,,,missing,,,aligned,SP,313
+Sergiev Posad,2024-11-15 16:00:00,-0.4,3,Ветер дующий с запада,,,missing,,,aligned,SP,314
+Sergiev Posad,2024-11-15 17:00:00,-0.5,3,Ветер дующий с запада,,,missing,,,aligned,SP,315
+Sergiev Posad,2024-11-15 18:00:00,-0.7,2,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,SP,316
+Sergiev Posad,2024-11-15 19:00:00,-0.9,2,Ветер дующий с запада,,,missing,,,aligned,SP,317
+Sergiev Posad,2024-11-15 20:00:00,-0.8,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,318
+Sergiev Posad,2024-11-15 21:00:00,-1,2,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,SP,319
+Sergiev Posad,2024-11-15 22:00:00,-1,3,Ветер дующий с запада,,,missing,,,aligned,SP,320
+Sergiev Posad,2024-11-15 23:00:00,-1.1,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,321
+Sergiev Posad,2024-11-16 00:00:00,-1.2,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,322
+Sergiev Posad,2024-11-16 01:00:00,-0.9,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,323
+Sergiev Posad,2024-11-16 02:00:00,-0.6,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,324
+Sergiev Posad,2024-11-16 03:00:00,-0.3,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,325
+Sergiev Posad,2024-11-16 04:00:00,-0.1,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,326
+Sergiev Posad,2024-11-16 05:00:00,0,4,Ветер дующий с юго-запада,,,missing,,,aligned,SP,327
+Sergiev Posad,2024-11-16 06:00:00,0.1,3,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,SP,328
+Sergiev Posad,2024-11-16 07:00:00,0.2,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,329
+Sergiev Posad,2024-11-16 08:00:00,0.3,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,330
+Sergiev Posad,2024-11-16 09:00:00,0.6,3,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,SP,331
+Sergiev Posad,2024-11-16 10:00:00,1,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,332
+Sergiev Posad,2024-11-16 11:00:00,1.3,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,333
+Sergiev Posad,2024-11-16 12:00:00,1.7,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,334
+Sergiev Posad,2024-11-16 13:00:00,2.1,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,335
+Sergiev Posad,2024-11-16 14:00:00,2.6,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,336
+Sergiev Posad,2024-11-16 15:00:00,3,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,337
+Sergiev Posad,2024-11-16 16:00:00,3.2,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,338
+Sergiev Posad,2024-11-16 17:00:00,3.5,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,339
+Sergiev Posad,2024-11-16 18:00:00,3.7,3,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,SP,340
+Sergiev Posad,2024-11-16 19:00:00,3.8,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,341
+Sergiev Posad,2024-11-16 20:00:00,4.1,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,342
+Sergiev Posad,2024-11-16 21:00:00,4.3,4,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,SP,343
+Sergiev Posad,2024-11-16 22:00:00,4.4,5,Ветер дующий с запада,,,missing,,,aligned,SP,344
+Sergiev Posad,2024-11-16 23:00:00,4.5,4,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,345
+Sergiev Posad,2024-11-17 00:00:00,4.3,4,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,346
+Sergiev Posad,2024-11-17 01:00:00,4.3,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,347
+Sergiev Posad,2024-11-17 02:00:00,4.3,4,Ветер дующий с юго-запада,,,missing,,,aligned,SP,348
+Sergiev Posad,2024-11-17 03:00:00,4.3,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,349
+Sergiev Posad,2024-11-17 04:00:00,4.4,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,350
+Sergiev Posad,2024-11-17 05:00:00,4.4,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,351
+Sergiev Posad,2024-11-17 06:00:00,4.4,4,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,SP,352
+Sergiev Posad,2024-11-17 07:00:00,4.4,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,353
+Sergiev Posad,2024-11-17 08:00:00,4.5,4,Ветер дующий с юго-запада,,,missing,,,aligned,SP,354
+Sergiev Posad,2024-11-17 09:00:00,4.7,5,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,SP,355
+Sergiev Posad,2024-11-17 10:00:00,4.9,4,Ветер дующий с юго-запада,,,missing,,,aligned,SP,356
+Sergiev Posad,2024-11-17 11:00:00,4.9,4,Ветер дующий с юго-запада,,,missing,,,aligned,SP,357
+Sergiev Posad,2024-11-17 12:00:00,5.1,4,Ветер дующий с юго-запада,,,missing,,,aligned,SP,358
+Sergiev Posad,2024-11-17 13:00:00,5.2,4,Ветер дующий с юго-запада,,,missing,,,aligned,SP,359
+Sergiev Posad,2024-11-17 14:00:00,5.1,4,Ветер дующий с юго-запада,,,missing,,,aligned,SP,360
+Sergiev Posad,2024-11-17 15:00:00,4.9,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,361
+Sergiev Posad,2024-11-17 16:00:00,4.5,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,362
+Sergiev Posad,2024-11-17 17:00:00,4.3,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,363
+Sergiev Posad,2024-11-17 18:00:00,4.3,2,Ветер дующий с юго-юго-запада,0,12,none,Осадков нет,,aligned,SP,364
+Sergiev Posad,2024-11-17 19:00:00,4.2,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,365
+Sergiev Posad,2024-11-17 20:00:00,4.2,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,366
+Sergiev Posad,2024-11-17 21:00:00,3.9,3,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,SP,367
+Sergiev Posad,2024-11-17 22:00:00,3.7,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,368
+Sergiev Posad,2024-11-17 23:00:00,3.6,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,369
+Sergiev Posad,2024-11-18 00:00:00,3.4,4,Ветер дующий с юго-запада,,,missing,,,aligned,SP,370
+Sergiev Posad,2024-11-18 01:00:00,3.3,4,Ветер дующий с юго-запада,,,missing,,,aligned,SP,371
+Sergiev Posad,2024-11-18 02:00:00,3,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,372
+Sergiev Posad,2024-11-18 03:00:00,2.8,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,373
+Sergiev Posad,2024-11-18 04:00:00,2.7,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,374
+Sergiev Posad,2024-11-18 05:00:00,2.8,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,375
+Sergiev Posad,2024-11-18 06:00:00,2.9,3,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,SP,376
+Sergiev Posad,2024-11-18 07:00:00,3,2,Ветер дующий с юга,,,missing,,,aligned,SP,377
+Sergiev Posad,2024-11-18 08:00:00,3.3,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,378
+Sergiev Posad,2024-11-18 09:00:00,3.8,3,Ветер дующий с юго-юго-запада,0,12,none,Осадков нет,,aligned,SP,379
+Sergiev Posad,2024-11-18 10:00:00,3.2,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,380
+Sergiev Posad,2024-11-18 11:00:00,3.8,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,381
+Sergiev Posad,2024-11-18 12:00:00,3.5,4,Ветер дующий с юго-запада,,,missing,,,aligned,SP,382
+Sergiev Posad,2024-11-18 13:00:00,3.3,4,Ветер дующий с юго-запада,,,missing,,,aligned,SP,383
+Sergiev Posad,2024-11-18 14:00:00,3.5,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,384
+Sergiev Posad,2024-11-18 15:00:00,3.5,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,385
+Sergiev Posad,2024-11-18 16:00:00,3.3,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,386
+Sergiev Posad,2024-11-18 17:00:00,2.8,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,387
+Sergiev Posad,2024-11-18 18:00:00,2.7,2,Ветер дующий с юго-юго-запада,0,12,none,Осадков нет,,aligned,SP,388
+Sergiev Posad,2024-11-18 19:00:00,2.9,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,389
+Sergiev Posad,2024-11-18 20:00:00,3.1,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,390
+Sergiev Posad,2024-11-18 21:00:00,3.2,3,Ветер дующий с юго-юго-запада,0,12,none,Осадков нет,,aligned,SP,391
+Sergiev Posad,2024-11-18 22:00:00,3.1,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,392
+Sergiev Posad,2024-11-18 23:00:00,3.1,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,393
+Sergiev Posad,2024-11-19 00:00:00,3.1,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,394
+Sergiev Posad,2024-11-19 01:00:00,3,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,395
+Sergiev Posad,2024-11-19 02:00:00,3,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,396
+Sergiev Posad,2024-11-19 03:00:00,3,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,397
+Sergiev Posad,2024-11-19 04:00:00,2.9,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,398
+Sergiev Posad,2024-11-19 05:00:00,2.8,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,399
+Sergiev Posad,2024-11-19 06:00:00,2.8,2,Ветер дующий с юго-юго-запада,0,12,none,Осадков нет,,aligned,SP,400
+Sergiev Posad,2024-11-19 07:00:00,2.2,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,401
+Sergiev Posad,2024-11-19 08:00:00,2.5,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,402
+Sergiev Posad,2024-11-19 09:00:00,2.1,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,SP,403
+Sergiev Posad,2024-11-19 10:00:00,2.3,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,404
+Sergiev Posad,2024-11-19 11:00:00,2.4,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,405
+Sergiev Posad,2024-11-19 12:00:00,2.5,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,406
+Sergiev Posad,2024-11-19 13:00:00,2.3,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,407
+Sergiev Posad,2024-11-19 14:00:00,2,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,408
+Sergiev Posad,2024-11-19 15:00:00,2,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,409
+Sergiev Posad,2024-11-19 16:00:00,1.7,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,410
+Sergiev Posad,2024-11-19 17:00:00,1.6,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,411
+Sergiev Posad,2024-11-19 18:00:00,1.4,1,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,SP,412
+Sergiev Posad,2024-11-19 19:00:00,1.6,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,413
+Sergiev Posad,2024-11-19 20:00:00,1.5,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,414
+Sergiev Posad,2024-11-19 21:00:00,1.4,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,SP,415
+Sergiev Posad,2024-11-19 22:00:00,1.3,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,416
+Sergiev Posad,2024-11-19 23:00:00,1.2,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,417
+Sergiev Posad,2024-11-20 00:00:00,1.1,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,418
+Sergiev Posad,2024-11-20 01:00:00,0.9,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,419
+Sergiev Posad,2024-11-20 02:00:00,0.8,1,Ветер дующий с юга,,,missing,,,aligned,SP,420
+Sergiev Posad,2024-11-20 03:00:00,0.4,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,421
+Sergiev Posad,2024-11-20 04:00:00,0.3,1,Ветер дующий с юга,,,missing,,,aligned,SP,422
+Sergiev Posad,2024-11-20 05:00:00,0.5,1,Ветер дующий с юга,,,missing,,,aligned,SP,423
+Sergiev Posad,2024-11-20 06:00:00,0.4,2,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,SP,424
+Sergiev Posad,2024-11-20 07:00:00,0.3,3,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,425
+Sergiev Posad,2024-11-20 08:00:00,0,2,Ветер дующий с юга,,,missing,,,aligned,SP,426
+Sergiev Posad,2024-11-20 09:00:00,-0.1,3,Ветер дующий с юго-юго-востока,0,12,none,Осадков нет,,aligned,SP,427
+Sergiev Posad,2024-11-20 10:00:00,-0.4,3,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,428
+Sergiev Posad,2024-11-20 11:00:00,-0.3,3,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,429
+Sergiev Posad,2024-11-20 12:00:00,0.3,4,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,430
+Sergiev Posad,2024-11-20 13:00:00,0.8,4,Ветер дующий с юга,,,missing,,,aligned,SP,431
+Sergiev Posad,2024-11-20 14:00:00,1,4,Ветер дующий с юга,,,missing,,,aligned,SP,432
+Sergiev Posad,2024-11-20 15:00:00,1.3,3,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,433
+Sergiev Posad,2024-11-20 16:00:00,1.9,3,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,434
+Sergiev Posad,2024-11-20 17:00:00,2.4,3,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,435
+Sergiev Posad,2024-11-20 18:00:00,2.8,4,Ветер дующий с юго-юго-востока,0,12,none,Осадков нет,,aligned,SP,436
+Sergiev Posad,2024-11-20 19:00:00,3.4,3,Ветер дующий с юга,,,missing,,,aligned,SP,437
+Sergiev Posad,2024-11-20 20:00:00,4.2,4,Ветер дующий с юга,,,missing,,,aligned,SP,438
+Sergiev Posad,2024-11-20 21:00:00,4.8,4,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,SP,439
+Sergiev Posad,2024-11-20 22:00:00,5.4,4,Ветер дующий с юга,,,missing,,,aligned,SP,440
+Sergiev Posad,2024-11-20 23:00:00,5.3,4,Ветер дующий с юга,,,missing,,,aligned,SP,441
+Sergiev Posad,2024-11-21 00:00:00,4.7,4,Ветер дующий с юга,,,missing,,,aligned,SP,442
+Sergiev Posad,2024-11-21 01:00:00,4.4,4,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,443
+Sergiev Posad,2024-11-21 02:00:00,4.6,5,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,444
+Sergiev Posad,2024-11-21 03:00:00,4.8,4,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,445
+Sergiev Posad,2024-11-21 04:00:00,4.7,4,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,446
+Sergiev Posad,2024-11-21 05:00:00,4.5,4,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,447
+Sergiev Posad,2024-11-21 06:00:00,5.1,4,Ветер дующий с юго-юго-востока,0,12,none,Осадков нет,,aligned,SP,448
+Sergiev Posad,2024-11-21 07:00:00,5.6,4,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,449
+Sergiev Posad,2024-11-21 08:00:00,5.9,3,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,450
+Sergiev Posad,2024-11-21 09:00:00,5.9,3,Ветер дующий с юго-юго-востока,0,12,none,Осадков нет,,aligned,SP,451
+Sergiev Posad,2024-11-21 10:00:00,5.8,4,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,452
+Sergiev Posad,2024-11-21 11:00:00,6.1,4,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,453
+Sergiev Posad,2024-11-21 12:00:00,6.5,4,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,454
+Sergiev Posad,2024-11-21 13:00:00,6.3,4,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,455
+Sergiev Posad,2024-11-21 14:00:00,6.1,3,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,456
+Sergiev Posad,2024-11-21 15:00:00,6,4,Ветер дующий с юго-востока,,,missing,,,aligned,SP,457
+Sergiev Posad,2024-11-21 16:00:00,6.1,4,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,458
+Sergiev Posad,2024-11-21 17:00:00,6.3,3,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,459
+Sergiev Posad,2024-11-21 18:00:00,6.9,4,Ветер дующий с юго-востока,0,12,none,Осадков нет,,aligned,SP,460
+Sergiev Posad,2024-11-21 19:00:00,7.2,4,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,461
+Sergiev Posad,2024-11-21 20:00:00,7.3,4,Ветер дующий с юго-востока,,,missing,,,aligned,SP,462
+Sergiev Posad,2024-11-21 21:00:00,7.3,4,Ветер дующий с юго-востока,0,12,none,Осадков нет,,aligned,SP,463
+Sergiev Posad,2024-11-21 22:00:00,7.5,5,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,464
+Sergiev Posad,2024-11-21 23:00:00,8,5,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,465
+Sergiev Posad,2024-11-22 00:00:00,4.9,6,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,466
+Sergiev Posad,2024-11-22 01:00:00,0.5,5,Ветер дующий с запада,,,missing,,,aligned,SP,467
+Sergiev Posad,2024-11-22 02:00:00,0.5,4,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,468
+Sergiev Posad,2024-11-22 03:00:00,0.6,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,469
+Sergiev Posad,2024-11-22 04:00:00,0.6,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,470
+Sergiev Posad,2024-11-22 05:00:00,0.5,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,471
+Sergiev Posad,2024-11-22 06:00:00,0.3,3,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,SP,472
+Sergiev Posad,2024-11-22 07:00:00,-0.1,4,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,473
+Sergiev Posad,2024-11-22 08:00:00,-0.4,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,474
+Sergiev Posad,2024-11-22 09:00:00,-0.6,3,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,SP,475
+Sergiev Posad,2024-11-22 10:00:00,-0.7,4,Ветер дующий с юго-запада,,,missing,,,aligned,SP,476
+Sergiev Posad,2024-11-22 11:00:00,-0.5,4,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,477
+Sergiev Posad,2024-11-22 12:00:00,-0.5,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,478
+Sergiev Posad,2024-11-22 13:00:00,-0.4,4,Ветер дующий с юго-запада,,,missing,,,aligned,SP,479
+Sergiev Posad,2024-11-22 14:00:00,-0.2,4,Ветер дующий с юго-запада,,,missing,,,aligned,SP,480
+Sergiev Posad,2024-11-22 15:00:00,-0.4,4,Ветер дующий с юго-запада,,,missing,,,aligned,SP,481
+Sergiev Posad,2024-11-22 16:00:00,-0.5,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,482
+Sergiev Posad,2024-11-22 17:00:00,-0.4,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,483
+Sergiev Posad,2024-11-22 18:00:00,-0.6,1,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,SP,484
+Sergiev Posad,2024-11-22 19:00:00,-0.5,2,Ветер дующий с юга,,,missing,,,aligned,SP,485
+Sergiev Posad,2024-11-22 20:00:00,-1.1,2,Ветер дующий с юга,,,missing,,,aligned,SP,486
+Sergiev Posad,2024-11-22 21:00:00,-1.2,2,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,SP,487
+Sergiev Posad,2024-11-22 22:00:00,-1.1,3,Ветер дующий с юга,,,missing,,,aligned,SP,488
+Sergiev Posad,2024-11-22 23:00:00,-1.1,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,489
+Sergiev Posad,2024-11-23 00:00:00,-1.1,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,490
+Sergiev Posad,2024-11-23 01:00:00,-1.2,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,491
+Sergiev Posad,2024-11-23 02:00:00,-1.1,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,492
+Sergiev Posad,2024-11-23 03:00:00,-0.9,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,493
+Sergiev Posad,2024-11-23 04:00:00,-0.8,3,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,494
+Sergiev Posad,2024-11-23 05:00:00,-0.5,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,495
+Sergiev Posad,2024-11-23 06:00:00,-0.7,3,Ветер дующий с востоко-юго-востока,0,12,none,Осадков нет,,aligned,SP,496
+Sergiev Posad,2024-11-23 07:00:00,-0.7,3,Ветер дующий с юго-востока,,,missing,,,aligned,SP,497
+Sergiev Posad,2024-11-23 08:00:00,-0.5,3,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,498
+Sergiev Posad,2024-11-23 09:00:00,0,4,Ветер дующий с востоко-юго-востока,0,12,none,Осадков нет,,aligned,SP,499
+Sergiev Posad,2024-11-23 10:00:00,-0.6,3,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,500
+Sergiev Posad,2024-11-23 11:00:00,-0.6,3,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,501
+Sergiev Posad,2024-11-23 12:00:00,-0.4,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,502
+Sergiev Posad,2024-11-23 13:00:00,-0.1,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,503
+Sergiev Posad,2024-11-23 14:00:00,0.1,1,Ветер дующий с юго-востока,,,missing,,,aligned,SP,504
+Sergiev Posad,2024-11-23 15:00:00,0.1,1,Ветер дующий с востока,,,missing,,,aligned,SP,505
+Sergiev Posad,2024-11-23 16:00:00,0,0,Штиль безветрие,,,missing,,,aligned,SP,506
+Sergiev Posad,2024-11-23 17:00:00,0,0,Штиль безветрие,,,missing,,,aligned,SP,507
+Sergiev Posad,2024-11-23 18:00:00,-0.1,0,Штиль безветрие,0,12,none,Осадков нет,,aligned,SP,508
+Sergiev Posad,2024-11-23 19:00:00,-0.2,0,Штиль безветрие,,,missing,,,aligned,SP,509
+Sergiev Posad,2024-11-23 20:00:00,-0.3,1,Ветер дующий с северо-запада,,,missing,,,aligned,SP,510
+Sergiev Posad,2024-11-23 21:00:00,-0.5,2,Ветер дующий с северо-запада,0,12,none,Осадков нет,,aligned,SP,511
+Sergiev Posad,2024-11-23 22:00:00,-0.8,1,Ветер дующий с северо-северо-запада,,,missing,,,aligned,SP,512
+Sergiev Posad,2024-11-23 23:00:00,-0.9,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,513
+Sergiev Posad,2024-11-24 00:00:00,-1.3,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,514
+Sergiev Posad,2024-11-24 01:00:00,-1.3,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,515
+Sergiev Posad,2024-11-24 02:00:00,-1.3,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,516
+Sergiev Posad,2024-11-24 03:00:00,-1.5,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,517
+Sergiev Posad,2024-11-24 04:00:00,-2,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,518
+Sergiev Posad,2024-11-24 05:00:00,-2.1,2,Ветер дующий с запада,,,missing,,,aligned,SP,519
+Sergiev Posad,2024-11-24 06:00:00,-3.1,2,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,SP,520
+Sergiev Posad,2024-11-24 07:00:00,-3.3,3,Ветер дующий с запада,,,missing,,,aligned,SP,521
+Sergiev Posad,2024-11-24 08:00:00,-3.9,2,Ветер дующий с запада,,,missing,,,aligned,SP,522
+Sergiev Posad,2024-11-24 09:00:00,-4.2,3,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,SP,523
+Sergiev Posad,2024-11-24 10:00:00,-3.9,4,Ветер дующий с запада,,,missing,,,aligned,SP,524
+Sergiev Posad,2024-11-24 11:00:00,-3.6,4,Ветер дующий с запада,,,missing,,,aligned,SP,525
+Sergiev Posad,2024-11-24 12:00:00,-3.4,3,Ветер дующий с запада,,,missing,,,aligned,SP,526
+Sergiev Posad,2024-11-24 13:00:00,-2.9,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,527
+Sergiev Posad,2024-11-24 14:00:00,-2.7,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,528
+Sergiev Posad,2024-11-24 15:00:00,-2.6,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,529
+Sergiev Posad,2024-11-24 16:00:00,-3.4,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,530
+Sergiev Posad,2024-11-24 17:00:00,-3.1,2,Ветер дующий с запада,,,missing,,,aligned,SP,531
+Sergiev Posad,2024-11-24 18:00:00,-4,1,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,SP,532
+Sergiev Posad,2024-11-24 19:00:00,-3.1,1,Ветер дующий с запада,,,missing,,,aligned,SP,533
+Sergiev Posad,2024-11-24 20:00:00,-3.1,2,Ветер дующий с запада,,,missing,,,aligned,SP,534
+Sergiev Posad,2024-11-24 21:00:00,-3.2,2,Ветер дующий с западо-северо-запада,0,12,none,Осадков нет,,aligned,SP,535
+Sergiev Posad,2024-11-24 22:00:00,-3.2,3,Ветер дующий с запада,,,missing,,,aligned,SP,536
+Sergiev Posad,2024-11-24 23:00:00,-3.2,1,Ветер дующий с запада,,,missing,,,aligned,SP,537
+Sergiev Posad,2024-11-25 00:00:00,-3.1,2,Ветер дующий с запада,,,missing,,,aligned,SP,538
+Sergiev Posad,2024-11-25 01:00:00,-3,2,Ветер дующий с запада,,,missing,,,aligned,SP,539
+Sergiev Posad,2024-11-25 02:00:00,-2.9,0,Штиль безветрие,,,missing,,,aligned,SP,540
+Sergiev Posad,2024-11-25 03:00:00,-2.7,1,Ветер дующий с запада,,,missing,,,aligned,SP,541
+Sergiev Posad,2024-11-25 04:00:00,-2.6,1,Ветер дующий с запада,,,missing,,,aligned,SP,542
+Sergiev Posad,2024-11-25 05:00:00,-2.8,1,Ветер дующий с запада,,,missing,,,aligned,SP,543
+Sergiev Posad,2024-11-25 06:00:00,-3.1,2,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,SP,544
+Sergiev Posad,2024-11-25 07:00:00,-3.3,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,545
+Sergiev Posad,2024-11-25 08:00:00,-3.7,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,546
+Sergiev Posad,2024-11-25 09:00:00,-3.9,1,Ветер дующий с юго-юго-запада,0,12,none,Осадков нет,,aligned,SP,547
+Sergiev Posad,2024-11-25 10:00:00,-4,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,548
+Sergiev Posad,2024-11-25 11:00:00,-3.9,2,Ветер дующий с юга,,,missing,,,aligned,SP,549
+Sergiev Posad,2024-11-25 12:00:00,-3.6,2,Ветер дующий с юга,,,missing,,,aligned,SP,550
+Sergiev Posad,2024-11-25 13:00:00,-3.6,1,Ветер дующий с юга,,,missing,,,aligned,SP,551
+Sergiev Posad,2024-11-25 14:00:00,-3.7,2,Ветер дующий с юга,,,missing,,,aligned,SP,552
+Sergiev Posad,2024-11-25 15:00:00,-4.1,2,Ветер дующий с юга,,,missing,,,aligned,SP,553
+Sergiev Posad,2024-11-25 16:00:00,-4.7,2,Ветер дующий с юга,,,missing,,,aligned,SP,554
+Sergiev Posad,2024-11-25 17:00:00,-4.5,2,Ветер дующий с юга,,,missing,,,aligned,SP,555
+Sergiev Posad,2024-11-25 18:00:00,-4.4,1,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,SP,556
+Sergiev Posad,2024-11-25 19:00:00,-4.2,2,Ветер дующий с юга,,,missing,,,aligned,SP,557
+Sergiev Posad,2024-11-25 20:00:00,-4,2,Ветер дующий с юга,,,missing,,,aligned,SP,558
+Sergiev Posad,2024-11-25 21:00:00,-3.9,2,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,SP,559
+Sergiev Posad,2024-11-25 22:00:00,-3.6,2,Ветер дующий с юга,,,missing,,,aligned,SP,560
+Sergiev Posad,2024-11-25 23:00:00,-3.5,2,Ветер дующий с юга,,,missing,,,aligned,SP,561
+Sergiev Posad,2024-11-26 00:00:00,-3.4,2,Ветер дующий с юга,,,missing,,,aligned,SP,562
+Sergiev Posad,2024-11-26 01:00:00,-3.3,2,Ветер дующий с юга,,,missing,,,aligned,SP,563
+Sergiev Posad,2024-11-26 02:00:00,-3.3,2,Ветер дующий с юга,,,missing,,,aligned,SP,564
+Sergiev Posad,2024-11-26 03:00:00,-3.4,2,Ветер дующий с юга,,,missing,,,aligned,SP,565
+Sergiev Posad,2024-11-26 04:00:00,-3.2,3,Ветер дующий с юга,,,missing,,,aligned,SP,566
+Sergiev Posad,2024-11-26 05:00:00,-3.3,2,Ветер дующий с юга,,,missing,,,aligned,SP,567
+Sergiev Posad,2024-11-26 06:00:00,-3.2,2,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,SP,568
+Sergiev Posad,2024-11-26 07:00:00,-3.2,1,Ветер дующий с юга,,,missing,,,aligned,SP,569
+Sergiev Posad,2024-11-26 08:00:00,-3.1,1,Ветер дующий с юга,,,missing,,,aligned,SP,570
+Sergiev Posad,2024-11-26 09:00:00,-3,2,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,SP,571
+Sergiev Posad,2024-11-26 10:00:00,-2.9,2,Ветер дующий с юга,,,missing,,,aligned,SP,572
+Sergiev Posad,2024-11-26 11:00:00,-2.7,3,Ветер дующий с юга,,,missing,,,aligned,SP,573
+Sergiev Posad,2024-11-26 12:00:00,-1.9,2,Ветер дующий с юга,,,missing,,,aligned,SP,574
+Sergiev Posad,2024-11-26 13:00:00,-1.3,1,Ветер дующий с юга,,,missing,,,aligned,SP,575
+Sergiev Posad,2024-11-26 14:00:00,-1.3,3,Ветер дующий с юга,,,missing,,,aligned,SP,576
+Sergiev Posad,2024-11-26 15:00:00,-0.3,2,Ветер дующий с юга,,,missing,,,aligned,SP,577
+Sergiev Posad,2024-11-26 16:00:00,-0.8,2,Ветер дующий с юга,,,missing,,,aligned,SP,578
+Sergiev Posad,2024-11-26 17:00:00,-1.7,2,Ветер дующий с юга,,,missing,,,aligned,SP,579
+Sergiev Posad,2024-11-26 18:00:00,-2.7,3,Ветер дующий с юго-юго-востока,0,12,none,Осадков нет,,aligned,SP,580
+Sergiev Posad,2024-11-26 19:00:00,-3.8,2,Ветер дующий с юга,,,missing,,,aligned,SP,581
+Sergiev Posad,2024-11-26 20:00:00,-5.1,2,Ветер дующий с юга,,,missing,,,aligned,SP,582
+Sergiev Posad,2024-11-26 21:00:00,-6.1,2,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,SP,583
+Sergiev Posad,2024-11-26 22:00:00,-7,2,Ветер дующий с юга,,,missing,,,aligned,SP,584
+Sergiev Posad,2024-11-26 23:00:00,-7.4,1,Ветер дующий с юга,,,missing,,,aligned,SP,585
+Sergiev Posad,2024-11-27 00:00:00,-7.4,1,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,586
+Sergiev Posad,2024-11-27 01:00:00,-7.3,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,587
+Sergiev Posad,2024-11-27 02:00:00,-7.2,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,588
+Sergiev Posad,2024-11-27 03:00:00,-7,2,Ветер дующий с юга,,,missing,,,aligned,SP,589
+Sergiev Posad,2024-11-27 04:00:00,-6.9,2,Ветер дующий с юга,,,missing,,,aligned,SP,590
+Sergiev Posad,2024-11-27 05:00:00,-6.7,1,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,591
+Sergiev Posad,2024-11-27 06:00:00,-6.6,1,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,SP,592
+Sergiev Posad,2024-11-27 07:00:00,-6.5,2,Ветер дующий с юга,,,missing,,,aligned,SP,593
+Sergiev Posad,2024-11-27 08:00:00,-6.1,2,Ветер дующий с юга,,,missing,,,aligned,SP,594
+Sergiev Posad,2024-11-27 09:00:00,-5.9,1,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,SP,595
+Sergiev Posad,2024-11-27 10:00:00,-5.3,2,Ветер дующий с юга,,,missing,,,aligned,SP,596
+Sergiev Posad,2024-11-27 11:00:00,-4.9,2,Ветер дующий с юга,,,missing,,,aligned,SP,597
+Sergiev Posad,2024-11-27 12:00:00,-4.5,1,Ветер дующий с юга,,,missing,,,aligned,SP,598
+Sergiev Posad,2024-11-27 13:00:00,-4.4,1,Ветер дующий с юга,,,missing,,,aligned,SP,599
+Sergiev Posad,2024-11-27 14:00:00,-4.2,1,Ветер дующий с юга,,,missing,,,aligned,SP,600
+Sergiev Posad,2024-11-27 15:00:00,-4.1,1,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,601
+Sergiev Posad,2024-11-27 16:00:00,-4,1,Ветер дующий с юга,,,missing,,,aligned,SP,602
+Sergiev Posad,2024-11-27 17:00:00,-4,1,Ветер дующий с юга,,,missing,,,aligned,SP,603
+Sergiev Posad,2024-11-27 18:00:00,-3.9,1,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,SP,604
+Sergiev Posad,2024-11-27 19:00:00,-4,1,Ветер дующий с юга,,,missing,,,aligned,SP,605
+Sergiev Posad,2024-11-27 20:00:00,-4.1,1,Ветер дующий с юга,,,missing,,,aligned,SP,606
+Sergiev Posad,2024-11-27 21:00:00,-4.1,1,Ветер дующий с юго-юго-востока,0,12,none,Осадков нет,,aligned,SP,607
+Sergiev Posad,2024-11-27 22:00:00,-4.1,1,Ветер дующий с юга,,,missing,,,aligned,SP,608
+Sergiev Posad,2024-11-27 23:00:00,-4.3,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,609
+Sergiev Posad,2024-11-28 00:00:00,-4.1,1,Ветер дующий с юга,,,missing,,,aligned,SP,610
+Sergiev Posad,2024-11-28 01:00:00,-4,1,Ветер дующий с юга,,,missing,,,aligned,SP,611
+Sergiev Posad,2024-11-28 02:00:00,-4,0,Штиль безветрие,,,missing,,,aligned,SP,612
+Sergiev Posad,2024-11-28 03:00:00,-3.9,1,Ветер дующий с юга,,,missing,,,aligned,SP,613
+Sergiev Posad,2024-11-28 04:00:00,-4,1,Ветер дующий с юга,,,missing,,,aligned,SP,614
+Sergiev Posad,2024-11-28 05:00:00,-3.9,1,Ветер дующий с юго-востока,,,missing,,,aligned,SP,615
+Sergiev Posad,2024-11-28 06:00:00,-3.9,1,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,SP,616
+Sergiev Posad,2024-11-28 07:00:00,-3.8,1,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,617
+Sergiev Posad,2024-11-28 08:00:00,-3.7,1,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,618
+Sergiev Posad,2024-11-28 09:00:00,-3.6,1,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,SP,619
+Sergiev Posad,2024-11-28 10:00:00,-3.4,1,Ветер дующий с юга,,,missing,,,aligned,SP,620
+Sergiev Posad,2024-11-28 11:00:00,-3.3,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,621
+Sergiev Posad,2024-11-28 12:00:00,-3.1,0,Штиль безветрие,,,missing,,,aligned,SP,622
+Sergiev Posad,2024-11-28 13:00:00,-2.8,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,623
+Sergiev Posad,2024-11-28 14:00:00,-2.6,0,Штиль безветрие,,,missing,,,aligned,SP,624
+Sergiev Posad,2024-11-28 15:00:00,-2.8,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,625
+Sergiev Posad,2024-11-28 16:00:00,-2.8,0,Штиль безветрие,,,missing,,,aligned,SP,626
+Sergiev Posad,2024-11-28 17:00:00,-2.9,0,Штиль безветрие,,,missing,,,aligned,SP,627
+Sergiev Posad,2024-11-28 18:00:00,-3.1,1,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,SP,628
+Sergiev Posad,2024-11-28 19:00:00,-3.4,0,Штиль безветрие,,,missing,,,aligned,SP,629
+Sergiev Posad,2024-11-28 20:00:00,-3.3,0,Штиль безветрие,,,missing,,,aligned,SP,630
+Sergiev Posad,2024-11-28 21:00:00,-3.1,0,Штиль безветрие,0,12,none,Осадков нет,,aligned,SP,631
+Sergiev Posad,2024-11-28 22:00:00,-3,0,Штиль безветрие,,,missing,,,aligned,SP,632
+Sergiev Posad,2024-11-28 23:00:00,-2.8,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,633
+Sergiev Posad,2024-11-29 00:00:00,-2.8,1,Ветер дующий с запада,,,missing,,,aligned,SP,634
+Sergiev Posad,2024-11-29 01:00:00,-2.9,1,Ветер дующий с запада,,,missing,,,aligned,SP,635
+Sergiev Posad,2024-11-29 02:00:00,-2.9,1,Ветер дующий с запада,,,missing,,,aligned,SP,636
+Sergiev Posad,2024-11-29 03:00:00,-3,1,Ветер дующий с запада,,,missing,,,aligned,SP,637
+Sergiev Posad,2024-11-29 04:00:00,-2.9,1,Ветер дующий с запада,,,missing,,,aligned,SP,638
+Sergiev Posad,2024-11-29 05:00:00,-2.7,1,Ветер дующий с запада,,,missing,,,aligned,SP,639
+Sergiev Posad,2024-11-29 06:00:00,-2.5,1,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,SP,640
+Sergiev Posad,2024-11-29 07:00:00,-2.2,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,641
+Sergiev Posad,2024-11-29 08:00:00,-1.8,1,Ветер дующий с запада,,,missing,,,aligned,SP,642
+Sergiev Posad,2024-11-29 09:00:00,-1.3,1,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,SP,643
+Sergiev Posad,2024-11-29 10:00:00,-0.9,0,Штиль безветрие,,,missing,,,aligned,SP,644
+Sergiev Posad,2024-11-29 11:00:00,-0.6,0,Штиль безветрие,,,missing,,,aligned,SP,645
+Sergiev Posad,2024-11-29 12:00:00,-0.3,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,646
+Sergiev Posad,2024-11-29 13:00:00,-0.1,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,647
+Sergiev Posad,2024-11-29 14:00:00,0.1,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,648
+Sergiev Posad,2024-11-29 15:00:00,0.1,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,649
+Sergiev Posad,2024-11-29 16:00:00,0.1,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,650
+Sergiev Posad,2024-11-29 17:00:00,0.1,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,651
+Sergiev Posad,2024-11-29 18:00:00,0.1,2,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,SP,652
+Sergiev Posad,2024-11-29 19:00:00,0,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,653
+Sergiev Posad,2024-11-29 20:00:00,0,2,Ветер дующий с запада,,,missing,,,aligned,SP,654
+Sergiev Posad,2024-11-29 21:00:00,0,2,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,SP,655
+Sergiev Posad,2024-11-29 22:00:00,-0.1,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,656
+Sergiev Posad,2024-11-29 23:00:00,-0.1,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,657
+Sergiev Posad,2024-11-30 00:00:00,-0.2,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,658
+Sergiev Posad,2024-11-30 01:00:00,-0.2,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,659
+Sergiev Posad,2024-11-30 02:00:00,-0.2,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,660
+Sergiev Posad,2024-11-30 03:00:00,-0.3,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,661
+Sergiev Posad,2024-11-30 04:00:00,-0.3,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,662
+Sergiev Posad,2024-11-30 05:00:00,-0.1,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,663
+Sergiev Posad,2024-11-30 06:00:00,0,2,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,SP,664
+Sergiev Posad,2024-11-30 07:00:00,-0.1,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,665
+Sergiev Posad,2024-11-30 08:00:00,-0.2,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,666
+Sergiev Posad,2024-11-30 09:00:00,-0.3,2,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,SP,667
+Sergiev Posad,2024-11-30 10:00:00,-0.2,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,668
+Sergiev Posad,2024-11-30 11:00:00,-0.1,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,669
+Sergiev Posad,2024-11-30 12:00:00,0,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,670
+Sergiev Posad,2024-11-30 13:00:00,0.2,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,671
+Sergiev Posad,2024-11-30 14:00:00,0.2,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,672
+Sergiev Posad,2024-11-30 15:00:00,0.2,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,673
+Sergiev Posad,2024-11-30 16:00:00,0.1,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,674
+Sergiev Posad,2024-11-30 17:00:00,0.1,2,Ветер дующий с запада,,,missing,,,aligned,SP,675
+Sergiev Posad,2024-11-30 18:00:00,0,1,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,SP,676
+Sergiev Posad,2024-11-30 19:00:00,-0.1,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,677
+Sergiev Posad,2024-11-30 20:00:00,-0.1,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,678
+Sergiev Posad,2024-11-30 21:00:00,0,1,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,SP,679
+Sergiev Posad,2024-11-30 22:00:00,-0.1,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,680
+Sergiev Posad,2024-11-30 23:00:00,-0.1,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,681
+Sergiev Posad,2024-12-01 00:00:00,-0.2,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,682
+Sergiev Posad,2024-12-01 01:00:00,-0.4,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,683
+Sergiev Posad,2024-12-01 02:00:00,-0.4,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,684
+Sergiev Posad,2024-12-01 03:00:00,-0.4,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,685
+Sergiev Posad,2024-12-01 04:00:00,-0.3,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,686
+Sergiev Posad,2024-12-01 05:00:00,-0.2,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,687
+Sergiev Posad,2024-12-01 06:00:00,-0.1,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,SP,688
+Sergiev Posad,2024-12-01 07:00:00,0,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,689
+Sergiev Posad,2024-12-01 08:00:00,0.2,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,690
+Sergiev Posad,2024-12-01 09:00:00,0.3,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,SP,691
+Sergiev Posad,2024-12-01 10:00:00,0.4,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,692
+Sergiev Posad,2024-12-01 11:00:00,0.5,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,693
+Sergiev Posad,2024-12-01 12:00:00,0.7,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,694
+Sergiev Posad,2024-12-01 13:00:00,0.8,3,Ветер дующий с запада,,,missing,,,aligned,SP,695
+Sergiev Posad,2024-12-01 14:00:00,0.7,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,696
+Sergiev Posad,2024-12-03 16:00:00,-0.2,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,697
+Sergiev Posad,2024-12-03 17:00:00,-0.2,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,698
+Sergiev Posad,2024-12-03 18:00:00,-0.1,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,699
+Sergiev Posad,2024-12-03 19:00:00,-0.1,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,700
+Sergiev Posad,2024-12-03 20:00:00,-0.1,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,701
+Sergiev Posad,2024-12-03 21:00:00,-0.1,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,702
+Sergiev Posad,2024-12-03 22:00:00,-0.2,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,703
+Sergiev Posad,2024-12-03 23:00:00,-0.2,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,704
+Sergiev Posad,2024-12-04 00:00:00,-0.2,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,705
+Sergiev Posad,2024-12-04 01:00:00,-0.2,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,706
+Sergiev Posad,2024-12-04 02:00:00,-0.6,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,707
+Sergiev Posad,2024-12-04 03:00:00,-0.7,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,708
+Sergiev Posad,2024-12-04 04:00:00,-0.9,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,709
+Sergiev Posad,2024-12-04 05:00:00,-0.7,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,710
+Sergiev Posad,2024-12-04 06:00:00,-0.9,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,711
+Sergiev Posad,2024-12-04 07:00:00,-1.1,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,712
+Sergiev Posad,2024-12-04 08:00:00,-1,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,713
+Sergiev Posad,2024-12-04 09:00:00,-0.8,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,714
+Sergiev Posad,2024-12-04 10:00:00,-0.7,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,715
+Sergiev Posad,2024-12-04 11:00:00,-0.5,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,716
+Sergiev Posad,2024-12-04 12:00:00,-0.2,2,Ветер дующий с запада,,,missing,,,aligned,SP,717
+Sergiev Posad,2024-12-04 13:00:00,0,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,718
+Sergiev Posad,2024-12-04 14:00:00,-0.6,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,719
+Sergiev Posad,2024-12-04 15:00:00,-1.8,1,Ветер дующий с северо-северо-запада,,,missing,,,aligned,SP,720
+Sergiev Posad,2024-12-04 16:00:00,-2.9,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,721
+Sergiev Posad,2024-12-04 17:00:00,-4,0,Штиль безветрие,,,missing,,,aligned,SP,722
+Sergiev Posad,2024-12-04 18:00:00,-4.4,1,Ветер дующий с севера,,,missing,,,aligned,SP,723
+Sergiev Posad,2024-12-04 19:00:00,-3.4,1,Ветер дующий с севера,,,missing,,,aligned,SP,724
+Sergiev Posad,2024-12-04 20:00:00,-4,1,Ветер дующий с востоко-северо-востока,,,missing,,,aligned,SP,725
+Sergiev Posad,2024-12-04 21:00:00,-4.9,0,Штиль безветрие,,,missing,,,aligned,SP,726
+Sergiev Posad,2024-12-04 22:00:00,-5.3,1,Ветер дующий с северо-востока,,,missing,,,aligned,SP,727
+Sergiev Posad,2024-12-04 23:00:00,-5.8,1,Ветер дующий с северо-северо-востока,,,missing,,,aligned,SP,728
+Sergiev Posad,2024-12-05 00:00:00,-6.4,1,Ветер дующий с северо-востока,,,missing,,,aligned,SP,729
+Sergiev Posad,2024-12-05 01:00:00,-7,1,Ветер дующий с северо-северо-востока,,,missing,,,aligned,SP,730
+Sergiev Posad,2024-12-05 02:00:00,-7.3,0,Штиль безветрие,,,missing,,,aligned,SP,731
+Sergiev Posad,2024-12-05 03:00:00,-8.1,0,Штиль безветрие,,,missing,,,aligned,SP,732
+Sergiev Posad,2024-12-05 04:00:00,-8.3,0,Штиль безветрие,,,missing,,,aligned,SP,733
+Sergiev Posad,2024-12-05 05:00:00,-8.8,0,Штиль безветрие,,,missing,,,aligned,SP,734
+Sergiev Posad,2024-12-05 06:00:00,-8.9,0,Штиль безветрие,,,missing,,,aligned,SP,735
+Sergiev Posad,2024-12-05 07:00:00,-9.1,1,Ветер дующий с северо-северо-востока,,,missing,,,aligned,SP,736
+Sergiev Posad,2024-12-05 08:00:00,-9.2,0,Штиль безветрие,,,missing,,,aligned,SP,737
+Sergiev Posad,2024-12-05 09:00:00,-9.6,0,Штиль безветрие,,,missing,,,aligned,SP,738
+Sergiev Posad,2024-12-05 10:00:00,-7.9,0,Штиль безветрие,,,missing,,,aligned,SP,739
+Sergiev Posad,2024-12-05 11:00:00,-6.3,1,Ветер дующий с востоко-северо-востока,,,missing,,,aligned,SP,740
+Sergiev Posad,2024-12-05 12:00:00,-5.7,1,Ветер дующий с востоко-северо-востока,,,missing,,,aligned,SP,741
+Sergiev Posad,2024-12-05 13:00:00,-5.7,1,Ветер дующий с востока,,,missing,,,aligned,SP,742
+Sergiev Posad,2024-12-05 14:00:00,-6.2,1,Ветер дующий с востока,,,missing,,,aligned,SP,743
+Sergiev Posad,2024-12-05 15:00:00,-6.7,1,Ветер дующий с востока,,,missing,,,aligned,SP,744
+Sergiev Posad,2024-12-05 16:00:00,-7.1,1,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,745
+Sergiev Posad,2024-12-05 17:00:00,-7.4,1,Ветер дующий с востока,,,missing,,,aligned,SP,746
+Sergiev Posad,2024-12-05 18:00:00,-7.2,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,747
+Sergiev Posad,2024-12-05 19:00:00,-7.1,3,Ветер дующий с востока,,,missing,,,aligned,SP,748
+Sergiev Posad,2024-12-05 20:00:00,-7.2,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,749
+Sergiev Posad,2024-12-05 21:00:00,-7,1,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,750
+Sergiev Posad,2024-12-05 22:00:00,-6.8,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,751
+Sergiev Posad,2024-12-05 23:00:00,-6.4,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,752
+Sergiev Posad,2024-12-06 00:00:00,-6.1,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,753
+Sergiev Posad,2024-12-06 01:00:00,-5.9,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,754
+Sergiev Posad,2024-12-06 02:00:00,-6,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,755
+Sergiev Posad,2024-12-06 03:00:00,-6.2,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,756
+Sergiev Posad,2024-12-06 04:00:00,-6.6,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,757
+Sergiev Posad,2024-12-06 05:00:00,-6.7,1,Ветер дующий с юго-востока,,,missing,,,aligned,SP,758
+Sergiev Posad,2024-12-06 06:00:00,-7.1,3,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,759
+Sergiev Posad,2024-12-06 07:00:00,-7,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,760
+Sergiev Posad,2024-12-06 08:00:00,-7.3,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,761
+Sergiev Posad,2024-12-06 09:00:00,-7.5,3,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,762
+Sergiev Posad,2024-12-06 10:00:00,-7.5,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,763
+Sergiev Posad,2024-12-06 11:00:00,-7,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,764
+Sergiev Posad,2024-12-06 12:00:00,-6.7,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,765
+Sergiev Posad,2024-12-06 13:00:00,-6.7,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,766
+Sergiev Posad,2024-12-06 14:00:00,-6.5,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,767
+Sergiev Posad,2024-12-06 15:00:00,-6.4,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,768
+Sergiev Posad,2024-12-06 16:00:00,-6.4,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,769
+Sergiev Posad,2024-12-06 17:00:00,-6.3,1,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,770
+Sergiev Posad,2024-12-06 18:00:00,-6.4,3,Ветер дующий с востока,,,missing,,,aligned,SP,771
+Sergiev Posad,2024-12-06 19:00:00,-6.1,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,772
+Sergiev Posad,2024-12-06 20:00:00,-6,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,773
+Sergiev Posad,2024-12-06 21:00:00,-5.9,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,774
+Sergiev Posad,2024-12-06 22:00:00,-5.7,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,775
+Sergiev Posad,2024-12-06 23:00:00,-5.7,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,776
+Sergiev Posad,2024-12-07 00:00:00,-5.6,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,777
+Sergiev Posad,2024-12-07 01:00:00,-5.6,3,Ветер дующий с юго-востока,,,missing,,,aligned,SP,778
+Sergiev Posad,2024-12-07 02:00:00,-5.6,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,779
+Sergiev Posad,2024-12-07 03:00:00,-5.6,3,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,780
+Sergiev Posad,2024-12-07 04:00:00,-5.5,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,781
+Sergiev Posad,2024-12-07 05:00:00,-5.5,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,782
+Sergiev Posad,2024-12-07 06:00:00,-5.4,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,783
+Sergiev Posad,2024-12-07 07:00:00,-5.3,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,784
+Sergiev Posad,2024-12-07 08:00:00,-5.4,3,Ветер дующий с юго-востока,,,missing,,,aligned,SP,785
+Sergiev Posad,2024-12-07 09:00:00,-5.2,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,786
+Sergiev Posad,2024-12-07 10:00:00,-5.2,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,787
+Sergiev Posad,2024-12-07 11:00:00,-5,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,788
+Sergiev Posad,2024-12-07 12:00:00,-4.8,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,789
+Sergiev Posad,2024-12-07 13:00:00,-4.7,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,790
+Sergiev Posad,2024-12-07 14:00:00,-4.8,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,791
+Sergiev Posad,2024-12-07 15:00:00,-4.7,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,792
+Sergiev Posad,2024-12-07 16:00:00,-4.8,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,793
+Sergiev Posad,2024-12-07 17:00:00,-4.8,2,Ветер дующий с юго-востока,,,missing,,,aligned,SP,794
+Sergiev Posad,2024-12-07 18:00:00,-4.6,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,795
+Sergiev Posad,2024-12-07 19:00:00,-4.5,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,796
+Sergiev Posad,2024-12-07 20:00:00,-4.4,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,797
+Sergiev Posad,2024-12-07 21:00:00,-4.1,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,798
+Sergiev Posad,2024-12-07 22:00:00,-3.9,3,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,799
+Sergiev Posad,2024-12-07 23:00:00,-3.6,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,800
+Sergiev Posad,2024-12-08 00:00:00,-3.3,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,801
+Sergiev Posad,2024-12-08 01:00:00,-3.1,2,Ветер дующий с юга,,,missing,,,aligned,SP,802
+Sergiev Posad,2024-12-08 02:00:00,-3,2,Ветер дующий с юга,,,missing,,,aligned,SP,803
+Sergiev Posad,2024-12-08 03:00:00,-3,2,Ветер дующий с юга,,,missing,,,aligned,SP,804
+Sergiev Posad,2024-12-08 04:00:00,-3.1,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,805
+Sergiev Posad,2024-12-08 05:00:00,-3.2,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,806
+Sergiev Posad,2024-12-08 06:00:00,-3.3,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,807
+Sergiev Posad,2024-12-08 07:00:00,-3.3,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,808
+Sergiev Posad,2024-12-08 08:00:00,-3.4,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,809
+Sergiev Posad,2024-12-08 09:00:00,-3.4,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,810
+Sergiev Posad,2024-12-08 10:00:00,-3.3,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,811
+Sergiev Posad,2024-12-08 11:00:00,-3.3,2,Ветер дующий с юга,,,missing,,,aligned,SP,812
+Sergiev Posad,2024-12-08 12:00:00,-3.3,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,813
+Sergiev Posad,2024-12-08 13:00:00,-3.3,2,Ветер дующий с юга,,,missing,,,aligned,SP,814
+Sergiev Posad,2024-12-08 14:00:00,-3.5,3,Ветер дующий с юга,,,missing,,,aligned,SP,815
+Sergiev Posad,2024-12-08 15:00:00,-3.7,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,816
+Sergiev Posad,2024-12-08 16:00:00,-4.1,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,817
+Sergiev Posad,2024-12-08 17:00:00,-4.4,2,Ветер дующий с юга,,,missing,,,aligned,SP,818
+Sergiev Posad,2024-12-08 18:00:00,-4.6,2,Ветер дующий с юга,,,missing,,,aligned,SP,819
+Sergiev Posad,2024-12-08 19:00:00,-4.7,2,Ветер дующий с юга,,,missing,,,aligned,SP,820
+Sergiev Posad,2024-12-08 20:00:00,-4.6,2,Ветер дующий с юга,,,missing,,,aligned,SP,821
+Sergiev Posad,2024-12-08 21:00:00,-4.7,2,Ветер дующий с юга,,,missing,,,aligned,SP,822
+Sergiev Posad,2024-12-08 22:00:00,-4.7,2,Ветер дующий с юга,,,missing,,,aligned,SP,823
+Sergiev Posad,2024-12-08 23:00:00,-4.6,2,Ветер дующий с юга,,,missing,,,aligned,SP,824
+Sergiev Posad,2024-12-09 00:00:00,-4.4,1,Ветер дующий с юга,,,missing,,,aligned,SP,825
+Sergiev Posad,2024-12-09 01:00:00,-4.2,2,Ветер дующий с юга,,,missing,,,aligned,SP,826
+Sergiev Posad,2024-12-09 02:00:00,-4.1,2,Ветер дующий с юга,,,missing,,,aligned,SP,827
+Sergiev Posad,2024-12-09 03:00:00,-3.9,1,Ветер дующий с юга,,,missing,,,aligned,SP,828
+Sergiev Posad,2024-12-09 04:00:00,-3.7,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,829
+Sergiev Posad,2024-12-09 05:00:00,-3.6,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,830
+Sergiev Posad,2024-12-09 06:00:00,-3.4,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,831
+Sergiev Posad,2024-12-09 07:00:00,-3.3,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,832
+Sergiev Posad,2024-12-09 08:00:00,-3.3,1,Ветер дующий с юга,,,missing,,,aligned,SP,833
+Sergiev Posad,2024-12-09 09:00:00,-3.1,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,834
+Sergiev Posad,2024-12-09 10:00:00,-2.8,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,835
+Sergiev Posad,2024-12-09 11:00:00,-2.6,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,836
+Sergiev Posad,2024-12-09 12:00:00,-2.4,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,837
+Sergiev Posad,2024-12-09 13:00:00,-2.4,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,838
+Sergiev Posad,2024-12-09 20:00:00,-3,1,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,839
+Sergiev Posad,2024-12-09 21:00:00,-2.7,1,Ветер дующий с севера,,,missing,,,aligned,SP,840
+Sergiev Posad,2024-12-09 22:00:00,-2.7,1,Ветер дующий с севера,,,missing,,,aligned,SP,841
+Sergiev Posad,2024-12-09 23:00:00,-3.3,1,Ветер дующий с севера,,,missing,,,aligned,SP,842
+Sergiev Posad,2024-12-10 00:00:00,-3.9,1,Ветер дующий с северо-северо-запада,,,missing,,,aligned,SP,843
+Sergiev Posad,2024-12-10 01:00:00,-4.1,1,Ветер дующий с севера,,,missing,,,aligned,SP,844
+Sergiev Posad,2024-12-10 02:00:00,-4.4,1,Ветер дующий с северо-востока,,,missing,,,aligned,SP,845
+Sergiev Posad,2024-12-10 03:00:00,-4.3,1,Ветер дующий с северо-северо-востока,,,missing,,,aligned,SP,846
+Sergiev Posad,2024-12-10 04:00:00,-4.6,1,Ветер дующий с северо-северо-востока,,,missing,,,aligned,SP,847
+Sergiev Posad,2024-12-10 05:00:00,-4.8,1,Ветер дующий с северо-северо-востока,,,missing,,,aligned,SP,848
+Sergiev Posad,2024-12-10 06:00:00,-4.6,0,Штиль безветрие,,,missing,,,aligned,SP,849
+Sergiev Posad,2024-12-10 07:00:00,-5,0,Штиль безветрие,,,missing,,,aligned,SP,850
+Sergiev Posad,2024-12-10 08:00:00,-5.1,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,851
+Sergiev Posad,2024-12-10 09:00:00,-5.2,1,Ветер дующий с запада,,,missing,,,aligned,SP,852
+Sergiev Posad,2024-12-10 10:00:00,-5,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,853
+Sergiev Posad,2024-12-10 11:00:00,-4.5,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,854
+Sergiev Posad,2024-12-10 12:00:00,-4.1,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,855
+Sergiev Posad,2024-12-10 13:00:00,-3.7,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,856
+Sergiev Posad,2024-12-10 21:00:00,-5.7,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,857
+Sergiev Posad,2024-12-10 22:00:00,-5.9,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,858
+Sergiev Posad,2024-12-10 23:00:00,-6.1,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,859
+Sergiev Posad,2024-12-11 00:00:00,-6.2,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,860
+Sergiev Posad,2024-12-11 01:00:00,-6,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,861
+Sergiev Posad,2024-12-11 02:00:00,-5.7,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,862
+Sergiev Posad,2024-12-11 03:00:00,-5.5,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,863
+Sergiev Posad,2024-12-11 04:00:00,-5.5,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,864
+Sergiev Posad,2024-12-11 05:00:00,-5.5,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,865
+Sergiev Posad,2024-12-11 06:00:00,-5.7,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,866
+Sergiev Posad,2024-12-11 07:00:00,-5.9,3,Ветер дующий с запада,,,missing,,,aligned,SP,867
+Sergiev Posad,2024-12-11 08:00:00,-6.4,3,Ветер дующий с запада,,,missing,,,aligned,SP,868
+Sergiev Posad,2024-12-11 09:00:00,-6.7,4,Ветер дующий с запада,,,missing,,,aligned,SP,869
+Sergiev Posad,2024-12-11 10:00:00,-6.6,3,Ветер дующий с запада,,,missing,,,aligned,SP,870
+Sergiev Posad,2024-12-11 11:00:00,-6.4,4,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,871
+Sergiev Posad,2024-12-11 12:00:00,-6.2,3,Ветер дующий с запада,,,missing,,,aligned,SP,872
+Sergiev Posad,2024-12-11 13:00:00,-6,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,873
+Sergiev Posad,2024-12-11 14:00:00,-5.7,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,874
+Sergiev Posad,2024-12-11 15:00:00,-5.4,3,Ветер дующий с запада,,,missing,,,aligned,SP,875
+Sergiev Posad,2024-12-11 16:00:00,-5.2,4,Ветер дующий с запада,,,missing,,,aligned,SP,876
+Sergiev Posad,2024-12-11 17:00:00,-4.9,2,Ветер дующий с запада,,,missing,,,aligned,SP,877
+Sergiev Posad,2024-12-11 18:00:00,-4.5,3,Ветер дующий с запада,,,missing,,,aligned,SP,878
+Sergiev Posad,2024-12-11 19:00:00,-4,3,Ветер дующий с запада,,,missing,,,aligned,SP,879
+Sergiev Posad,2024-12-11 20:00:00,-3.5,3,Ветер дующий с запада,,,missing,,,aligned,SP,880
+Sergiev Posad,2024-12-11 21:00:00,-3.3,3,Ветер дующий с запада,,,missing,,,aligned,SP,881
+Sergiev Posad,2024-12-11 22:00:00,-3,3,Ветер дующий с запада,,,missing,,,aligned,SP,882
+Sergiev Posad,2024-12-11 23:00:00,-3,2,Ветер дующий с запада,,,missing,,,aligned,SP,883
+Sergiev Posad,2024-12-12 00:00:00,-2.9,3,Ветер дующий с запада,,,missing,,,aligned,SP,884
+Sergiev Posad,2024-12-12 01:00:00,-3.9,3,Ветер дующий с запада,,,missing,,,aligned,SP,885
+Sergiev Posad,2024-12-12 02:00:00,-3.5,3,Ветер дующий с запада,,,missing,,,aligned,SP,886
+Sergiev Posad,2024-12-12 03:00:00,-3.4,3,Ветер дующий с запада,,,missing,,,aligned,SP,887
+Sergiev Posad,2024-12-12 04:00:00,-3.4,3,Ветер дующий с запада,,,missing,,,aligned,SP,888
+Sergiev Posad,2024-12-12 05:00:00,-3.3,3,Ветер дующий с запада,,,missing,,,aligned,SP,889
+Sergiev Posad,2024-12-12 06:00:00,-3.2,3,Ветер дующий с запада,,,missing,,,aligned,SP,890
+Sergiev Posad,2024-12-12 07:00:00,-3.3,3,Ветер дующий с запада,,,missing,,,aligned,SP,891
+Sergiev Posad,2024-12-12 08:00:00,-3.7,4,Ветер дующий с запада,,,missing,,,aligned,SP,892
+Sergiev Posad,2024-12-12 09:00:00,-3.7,3,Ветер дующий с запада,,,missing,,,aligned,SP,893
+Sergiev Posad,2024-12-12 10:00:00,-3.7,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,894
+Sergiev Posad,2024-12-12 11:00:00,-3.4,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,895
+Sergiev Posad,2024-12-12 13:00:00,-3.3,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,896
+Sergiev Posad,2024-12-12 14:00:00,-3.4,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,897
+Sergiev Posad,2024-12-12 15:00:00,-3.5,3,Ветер дующий с запада,,,missing,,,aligned,SP,898
+Sergiev Posad,2024-12-12 16:00:00,-3.7,3,Ветер дующий с запада,,,missing,,,aligned,SP,899
+Sergiev Posad,2024-12-12 17:00:00,-4,3,Ветер дующий с запада,,,missing,,,aligned,SP,900
+Sergiev Posad,2024-12-12 18:00:00,-4.5,3,Ветер дующий с запада,,,missing,,,aligned,SP,901
+Sergiev Posad,2024-12-12 19:00:00,-4.7,3,Ветер дующий с запада,,,missing,,,aligned,SP,902
+Sergiev Posad,2024-12-12 20:00:00,-4.8,2,Ветер дующий с запада,,,missing,,,aligned,SP,903
+Sergiev Posad,2024-12-12 21:00:00,-5,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,904
+Sergiev Posad,2024-12-12 22:00:00,-5,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,905
+Sergiev Posad,2024-12-12 23:00:00,-5.1,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,906
+Sergiev Posad,2024-12-13 00:00:00,-5.6,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,907
+Sergiev Posad,2024-12-13 01:00:00,-6.1,2,Ветер дующий с северо-запада,,,missing,,,aligned,SP,908
+Sergiev Posad,2024-12-13 02:00:00,-6.8,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,909
+Sergiev Posad,2024-12-13 03:00:00,-6.8,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,910
+Sergiev Posad,2024-12-13 04:00:00,-6.8,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,911
+Sergiev Posad,2024-12-13 05:00:00,-6.8,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,912
+Sergiev Posad,2024-12-13 06:00:00,-6.8,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,913
+Sergiev Posad,2024-12-13 07:00:00,-7,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,914
+Sergiev Posad,2024-12-13 08:00:00,-7.2,4,Ветер дующий с северо-запада,,,missing,,,aligned,SP,915
+Sergiev Posad,2024-12-13 09:00:00,-7.3,4,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,916
+Sergiev Posad,2024-12-13 10:00:00,-7.3,4,Ветер дующий с северо-запада,,,missing,,,aligned,SP,917
+Sergiev Posad,2024-12-13 11:00:00,-7.4,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,918
+Sergiev Posad,2024-12-13 12:00:00,-7.7,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,919
+Sergiev Posad,2024-12-13 13:00:00,-7.9,4,Ветер дующий с северо-запада,,,missing,,,aligned,SP,920
+Sergiev Posad,2024-12-13 14:00:00,-8.1,4,Ветер дующий с северо-запада,,,missing,,,aligned,SP,921
+Sergiev Posad,2024-12-13 15:00:00,-8.3,4,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,922
+Sergiev Posad,2024-12-13 16:00:00,-8.5,4,Ветер дующий с северо-запада,,,missing,,,aligned,SP,923
+Sergiev Posad,2024-12-13 17:00:00,-8.6,4,Ветер дующий с северо-запада,,,missing,,,aligned,SP,924
+Sergiev Posad,2024-12-13 18:00:00,-8.6,5,Ветер дующий с северо-запада,,,missing,,,aligned,SP,925
+Sergiev Posad,2024-12-13 19:00:00,-9,4,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,926
+Sergiev Posad,2024-12-13 20:00:00,-9.2,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,927
+Sergiev Posad,2024-12-13 21:00:00,-9.5,4,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,928
+Sergiev Posad,2024-12-13 22:00:00,-10.4,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,929
+Sergiev Posad,2024-12-13 23:00:00,-11.2,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,930
+Sergiev Posad,2024-12-14 00:00:00,-11.3,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,931
+Sergiev Posad,2024-12-14 01:00:00,-11.7,3,Ветер дующий с запада,,,missing,,,aligned,SP,932
+Sergiev Posad,2024-12-14 02:00:00,-12.7,3,Ветер дующий с запада,,,missing,,,aligned,SP,933
+Sergiev Posad,2024-12-14 03:00:00,-12.9,2,Ветер дующий с запада,,,missing,,,aligned,SP,934
+Sergiev Posad,2024-12-14 04:00:00,-11.7,3,Ветер дующий с запада,,,missing,,,aligned,SP,935
+Sergiev Posad,2024-12-14 05:00:00,-11.1,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,936
+Sergiev Posad,2024-12-14 06:00:00,-10.9,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,937
+Sergiev Posad,2024-12-14 07:00:00,-10.4,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,938
+Sergiev Posad,2024-12-14 08:00:00,-10.2,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,939
+Sergiev Posad,2024-12-14 09:00:00,-10.3,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,940
+Sergiev Posad,2024-12-14 10:00:00,-9.6,0,Штиль безветрие,,,missing,,,aligned,SP,941
+Sergiev Posad,2024-12-14 11:00:00,-8.9,1,Ветер дующий с юга,,,missing,,,aligned,SP,942
+Sergiev Posad,2024-12-14 12:00:00,-8.7,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,943
+Sergiev Posad,2024-12-14 13:00:00,-8,0,Штиль безветрие,,,missing,,,aligned,SP,944
+Sergiev Posad,2024-12-14 14:00:00,-7.7,0,Штиль безветрие,,,missing,,,aligned,SP,945
+Sergiev Posad,2024-12-14 15:00:00,-7.8,0,Штиль безветрие,,,missing,,,aligned,SP,946
+Sergiev Posad,2024-12-14 16:00:00,-8.4,1,Ветер дующий с юго-востока,,,missing,,,aligned,SP,947
+Sergiev Posad,2024-12-14 17:00:00,-8.5,1,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,948
+Sergiev Posad,2024-12-14 18:00:00,-8.7,1,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,949
+Sergiev Posad,2024-12-14 19:00:00,-8.5,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,950
+Sergiev Posad,2024-12-14 20:00:00,-8.2,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,951
+Sergiev Posad,2024-12-14 21:00:00,-7.7,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,952
+Sergiev Posad,2024-12-14 22:00:00,-7.2,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,953
+Sergiev Posad,2024-12-14 23:00:00,-6.9,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,954
+Sergiev Posad,2024-12-15 00:00:00,-6.4,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,955
+Sergiev Posad,2024-12-15 01:00:00,-5.8,3,Ветер дующий с юга,,,missing,,,aligned,SP,956
+Sergiev Posad,2024-12-15 02:00:00,-5.8,3,Ветер дующий с юга,,,missing,,,aligned,SP,957
+Sergiev Posad,2024-12-15 03:00:00,-5.6,3,Ветер дующий с юга,,,missing,,,aligned,SP,958
+Sergiev Posad,2024-12-15 04:00:00,-5.5,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,959
+Sergiev Posad,2024-12-15 05:00:00,-5.4,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,960
+Sergiev Posad,2024-12-15 06:00:00,-5.6,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,961
+Sergiev Posad,2024-12-15 07:00:00,-5.7,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,962
+Sergiev Posad,2024-12-15 08:00:00,-5.9,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,963
+Sergiev Posad,2024-12-15 09:00:00,-6,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,964
+Sergiev Posad,2024-12-15 10:00:00,-6,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,965
+Sergiev Posad,2024-12-15 11:00:00,-5.9,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,966
+Sergiev Posad,2024-12-15 12:00:00,-5.8,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,967
+Sergiev Posad,2024-12-15 13:00:00,-5.5,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,968
+Sergiev Posad,2024-12-15 14:00:00,-5.4,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,969
+Sergiev Posad,2024-12-15 15:00:00,-5.4,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,970
+Sergiev Posad,2024-12-15 16:00:00,-5.4,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,971
+Sergiev Posad,2024-12-15 17:00:00,-5.7,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,972
+Sergiev Posad,2024-12-15 18:00:00,-5.6,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,973
+Sergiev Posad,2024-12-15 19:00:00,-5.5,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,974
+Sergiev Posad,2024-12-15 20:00:00,-5.3,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,975
+Sergiev Posad,2024-12-15 21:00:00,-4.9,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,976
+Sergiev Posad,2024-12-15 22:00:00,-4.6,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,977
+Sergiev Posad,2024-12-15 23:00:00,-4.2,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,978
+Sergiev Posad,2024-12-16 00:00:00,-3.8,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,979
+Sergiev Posad,2024-12-16 01:00:00,-3.7,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,980
+Sergiev Posad,2024-12-16 02:00:00,-3.1,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,981
+Sergiev Posad,2024-12-16 03:00:00,-2.6,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,982
+Sergiev Posad,2024-12-16 04:00:00,-2.3,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,983
+Sergiev Posad,2024-12-16 05:00:00,-2.3,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,984
+Sergiev Posad,2024-12-16 06:00:00,-2.2,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,985
+Sergiev Posad,2024-12-16 07:00:00,-2.3,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,986
+Sergiev Posad,2024-12-16 08:00:00,-2.3,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,987
+Sergiev Posad,2024-12-16 09:00:00,-2.4,3,Ветер дующий с запада,,,missing,,,aligned,SP,988
+Sergiev Posad,2024-12-16 10:00:00,-3,2,Ветер дующий с запада,,,missing,,,aligned,SP,989
+Sergiev Posad,2024-12-16 11:00:00,-3,3,Ветер дующий с запада,,,missing,,,aligned,SP,990
+Sergiev Posad,2024-12-16 12:00:00,-2.8,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,991
+Sergiev Posad,2024-12-16 13:00:00,-2.9,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,992
+Sergiev Posad,2024-12-16 14:00:00,-2.6,1,Ветер дующий с юга,,,missing,,,aligned,SP,993
+Sergiev Posad,2024-12-16 15:00:00,-2.6,1,Ветер дующий с юга,,,missing,,,aligned,SP,994
+Sergiev Posad,2024-12-16 16:00:00,-2.5,2,Ветер дующий с юга,,,missing,,,aligned,SP,995
+Sergiev Posad,2024-12-16 17:00:00,-3,2,Ветер дующий с юга,,,missing,,,aligned,SP,996
+Sergiev Posad,2024-12-16 18:00:00,-3.2,3,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,997
+Sergiev Posad,2024-12-16 19:00:00,-3.2,3,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,998
+Sergiev Posad,2024-12-16 20:00:00,-3.2,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,999
+Sergiev Posad,2024-12-16 21:00:00,-3.1,2,Ветер дующий с юга,,,missing,,,aligned,SP,1000
+Sergiev Posad,2024-12-16 22:00:00,-3.2,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,1001
+Sergiev Posad,2024-12-16 23:00:00,-2.7,4,Ветер дующий с запада,,,missing,,,aligned,SP,1002
+Sergiev Posad,2024-12-17 00:00:00,-2.4,5,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,1003
+Sergiev Posad,2024-12-17 01:00:00,-2.2,4,Ветер дующий с запада,,,missing,,,aligned,SP,1004
+Sergiev Posad,2024-12-17 02:00:00,-2.3,3,Ветер дующий с запада,,,missing,,,aligned,SP,1005
+Sergiev Posad,2024-12-17 03:00:00,-1.9,4,Ветер дующий с запада,,,missing,,,aligned,SP,1006
+Sergiev Posad,2024-12-17 06:00:00,-1.5,4,Ветер дующий с запада,,,missing,,,aligned,SP,1007
+Sergiev Posad,2024-12-17 07:00:00,-1.2,4,Ветер дующий с запада,,,missing,,,aligned,SP,1008
+Sergiev Posad,2024-12-17 08:00:00,-0.9,4,Ветер дующий с запада,,,missing,,,aligned,SP,1009
+Sergiev Posad,2024-12-17 09:00:00,-0.9,5,Ветер дующий с запада,,,missing,,,aligned,SP,1010
+Sergiev Posad,2024-12-17 10:00:00,-0.7,5,Ветер дующий с запада,,,missing,,,aligned,SP,1011
+Sergiev Posad,2024-12-17 11:00:00,-0.6,4,Ветер дующий с запада,,,missing,,,aligned,SP,1012
+Sergiev Posad,2024-12-17 12:00:00,-0.4,6,Ветер дующий с запада,,,missing,,,aligned,SP,1013
+Sergiev Posad,2024-12-17 13:00:00,-1,4,Ветер дующий с запада,,,missing,,,aligned,SP,1014
+Sergiev Posad,2024-12-17 17:00:00,-2.4,3,Ветер дующий с запада,,,missing,,,aligned,SP,1015
+Sergiev Posad,2024-12-17 18:00:00,-3.9,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,1016
+Sergiev Posad,2024-12-17 19:00:00,-5.5,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,1017
+Sergiev Posad,2024-12-17 20:00:00,-6.9,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,1018
+Sergiev Posad,2024-12-17 21:00:00,-7.8,4,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,1019
+Sergiev Posad,2024-12-17 22:00:00,-8.4,4,Ветер дующий с запада,,,missing,,,aligned,SP,1020
+Sergiev Posad,2024-12-17 23:00:00,-8.9,4,Ветер дующий с запада,,,missing,,,aligned,SP,1021
+Sergiev Posad,2024-12-18 00:00:00,-9.2,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,1022
+Sergiev Posad,2024-12-18 01:00:00,-9.6,4,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,1023
+Sergiev Posad,2024-12-18 02:00:00,-10,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,1024
+Sergiev Posad,2024-12-18 03:00:00,-11,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,1025
+Sergiev Posad,2024-12-18 04:00:00,-11,4,Ветер дующий с северо-запада,,,missing,,,aligned,SP,1026
+Sergiev Posad,2024-12-18 05:00:00,-11.3,4,Ветер дующий с северо-запада,,,missing,,,aligned,SP,1027
+Sergiev Posad,2024-12-18 06:00:00,-11.5,3,Ветер дующий с северо-запада,,,missing,,,aligned,SP,1028
+Sergiev Posad,2024-12-18 07:00:00,-11.2,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,1029
+Sergiev Posad,2024-12-18 08:00:00,-11,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,1030
+Sergiev Posad,2024-12-18 18:00:00,-12.4,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,1031
+Sergiev Posad,2024-12-18 19:00:00,-12.7,4,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,1032
+Sergiev Posad,2024-12-18 20:00:00,-13.4,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,1033
+Sergiev Posad,2024-12-18 21:00:00,-13.9,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,1034
+Sergiev Posad,2024-12-18 22:00:00,-14.2,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,1035
+Sergiev Posad,2024-12-18 23:00:00,-14.7,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,1036
+Sergiev Posad,2024-12-19 00:00:00,-15.1,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,1037
+Sergiev Posad,2024-12-19 01:00:00,-15.1,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,1038
+Sergiev Posad,2024-12-19 02:00:00,-15.6,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,SP,1039
+Sergiev Posad,2024-12-19 03:00:00,-16.9,1,Ветер дующий с запада,,,missing,,,aligned,SP,1040
+Sergiev Posad,2024-12-19 04:00:00,-18.3,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,1041
+Sergiev Posad,2024-12-19 05:00:00,-18.9,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,1042
+Sergiev Posad,2024-12-19 06:00:00,-19,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,1043
+Sergiev Posad,2024-12-19 07:00:00,-18.8,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,1044
+Sergiev Posad,2024-12-19 08:00:00,-19.6,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,1045
+Sergiev Posad,2024-12-19 09:00:00,-19,0,Штиль безветрие,,,missing,,,aligned,SP,1046
+Sergiev Posad,2024-12-19 10:00:00,-17.8,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,1047
+Sergiev Posad,2024-12-19 11:00:00,-17.1,1,Ветер дующий с юга,,,missing,,,aligned,SP,1048
+Sergiev Posad,2024-12-19 12:00:00,-15,1,Ветер дующий с юга,,,missing,,,aligned,SP,1049
+Sergiev Posad,2024-12-19 13:00:00,-13.8,1,Ветер дующий с юга,,,missing,,,aligned,SP,1050
+Sergiev Posad,2024-12-19 14:00:00,-12.9,2,Ветер дующий с юга,,,missing,,,aligned,SP,1051
+Sergiev Posad,2024-12-19 15:00:00,-12.2,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,1052
+Sergiev Posad,2024-12-19 16:00:00,-11.6,3,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,1053
+Sergiev Posad,2024-12-19 17:00:00,-11.1,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,1054
+Sergiev Posad,2024-12-19 18:00:00,-10.5,3,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,1055
+Sergiev Posad,2024-12-19 19:00:00,-10.2,3,Ветер дующий с юга,,,missing,,,aligned,SP,1056
+Sergiev Posad,2024-12-19 20:00:00,-9.8,3,Ветер дующий с юга,,,missing,,,aligned,SP,1057
+Sergiev Posad,2024-12-19 21:00:00,-9.6,3,Ветер дующий с юга,,,missing,,,aligned,SP,1058
+Sergiev Posad,2024-12-19 22:00:00,-9.2,3,Ветер дующий с юга,,,missing,,,aligned,SP,1059
+Sergiev Posad,2024-12-19 23:00:00,-8.7,2,Ветер дующий с юга,,,missing,,,aligned,SP,1060
+Sergiev Posad,2024-12-20 00:00:00,-8.2,3,Ветер дующий с юга,,,missing,,,aligned,SP,1061
+Sergiev Posad,2024-12-20 01:00:00,-7.6,2,Ветер дующий с юга,,,missing,,,aligned,SP,1062
+Sergiev Posad,2024-12-20 02:00:00,-7.3,2,Ветер дующий с юга,,,missing,,,aligned,SP,1063
+Sergiev Posad,2024-12-20 03:00:00,-6.7,2,Ветер дующий с юга,,,missing,,,aligned,SP,1064
+Sergiev Posad,2024-12-20 08:00:00,-2.4,2,Ветер дующий с юга,,,missing,,,aligned,SP,1065
+Sergiev Posad,2024-12-20 20:00:00,1.5,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,1066
+Sergiev Posad,2024-12-20 21:00:00,1.5,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,1067
+Sergiev Posad,2024-12-20 22:00:00,1.5,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,1068
+Sergiev Posad,2024-12-20 23:00:00,1.5,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,1069
+Sergiev Posad,2024-12-21 00:00:00,1.5,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,1070
+Sergiev Posad,2024-12-21 01:00:00,1.4,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,1071
+Sergiev Posad,2024-12-21 02:00:00,1.2,2,Ветер дующий с юго-запада,,,missing,,,aligned,SP,1072
+Sergiev Posad,2024-12-21 03:00:00,0.8,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,1073
+Sergiev Posad,2024-12-21 04:00:00,0.4,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,1074
+Sergiev Posad,2024-12-21 05:00:00,0.7,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,1075
+Sergiev Posad,2024-12-21 06:00:00,1,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,1076
+Sergiev Posad,2024-12-21 07:00:00,1.1,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,1077
+Sergiev Posad,2024-12-21 08:00:00,0.7,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,1078
+Sergiev Posad,2024-12-21 09:00:00,0,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,1079
+Sergiev Posad,2024-12-21 10:00:00,0.2,4,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,1080
+Sergiev Posad,2024-12-21 11:00:00,0.5,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,1081
+Sergiev Posad,2024-12-21 12:00:00,0.7,4,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,1082
+Sergiev Posad,2024-12-21 13:00:00,1.1,5,Ветер дующий с запада,,,missing,,,aligned,SP,1083
+Sergiev Posad,2024-12-21 14:00:00,0.2,5,Ветер дующий с запада,,,missing,,,aligned,SP,1084
+Sergiev Posad,2024-12-21 15:00:00,-0.3,4,Ветер дующий с запада,,,missing,,,aligned,SP,1085
+Sergiev Posad,2024-12-21 16:00:00,-1,4,Ветер дующий с запада,,,missing,,,aligned,SP,1086
+Sergiev Posad,2024-12-21 17:00:00,-1.9,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,1087
+Sergiev Posad,2024-12-21 18:00:00,-2.6,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,SP,1088
+Sergiev Posad,2024-12-21 19:00:00,-3.8,1,Ветер дующий с юго-запада,,,missing,,,aligned,SP,1089
+Sergiev Posad,2024-12-21 20:00:00,-4.3,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,1090
+Sergiev Posad,2024-12-21 21:00:00,-5,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,1091
+Sergiev Posad,2024-12-21 22:00:00,-4.9,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,1092
+Sergiev Posad,2024-12-21 23:00:00,-5.4,1,Ветер дующий с юга,,,missing,,,aligned,SP,1093
+Sergiev Posad,2024-12-22 00:00:00,-5.8,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,1094
+Sergiev Posad,2024-12-22 01:00:00,-5.6,1,Ветер дующий с юга,,,missing,,,aligned,SP,1095
+Sergiev Posad,2024-12-22 02:00:00,-6.2,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,1096
+Sergiev Posad,2024-12-22 03:00:00,-5.7,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,1097
+Sergiev Posad,2024-12-22 06:00:00,-5.8,1,Ветер дующий с юга,,,missing,,,aligned,SP,1098
+Sergiev Posad,2024-12-22 09:00:00,-6,1,Ветер дующий с юга,,,missing,,,aligned,SP,1099
+Sergiev Posad,2024-12-22 12:00:00,-4.3,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,1100
+Sergiev Posad,2024-12-22 15:00:00,-3.9,3,Ветер дующий с юго-запада,,,missing,,,aligned,SP,1101
+Sergiev Posad,2024-12-23 00:00:00,-4.4,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,SP,1102
+Sergiev Posad,2024-12-23 03:00:00,-3.8,2,Ветер дующий с юга,,,missing,,,aligned,SP,1103
+Sergiev Posad,2024-12-23 06:00:00,-4.8,2,Ветер дующий с юга,,,missing,,,aligned,SP,1104
+Sergiev Posad,2024-12-23 09:00:00,-5.6,2,Ветер дующий с юга,,,missing,,,aligned,SP,1105
+Sergiev Posad,2024-12-23 12:00:00,-4.1,1,Ветер дующий с юга,,,missing,,,aligned,SP,1106
+Sergiev Posad,2024-12-23 13:00:00,-3.4,1,Ветер дующий с юга,,,missing,,,aligned,SP,1107
+Sergiev Posad,2024-12-23 14:00:00,-2.6,1,Ветер дующий с юга,,,missing,,,aligned,SP,1108
+Sergiev Posad,2024-12-23 15:00:00,-2.7,2,Ветер дующий с востока,,,missing,,,aligned,SP,1109
+Sergiev Posad,2024-12-23 16:00:00,-2.8,1,Ветер дующий с востока,,,missing,,,aligned,SP,1110
+Sergiev Posad,2024-12-23 17:00:00,-3.2,1,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,1111
+Sergiev Posad,2024-12-23 18:00:00,-3.1,1,Ветер дующий с юго-востока,,,missing,,,aligned,SP,1112
+Sergiev Posad,2024-12-23 19:00:00,-2.7,1,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,1113
+Sergiev Posad,2024-12-23 20:00:00,-2.4,1,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,1114
+Sergiev Posad,2024-12-23 21:00:00,-2.3,1,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,1115
+Sergiev Posad,2024-12-23 22:00:00,-2,1,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,1116
+Sergiev Posad,2024-12-23 23:00:00,-1.8,0,Штиль безветрие,,,missing,,,aligned,SP,1117
+Sergiev Posad,2024-12-24 00:00:00,-1.8,0,Штиль безветрие,,,missing,,,aligned,SP,1118
+Sergiev Posad,2024-12-24 01:00:00,-1.9,1,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,1119
+Sergiev Posad,2024-12-24 02:00:00,-1.8,1,Ветер дующий с востока,,,missing,,,aligned,SP,1120
+Sergiev Posad,2024-12-24 03:00:00,-1.4,1,Ветер дующий с востоко-северо-востока,,,missing,,,aligned,SP,1121
+Sergiev Posad,2024-12-24 04:00:00,-1.7,1,Ветер дующий с востоко-северо-востока,,,missing,,,aligned,SP,1122
+Sergiev Posad,2024-12-24 05:00:00,-1.3,1,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,SP,1123
+Sergiev Posad,2024-12-24 06:00:00,-1,0,Штиль безветрие,,,missing,,,aligned,SP,1124
+Sergiev Posad,2024-12-24 07:00:00,-0.9,1,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,1125
+Sergiev Posad,2024-12-24 08:00:00,-0.7,1,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,1126
+Sergiev Posad,2024-12-24 11:00:00,-0.5,1,Ветер дующий с юга,,,missing,,,aligned,SP,1127
+Sergiev Posad,2024-12-24 12:00:00,-0.3,1,Ветер дующий с юго-юго-востока,,,missing,,,aligned,SP,1128
+Sergiev Posad,2024-12-25 00:00:00,-0.5,1,Ветер дующий с запада,,,missing,,,aligned,SP,1129
+Pushkino,2024-11-01 00:00:00,1.7,2,Ветер дующий с юго-запада,,,missing,,,aligned,Push,2
+Pushkino,2024-11-01 03:00:00,2.2,2,Ветер дующий с юго-запада,,,missing,,,aligned,Push,3
+Pushkino,2024-11-01 06:00:00,1.9,1,Ветер дующий с юга,1,12,measured,1,,aligned,Push,4
+Pushkino,2024-11-01 09:00:00,2.6,1,Ветер дующий с юга,2,12,measured,2,,aligned,Push,5
+Pushkino,2024-11-01 12:00:00,4.3,1,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,Push,6
+Pushkino,2024-11-01 15:00:00,4.8,1,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,Push,7
+Pushkino,2024-11-01 18:00:00,8.2,3,Ветер дующий с юго-юго-запада,10,12,measured,10,,aligned,Push,8
+Pushkino,2024-11-01 21:00:00,6.5,2,Ветер дующий с юго-запада,17,12,measured,17,,aligned,Push,9
+Pushkino,2024-11-02 00:00:00,4.9,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,Push,10
+Pushkino,2024-11-02 03:00:00,3.1,3,Ветер дующий с запада,,,missing,,,aligned,Push,11
+Pushkino,2024-11-02 06:00:00,0.7,3,Ветер дующий с северо-запада,8,12,measured,8,,aligned,Push,12
+Pushkino,2024-11-02 09:00:00,0,4,Ветер дующий с северо-северо-запада,0.1,12,measured,0.1,,aligned,Push,13
+Pushkino,2024-11-02 12:00:00,-0.1,4,Ветер дующий с западо-северо-запада,,,missing,,,aligned,Push,14
+Pushkino,2024-11-02 15:00:00,0.7,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,Push,15
+Pushkino,2024-11-02 18:00:00,-0.7,3,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,Push,16
+Pushkino,2024-11-02 21:00:00,-1.5,3,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,Push,17
+Pushkino,2024-11-03 00:00:00,-1.1,3,Ветер дующий с запада,,,missing,,,aligned,Push,18
+Pushkino,2024-11-03 03:00:00,-0.5,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,19
+Pushkino,2024-11-03 06:00:00,-0.2,4,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,Push,20
+Pushkino,2024-11-03 09:00:00,0.2,3,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,Push,21
+Pushkino,2024-11-03 12:00:00,0.7,4,Ветер дующий с запада,,,missing,,,aligned,Push,22
+Pushkino,2024-11-03 15:00:00,0.8,3,Ветер дующий с запада,,,missing,,,aligned,Push,23
+Pushkino,2024-11-03 18:00:00,0.2,2,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,Push,24
+Pushkino,2024-11-03 21:00:00,-0.2,2,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,Push,25
+Pushkino,2024-11-04 00:00:00,-0.6,2,Ветер дующий с юго-востока,,,missing,,,aligned,Push,26
+Pushkino,2024-11-04 03:00:00,-0.9,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,Push,27
+Pushkino,2024-11-04 06:00:00,-1,1,Ветер дующий с северо-востока,3,12,measured,3,,aligned,Push,28
+Pushkino,2024-11-04 09:00:00,-1.2,2,Ветер дующий с севера,4,12,measured,4,,aligned,Push,29
+Pushkino,2024-11-04 12:00:00,-0.6,2,Ветер дующий с северо-северо-запада,,,missing,,,aligned,Push,30
+Pushkino,2024-11-04 15:00:00,-0.7,4,Ветер дующий с северо-северо-запада,,,missing,,,aligned,Push,31
+Pushkino,2024-11-04 18:00:00,-1.9,2,Ветер дующий с западо-северо-запада,2,12,measured,2,,aligned,Push,32
+Pushkino,2024-11-04 21:00:00,-2,2,Ветер дующий с западо-северо-запада,0.9,12,measured,0.9,,aligned,Push,33
+Pushkino,2024-11-05 00:00:00,-1.9,1,Ветер дующий с запада,,,missing,,,aligned,Push,34
+Pushkino,2024-11-05 03:00:00,-1.7,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,Push,35
+Pushkino,2024-11-05 06:00:00,-1.3,2,Ветер дующий с западо-северо-запада,4,12,measured,4,,aligned,Push,36
+Pushkino,2024-11-05 09:00:00,-1.2,2,Ветер дующий с запада,4,12,measured,4,,aligned,Push,37
+Pushkino,2024-11-05 12:00:00,-0.7,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,Push,38
+Pushkino,2024-11-05 15:00:00,-0.8,3,Ветер дующий с запада,,,missing,,,aligned,Push,39
+Pushkino,2024-11-05 18:00:00,-1.1,2,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,Push,40
+Pushkino,2024-11-05 21:00:00,-1.5,1,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,Push,41
+Pushkino,2024-11-06 00:00:00,-1.8,0,Штиль безветрие,,,missing,,,aligned,Push,42
+Pushkino,2024-11-06 03:00:00,-2.1,1,Ветер дующий с северо-запада,,,missing,,,aligned,Push,43
+Pushkino,2024-11-06 06:00:00,-1.5,1,Ветер дующий с западо-северо-запада,0,12,none,Осадков нет,,aligned,Push,44
+Pushkino,2024-11-06 09:00:00,-1.4,0,Штиль безветрие,0,12,none,Осадков нет,,aligned,Push,45
+Pushkino,2024-11-06 12:00:00,-0.4,2,Ветер дующий с юго-запада,,,missing,,,aligned,Push,46
+Pushkino,2024-11-06 15:00:00,-0.1,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,47
+Pushkino,2024-11-06 18:00:00,0.4,2,Ветер дующий с западо-юго-запада,2,12,measured,2,,aligned,Push,48
+Pushkino,2024-11-06 21:00:00,1.8,2,Ветер дующий с запада,3,12,measured,3,,aligned,Push,49
+Pushkino,2024-11-07 00:00:00,2.4,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,Push,50
+Pushkino,2024-11-07 03:00:00,2.2,2,Ветер дующий с запада,,,missing,,,aligned,Push,51
+Pushkino,2024-11-07 06:00:00,2.3,2,Ветер дующий с западо-северо-запада,2,12,measured,2,,aligned,Push,52
+Pushkino,2024-11-07 09:00:00,2.5,2,Ветер дующий с запада,0.5,12,measured,0.5,,aligned,Push,53
+Pushkino,2024-11-07 12:00:00,4.3,3,Ветер дующий с запада,,,missing,,,aligned,Push,54
+Pushkino,2024-11-07 15:00:00,4.7,1,Ветер дующий с запада,,,missing,,,aligned,Push,55
+Pushkino,2024-11-07 18:00:00,5,2,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,Push,56
+Pushkino,2024-11-07 21:00:00,5.1,2,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,Push,57
+Pushkino,2024-11-08 00:00:00,5.3,2,Ветер дующий с запада,,,missing,,,aligned,Push,58
+Pushkino,2024-11-08 03:00:00,4.9,3,Ветер дующий с запада,,,missing,,,aligned,Push,59
+Pushkino,2024-11-08 06:00:00,4.2,3,Ветер дующий с западо-северо-запада,0.2,12,measured,0.2,,aligned,Push,60
+Pushkino,2024-11-08 09:00:00,3.9,3,Ветер дующий с северо-северо-запада,0.2,12,measured,0.2,,aligned,Push,61
+Pushkino,2024-11-08 12:00:00,4.5,3,Ветер дующий с северо-северо-запада,,,missing,,,aligned,Push,62
+Pushkino,2024-11-08 15:00:00,4.1,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,Push,63
+Pushkino,2024-11-08 18:00:00,4,3,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,Push,64
+Pushkino,2024-11-08 21:00:00,4,2,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,Push,65
+Pushkino,2024-11-09 00:00:00,3.8,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,66
+Pushkino,2024-11-09 03:00:00,3.2,3,Ветер дующий с запада,,,missing,,,aligned,Push,67
+Pushkino,2024-11-09 06:00:00,2.9,3,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,Push,68
+Pushkino,2024-11-09 09:00:00,3.2,3,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,Push,69
+Pushkino,2024-11-09 12:00:00,5.5,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,70
+Pushkino,2024-11-09 15:00:00,7.6,4,Ветер дующий с запада,,,missing,,,aligned,Push,71
+Pushkino,2024-11-09 18:00:00,6.5,2,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,Push,72
+Pushkino,2024-11-09 21:00:00,5.7,3,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,Push,73
+Pushkino,2024-11-10 00:00:00,5.6,2,Ветер дующий с запада,,,missing,,,aligned,Push,74
+Pushkino,2024-11-10 03:00:00,5.6,2,Ветер дующий с западо-северо-запада,,,missing,,,aligned,Push,75
+Pushkino,2024-11-10 06:00:00,3.6,2,Ветер дующий с западо-северо-запада,0,12,none,Осадков нет,,aligned,Push,76
+Pushkino,2024-11-10 09:00:00,2.4,2,Ветер дующий с западо-северо-запада,0,12,none,Осадков нет,,aligned,Push,77
+Pushkino,2024-11-10 12:00:00,3.9,2,Ветер дующий с северо-запада,,,missing,,,aligned,Push,78
+Pushkino,2024-11-10 15:00:00,3.5,2,Ветер дующий с северо-запада,,,missing,,,aligned,Push,79
+Pushkino,2024-11-10 18:00:00,2.4,1,Ветер дующий с западо-северо-запада,0,12,none,Осадков нет,,aligned,Push,80
+Pushkino,2024-11-10 21:00:00,-1.1,1,Ветер дующий с северо-запада,0,12,none,Осадков нет,,aligned,Push,81
+Pushkino,2024-11-11 00:00:00,-1.5,0,Штиль безветрие,,,missing,,,aligned,Push,82
+Pushkino,2024-11-11 03:00:00,-1.3,1,Ветер дующий с запада,,,missing,,,aligned,Push,83
+Pushkino,2024-11-11 06:00:00,-1.2,2,Ветер дующий с западо-северо-запада,0,12,none,Осадков нет,,aligned,Push,84
+Pushkino,2024-11-11 09:00:00,-0.8,1,Ветер дующий с западо-северо-запада,0,12,none,Осадков нет,,aligned,Push,85
+Pushkino,2024-11-11 12:00:00,-0.2,1,Ветер дующий с западо-северо-запада,,,missing,,,aligned,Push,86
+Pushkino,2024-11-11 15:00:00,0.4,1,Ветер дующий с северо-северо-запада,,,missing,,,aligned,Push,87
+Pushkino,2024-11-11 18:00:00,0.1,1,Ветер дующий с северо-запада,0,12,none,Осадков нет,,aligned,Push,88
+Pushkino,2024-11-11 21:00:00,-0.1,1,Ветер дующий с востоко-юго-востока,0,12,none,Осадков нет,,aligned,Push,89
+Pushkino,2024-11-12 00:00:00,-0.2,1,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,Push,90
+Pushkino,2024-11-12 03:00:00,-0.4,1,Ветер дующий с юго-востока,,,missing,,,aligned,Push,91
+Pushkino,2024-11-12 06:00:00,-0.6,1,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,Push,92
+Pushkino,2024-11-12 09:00:00,-0.3,1,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,Push,93
+Pushkino,2024-11-12 12:00:00,0,2,Ветер дующий с юго-запада,,,missing,,,aligned,Push,94
+Pushkino,2024-11-12 15:00:00,-0.3,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,95
+Pushkino,2024-11-12 18:00:00,-0.1,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,Push,96
+Pushkino,2024-11-12 21:00:00,0.3,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,Push,97
+Pushkino,2024-11-13 00:00:00,0.2,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,98
+Pushkino,2024-11-13 03:00:00,0.4,2,Ветер дующий с юго-запада,,,missing,,,aligned,Push,99
+Pushkino,2024-11-13 06:00:00,0.3,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,Push,100
+Pushkino,2024-11-13 09:00:00,0.3,2,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,Push,101
+Pushkino,2024-11-13 12:00:00,1.4,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,102
+Pushkino,2024-11-13 15:00:00,2,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,103
+Pushkino,2024-11-13 18:00:00,1.2,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,Push,104
+Pushkino,2024-11-13 21:00:00,0.7,2,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,Push,105
+Pushkino,2024-11-14 00:00:00,0,3,Ветер дующий с юго-запада,,,missing,,,aligned,Push,106
+Pushkino,2024-11-14 03:00:00,-0.9,2,Ветер дующий с юго-запада,,,missing,,,aligned,Push,107
+Pushkino,2024-11-14 06:00:00,-0.9,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,Push,108
+Pushkino,2024-11-14 09:00:00,-0.4,3,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,Push,109
+Pushkino,2024-11-14 12:00:00,-0.4,3,Ветер дующий с юго-запада,,,missing,,,aligned,Push,110
+Pushkino,2024-11-14 15:00:00,-0.1,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,111
+Pushkino,2024-11-14 18:00:00,-0.2,1,Ветер дующий с юго-юго-запада,0,12,none,Осадков нет,,aligned,Push,112
+Pushkino,2024-11-14 21:00:00,0,2,Ветер дующий с юго-юго-запада,0,12,none,Осадков нет,,aligned,Push,113
+Pushkino,2024-11-15 00:00:00,0,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,114
+Pushkino,2024-11-15 03:00:00,-0.2,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,115
+Pushkino,2024-11-15 06:00:00,-0.8,2,Ветер дующий с юга,0.7,12,measured,0.7,,aligned,Push,116
+Pushkino,2024-11-15 09:00:00,-0.4,1,Ветер дующий с юго-запада,1,12,measured,1,,aligned,Push,117
+Pushkino,2024-11-15 12:00:00,0.1,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,118
+Pushkino,2024-11-15 15:00:00,0.3,3,Ветер дующий с запада,,,missing,,,aligned,Push,119
+Pushkino,2024-11-15 18:00:00,0.2,2,Ветер дующий с запада,1,12,measured,1,,aligned,Push,120
+Pushkino,2024-11-15 21:00:00,-0.3,2,Ветер дующий с западо-юго-запада,0.7,12,measured,0.7,,aligned,Push,121
+Pushkino,2024-11-16 00:00:00,0,1,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,122
+Pushkino,2024-11-16 03:00:00,0.5,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,123
+Pushkino,2024-11-16 06:00:00,0.9,2,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,Push,124
+Pushkino,2024-11-16 09:00:00,1.7,3,Ветер дующий с юго-юго-запада,0.3,12,measured,0.3,,aligned,Push,125
+Pushkino,2024-11-16 12:00:00,3,4,Ветер дующий с юго-запада,,,missing,,,aligned,Push,126
+Pushkino,2024-11-16 15:00:00,4,3,Ветер дующий с юго-запада,,,missing,,,aligned,Push,127
+Pushkino,2024-11-16 18:00:00,4.6,3,Ветер дующий с юго-юго-запада,0.3,12,measured,0.3,,aligned,Push,128
+Pushkino,2024-11-16 21:00:00,5.1,4,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,Push,129
+Pushkino,2024-11-17 00:00:00,5.2,4,Ветер дующий с юго-запада,,,missing,,,aligned,Push,130
+Pushkino,2024-11-17 03:00:00,5.1,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,131
+Pushkino,2024-11-17 06:00:00,5,3,Ветер дующий с юго-юго-запада,0,12,none,Осадков нет,,aligned,Push,132
+Pushkino,2024-11-17 09:00:00,5.5,3,Ветер дующий с юго-юго-запада,0,12,none,Осадков нет,,aligned,Push,133
+Pushkino,2024-11-17 12:00:00,5.6,3,Ветер дующий с юга,,,missing,,,aligned,Push,134
+Pushkino,2024-11-17 15:00:00,5.8,3,Ветер дующий с юга,,,missing,,,aligned,Push,135
+Pushkino,2024-11-17 18:00:00,5.3,2,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,Push,136
+Pushkino,2024-11-17 21:00:00,4.7,3,Ветер дующий с юго-запада,0.5,12,measured,0.5,,aligned,Push,137
+Pushkino,2024-11-18 00:00:00,4,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,138
+Pushkino,2024-11-18 03:00:00,3.5,3,Ветер дующий с юга,,,missing,,,aligned,Push,139
+Pushkino,2024-11-18 06:00:00,3.9,2,Ветер дующий с юга,0.5,12,measured,0.5,,aligned,Push,140
+Pushkino,2024-11-18 09:00:00,4.7,4,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,Push,141
+Pushkino,2024-11-18 12:00:00,4.5,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,142
+Pushkino,2024-11-18 15:00:00,4.6,4,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,143
+Pushkino,2024-11-18 18:00:00,4.3,3,Ветер дующий с юго-юго-запада,0.3,12,measured,0.3,,aligned,Push,144
+Pushkino,2024-11-18 21:00:00,4.1,3,Ветер дующий с юго-юго-запада,0.3,12,measured,0.3,,aligned,Push,145
+Pushkino,2024-11-19 00:00:00,4.1,3,Ветер дующий с юга,,,missing,,,aligned,Push,146
+Pushkino,2024-11-19 03:00:00,3.9,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,147
+Pushkino,2024-11-19 06:00:00,3.8,1,Ветер дующий с юго-юго-запада,0,12,none,Осадков нет,,aligned,Push,148
+Pushkino,2024-11-19 09:00:00,2.8,3,Ветер дующий с юго-юго-запада,0.8,12,measured,0.8,,aligned,Push,149
+Pushkino,2024-11-19 12:00:00,2.8,2,Ветер дующий с юго-запада,,,missing,,,aligned,Push,150
+Pushkino,2024-11-19 15:00:00,3.3,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,151
+Pushkino,2024-11-19 18:00:00,2.8,2,Ветер дующий с юго-юго-запада,3,12,measured,3,,aligned,Push,152
+Pushkino,2024-11-19 21:00:00,2.7,2,Ветер дующий с юго-запада,2,12,measured,2,,aligned,Push,153
+Pushkino,2024-11-20 00:00:00,1.8,1,Ветер дующий с юга,,,missing,,,aligned,Push,154
+Pushkino,2024-11-20 03:00:00,1.4,2,Ветер дующий с юга,,,missing,,,aligned,Push,155
+Pushkino,2024-11-20 06:00:00,1.3,2,Ветер дующий с юго-востока,0,12,none,Осадков нет,,aligned,Push,156
+Pushkino,2024-11-20 09:00:00,0.6,3,Ветер дующий с юго-востока,0,12,none,Осадков нет,,aligned,Push,157
+Pushkino,2024-11-20 12:00:00,0.8,4,Ветер дующий с юго-востока,,,missing,,,aligned,Push,158
+Pushkino,2024-11-20 15:00:00,2.6,3,Ветер дующий с юго-востока,,,missing,,,aligned,Push,159
+Pushkino,2024-11-20 18:00:00,4.8,3,Ветер дующий с юго-востока,2,12,measured,2,,aligned,Push,160
+Pushkino,2024-11-20 21:00:00,5.9,3,Ветер дующий с юго-востока,2,12,measured,2,,aligned,Push,161
+Pushkino,2024-11-21 00:00:00,5.6,3,Ветер дующий с юго-востока,,,missing,,,aligned,Push,162
+Pushkino,2024-11-21 03:00:00,5.6,4,Ветер дующий с юго-востока,,,missing,,,aligned,Push,163
+Pushkino,2024-11-21 06:00:00,6,4,Ветер дующий с юго-востока,0.6,12,measured,0.6,,aligned,Push,164
+Pushkino,2024-11-21 09:00:00,6.8,3,Ветер дующий с юго-востока,0.6,12,measured,0.6,,aligned,Push,165
+Pushkino,2024-11-21 12:00:00,7.3,4,Ветер дующий с юго-востока,,,missing,,,aligned,Push,166
+Pushkino,2024-11-21 15:00:00,6.5,5,Ветер дующий с юго-востока,,,missing,,,aligned,Push,167
+Pushkino,2024-11-21 18:00:00,7.5,6,Ветер дующий с юго-востока,6,12,measured,6,,aligned,Push,168
+Pushkino,2024-11-21 21:00:00,7.8,7,Ветер дующий с юго-востока,12,12,measured,12,,aligned,Push,169
+Pushkino,2024-11-22 00:00:00,2,4,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,170
+Pushkino,2024-11-22 03:00:00,1.4,3,Ветер дующий с юго-запада,,,missing,,,aligned,Push,171
+Pushkino,2024-11-22 06:00:00,0.6,4,Ветер дующий с юго-запада,13,12,measured,13,,aligned,Push,172
+Pushkino,2024-11-22 09:00:00,0,3,Ветер дующий с юго-запада,7,12,measured,7,,aligned,Push,173
+Pushkino,2024-11-22 12:00:00,0.3,4,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,174
+Pushkino,2024-11-22 15:00:00,0.5,4,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,175
+Pushkino,2024-11-22 18:00:00,0.3,3,Ветер дующий с юго-юго-востока,0,12,none,Осадков нет,,aligned,Push,176
+Pushkino,2024-11-22 21:00:00,-0.3,2,Ветер дующий с юго-юго-востока,0,12,none,Осадков нет,,aligned,Push,177
+Pushkino,2024-11-23 00:00:00,-0.3,3,Ветер дующий с юго-востока,,,missing,,,aligned,Push,178
+Pushkino,2024-11-23 03:00:00,-0.2,3,Ветер дующий с юго-востока,,,missing,,,aligned,Push,179
+Pushkino,2024-11-23 06:00:00,-0.2,3,Ветер дующий с востоко-юго-востока,0.2,12,measured,0.2,,aligned,Push,180
+Pushkino,2024-11-23 09:00:00,0.2,3,Ветер дующий с востоко-юго-востока,0.7,12,measured,0.7,,aligned,Push,181
+Pushkino,2024-11-23 12:00:00,0.1,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,Push,182
+Pushkino,2024-11-23 15:00:00,0.4,0,Штиль безветрие,,,missing,,,aligned,Push,183
+Pushkino,2024-11-23 18:00:00,0.1,1,Ветер дующий с северо-северо-запада,8,12,measured,8,,aligned,Push,184
+Pushkino,2024-11-23 21:00:00,-0.1,0,Штиль безветрие,8,12,measured,8,,aligned,Push,185
+Pushkino,2024-11-24 00:00:00,-0.6,0,Штиль безветрие,,,missing,,,aligned,Push,186
+Pushkino,2024-11-24 03:00:00,-1.1,0,Штиль безветрие,,,missing,,,aligned,Push,187
+Pushkino,2024-11-24 06:00:00,-2.5,0,Штиль безветрие,2,12,measured,2,,aligned,Push,188
+Pushkino,2024-11-24 09:00:00,-3.1,0,Штиль безветрие,0.8,12,measured,0.8,,aligned,Push,189
+Pushkino,2024-11-24 12:00:00,-2.6,0,Штиль безветрие,,,missing,,,aligned,Push,190
+Pushkino,2024-11-24 15:00:00,-2.1,0,Штиль безветрие,,,missing,,,aligned,Push,191
+Pushkino,2024-11-24 18:00:00,-2.5,0,Штиль безветрие,0,12,none,Осадков нет,,aligned,Push,192
+Pushkino,2024-11-24 21:00:00,-2.6,0,Штиль безветрие,0,12,none,Осадков нет,,aligned,Push,193
+Pushkino,2024-11-25 00:00:00,-2.4,0,Штиль безветрие,,,missing,,,aligned,Push,194
+Pushkino,2024-11-25 03:00:00,-2.5,0,Штиль безветрие,,,missing,,,aligned,Push,195
+Pushkino,2024-11-25 06:00:00,-2.7,0,Штиль безветрие,0,12,none,Осадков нет,,aligned,Push,196
+Pushkino,2024-11-25 09:00:00,-3,0,Штиль безветрие,0,12,none,Осадков нет,,aligned,Push,197
+Pushkino,2024-11-25 12:00:00,-2.7,0,Штиль безветрие,,,missing,,,aligned,Push,198
+Pushkino,2024-11-25 15:00:00,-3,0,Штиль безветрие,,,missing,,,aligned,Push,199
+Pushkino,2024-11-25 18:00:00,-3.7,0,Штиль безветрие,0,12,none,Осадков нет,,aligned,Push,200
+Pushkino,2024-11-25 21:00:00,-3.1,0,Штиль безветрие,0,12,none,Осадков нет,,aligned,Push,201
+Pushkino,2024-11-26 00:00:00,-2.7,0,Штиль безветрие,,,missing,,,aligned,Push,202
+Pushkino,2024-11-26 03:00:00,-2.5,0,Штиль безветрие,,,missing,,,aligned,Push,203
+Pushkino,2024-11-26 06:00:00,-2.5,2,Ветер дующий с юго-востока,0,12,none,Осадков нет,,aligned,Push,204
+Pushkino,2024-11-26 09:00:00,-2.3,2,Ветер дующий с юго-востока,0,12,none,Осадков нет,,aligned,Push,205
+Pushkino,2024-11-26 12:00:00,-0.8,2,Ветер дующий с юго-востока,,,missing,,,aligned,Push,206
+Pushkino,2024-11-26 15:00:00,0.9,2,Ветер дующий с юго-востока,,,missing,,,aligned,Push,207
+Pushkino,2024-11-26 18:00:00,-2.4,2,Ветер дующий с юго-востока,0.8,12,measured,0.8,,aligned,Push,208
+Pushkino,2024-11-26 21:00:00,-5.7,2,Ветер дующий с юго-востока,0.8,12,measured,0.8,,aligned,Push,209
+Pushkino,2024-11-27 00:00:00,-6.6,3,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,Push,210
+Pushkino,2024-11-27 03:00:00,-6.2,2,Ветер дующий с юго-востока,,,missing,,,aligned,Push,211
+Pushkino,2024-11-27 06:00:00,-5.8,2,Ветер дующий с юго-востока,0,12,none,Осадков нет,,aligned,Push,212
+Pushkino,2024-11-27 09:00:00,-4.8,2,Ветер дующий с востоко-юго-востока,0,12,none,Осадков нет,,aligned,Push,213
+Pushkino,2024-11-27 12:00:00,-4,2,Ветер дующий с юго-востока,,,missing,,,aligned,Push,214
+Pushkino,2024-11-27 15:00:00,-3.4,2,Ветер дующий с юго-востока,,,missing,,,aligned,Push,215
+Pushkino,2024-11-27 18:00:00,-3.2,2,Ветер дующий с юго-востока,0,12,none,Осадков нет,,aligned,Push,216
+Pushkino,2024-11-27 21:00:00,-3.6,2,Ветер дующий с юго-востока,0,12,none,Осадков нет,,aligned,Push,217
+Pushkino,2024-11-28 00:00:00,-3.3,1,Ветер дующий с востока,,,missing,,,aligned,Push,218
+Pushkino,2024-11-28 03:00:00,-3.1,2,Ветер дующий с юго-востока,,,missing,,,aligned,Push,219
+Pushkino,2024-11-28 06:00:00,-3,1,Ветер дующий с юго-востока,0,12,none,Осадков нет,,aligned,Push,220
+Pushkino,2024-11-28 09:00:00,-2.8,1,Ветер дующий с востоко-юго-востока,0,12,none,Осадков нет,,aligned,Push,221
+Pushkino,2024-11-28 12:00:00,-2.3,1,Ветер дующий с юго-юго-востока,,,missing,,,aligned,Push,222
+Pushkino,2024-11-28 15:00:00,-2.2,0,Штиль безветрие,,,missing,,,aligned,Push,223
+Pushkino,2024-11-28 18:00:00,-3.3,1,Ветер дующий с северо-запада,0.4,12,measured,0.4,,aligned,Push,224
+Pushkino,2024-11-28 21:00:00,-2.1,1,Ветер дующий с запада,0.4,12,measured,0.4,,aligned,Push,225
+Pushkino,2024-11-29 00:00:00,-1.9,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,226
+Pushkino,2024-11-29 03:00:00,-1.6,1,Ветер дующий с юго-запада,,,missing,,,aligned,Push,227
+Pushkino,2024-11-29 06:00:00,-0.7,1,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,Push,228
+Pushkino,2024-11-29 09:00:00,-0.2,1,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,Push,229
+Pushkino,2024-11-29 12:00:00,0.5,1,Ветер дующий с юго-запада,,,missing,,,aligned,Push,230
+Pushkino,2024-11-29 15:00:00,0.8,2,Ветер дующий с юго-запада,,,missing,,,aligned,Push,231
+Pushkino,2024-11-29 18:00:00,0.7,1,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,Push,232
+Pushkino,2024-11-29 21:00:00,0.6,1,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,Push,233
+Pushkino,2024-11-30 00:00:00,0.6,2,Ветер дующий с юго-запада,,,missing,,,aligned,Push,234
+Pushkino,2024-11-30 03:00:00,0.5,2,Ветер дующий с юго-запада,,,missing,,,aligned,Push,235
+Pushkino,2024-11-30 06:00:00,0.2,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,Push,236
+Pushkino,2024-11-30 09:00:00,0.1,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,Push,237
+Pushkino,2024-11-30 12:00:00,0.7,3,Ветер дующий с юго-запада,,,missing,,,aligned,Push,238
+Pushkino,2024-11-30 15:00:00,0.9,2,Ветер дующий с юго-запада,,,missing,,,aligned,Push,239
+Pushkino,2024-11-30 18:00:00,0.9,1,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,Push,240
+Pushkino,2024-11-30 21:00:00,0.6,2,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,Push,241
+Pushkino,2024-12-01 00:00:00,0.4,1,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,242
+Pushkino,2024-12-01 03:00:00,0.7,2,Ветер дующий с юго-запада,,,missing,,,aligned,Push,243
+Pushkino,2024-12-01 06:00:00,0.6,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,Push,244
+Pushkino,2024-12-01 09:00:00,0.9,2,Ветер дующий с юго-юго-запада,0.4,12,measured,0.4,,aligned,Push,245
+Pushkino,2024-12-01 12:00:00,1.3,3,Ветер дующий с юго-запада,,,missing,,,aligned,Push,246
+Pushkino,2024-12-01 15:00:00,1.5,2,Ветер дующий с юго-запада,,,missing,,,aligned,Push,247
+Pushkino,2024-12-01 18:00:00,1.5,2,Ветер дующий с западо-юго-запада,0.4,12,measured,0.4,,aligned,Push,248
+Pushkino,2024-12-01 21:00:00,1.2,2,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,Push,249
+Pushkino,2024-12-02 00:00:00,1,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,250
+Pushkino,2024-12-02 03:00:00,0.6,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,251
+Pushkino,2024-12-02 06:00:00,0.3,2,Ветер дующий с юго-юго-запада,0,12,none,Осадков нет,,aligned,Push,252
+Pushkino,2024-12-02 09:00:00,0.4,1,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,Push,253
+Pushkino,2024-12-02 12:00:00,-0.5,2,Ветер дующий с юго-запада,,,missing,,,aligned,Push,254
+Pushkino,2024-12-02 15:00:00,-0.2,2,Ветер дующий с юго-запада,,,missing,,,aligned,Push,255
+Pushkino,2024-12-02 18:00:00,-0.9,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,256
+Pushkino,2024-12-02 21:00:00,-1,2,Ветер дующий с юга,,,missing,,,aligned,Push,257
+Pushkino,2024-12-03 00:00:00,-0.3,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,258
+Pushkino,2024-12-03 03:00:00,0,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,259
+Pushkino,2024-12-03 06:00:00,0.2,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,260
+Pushkino,2024-12-03 09:00:00,0,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,261
+Pushkino,2024-12-03 12:00:00,0.7,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,262
+Pushkino,2024-12-03 15:00:00,0.6,2,Ветер дующий с юга,,,missing,,,aligned,Push,263
+Pushkino,2024-12-03 18:00:00,0.7,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,264
+Pushkino,2024-12-03 21:00:00,0.7,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,265
+Pushkino,2024-12-04 00:00:00,0.8,3,Ветер дующий с юга,,,missing,,,aligned,Push,266
+Pushkino,2024-12-04 03:00:00,0,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,267
+Pushkino,2024-12-04 06:00:00,-0.1,2,Ветер дующий с юга,,,missing,,,aligned,Push,268
+Pushkino,2024-12-04 09:00:00,-0.5,3,Ветер дующий с юго-запада,,,missing,,,aligned,Push,269
+Pushkino,2024-12-04 12:00:00,-0.1,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,270
+Pushkino,2024-12-04 15:00:00,0.1,3,Ветер дующий с северо-запада,,,missing,,,aligned,Push,271
+Pushkino,2024-12-04 18:00:00,-2.4,2,Ветер дующий с северо-запада,,,missing,,,aligned,Push,272
+Pushkino,2024-12-04 21:00:00,-3.9,1,Ветер дующий с северо-запада,,,missing,,,aligned,Push,273
+Pushkino,2024-12-05 00:00:00,-6.3,1,Ветер дующий с западо-северо-запада,,,missing,,,aligned,Push,274
+Pushkino,2024-12-05 03:00:00,-7.9,1,Ветер дующий с западо-северо-запада,,,missing,,,aligned,Push,275
+Pushkino,2024-12-05 06:00:00,-8,1,Ветер дующий с северо-северо-запада,,,missing,,,aligned,Push,276
+Pushkino,2024-12-05 09:00:00,-8.7,0,Штиль безветрие,,,missing,,,aligned,Push,277
+Pushkino,2024-12-05 12:00:00,-5.3,1,Ветер дующий с востока,,,missing,,,aligned,Push,278
+Pushkino,2024-12-05 15:00:00,-6.2,1,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,Push,279
+Pushkino,2024-12-05 18:00:00,-6.3,1,Ветер дующий с востока,,,missing,,,aligned,Push,280
+Pushkino,2024-12-05 21:00:00,-6.1,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,Push,281
+Pushkino,2024-12-06 00:00:00,-5.1,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,Push,282
+Pushkino,2024-12-06 03:00:00,-5.9,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,Push,283
+Pushkino,2024-12-06 06:00:00,-6.7,3,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,Push,284
+Pushkino,2024-12-06 09:00:00,-7.2,3,Ветер дующий с юго-востока,,,missing,,,aligned,Push,285
+Pushkino,2024-12-06 12:00:00,-6.3,3,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,Push,286
+Pushkino,2024-12-06 15:00:00,-5.8,2,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,Push,287
+Pushkino,2024-12-06 18:00:00,-5.4,2,Ветер дующий с востоко-юго-востока,0,12,none,Осадков нет,,aligned,Push,288
+Pushkino,2024-12-06 21:00:00,-4.9,3,Ветер дующий с востоко-юго-востока,0,12,none,Осадков нет,,aligned,Push,289
+Pushkino,2024-12-07 00:00:00,-4.6,3,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,Push,290
+Pushkino,2024-12-07 03:00:00,-4.6,3,Ветер дующий с юго-востока,,,missing,,,aligned,Push,291
+Pushkino,2024-12-11 12:00:00,-5.3,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,292
+Pushkino,2024-12-11 15:00:00,-5,2,Ветер дующий с юго-запада,,,missing,,,aligned,Push,293
+Pushkino,2024-12-11 18:00:00,-4.3,2,Ветер дующий с запада,,,missing,,,aligned,Push,294
+Pushkino,2024-12-11 21:00:00,-2.9,2,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,Push,295
+Pushkino,2024-12-12 00:00:00,-2.8,2,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,296
+Pushkino,2024-12-12 03:00:00,-3.3,2,Ветер дующий с запада,,,missing,,,aligned,Push,297
+Pushkino,2024-12-12 06:00:00,-2.6,3,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,Push,298
+Pushkino,2024-12-12 09:00:00,-3.1,3,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,Push,299
+Pushkino,2024-12-12 12:00:00,-2.8,3,Ветер дующий с запада,,,missing,,,aligned,Push,300
+Pushkino,2024-12-12 15:00:00,-2.8,3,Ветер дующий с запада,,,missing,,,aligned,Push,301
+Pushkino,2024-12-12 18:00:00,-3.9,2,Ветер дующий с запада,0.2,12,measured,0.2,,aligned,Push,302
+Pushkino,2024-12-12 21:00:00,-4.9,2,Ветер дующий с запада,0.4,12,measured,0.4,,aligned,Push,303
+Pushkino,2024-12-13 00:00:00,-4.7,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,Push,304
+Pushkino,2024-12-13 03:00:00,-6,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,Push,305
+Pushkino,2024-12-13 06:00:00,-6.2,4,Ветер дующий с западо-северо-запада,0.4,12,measured,0.4,,aligned,Push,306
+Pushkino,2024-12-13 09:00:00,-7,4,Ветер дующий с запада,0.1,12,measured,0.1,,aligned,Push,307
+Pushkino,2024-12-13 12:00:00,-7.2,5,Ветер дующий с западо-северо-запада,,,missing,,,aligned,Push,308
+Pushkino,2024-12-13 15:00:00,-7.5,4,Ветер дующий с западо-северо-запада,,,missing,,,aligned,Push,309
+Pushkino,2024-12-13 18:00:00,-7.7,4,Ветер дующий с западо-северо-запада,0.2,12,measured,0.2,,aligned,Push,310
+Pushkino,2024-12-13 21:00:00,-8.6,4,Ветер дующий с западо-северо-запада,0.2,12,measured,0.2,,aligned,Push,311
+Pushkino,2024-12-14 00:00:00,-10.3,3,Ветер дующий с запада,,,missing,,,aligned,Push,312
+Pushkino,2024-12-14 03:00:00,-11,2,Ветер дующий с юго-запада,,,missing,,,aligned,Push,313
+Pushkino,2024-12-14 06:00:00,-9.3,1,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,Push,314
+Pushkino,2024-12-14 09:00:00,-7.9,0,Штиль безветрие,0.5,12,measured,0.5,,aligned,Push,315
+Pushkino,2024-12-14 12:00:00,-6.6,1,Ветер дующий с юго-запада,,,missing,,,aligned,Push,316
+Pushkino,2024-12-14 15:00:00,-5.9,0,Штиль безветрие,,,missing,,,aligned,Push,317
+Pushkino,2024-12-14 18:00:00,-5.5,1,Ветер дующий с востоко-юго-востока,0.8,12,measured,0.8,,aligned,Push,318
+Pushkino,2024-12-14 21:00:00,-5,1,Ветер дующий с юго-востока,1,12,measured,1,,aligned,Push,319
+Pushkino,2024-12-15 00:00:00,-4.8,2,Ветер дующий с юго-востока,,,missing,,,aligned,Push,320
+Pushkino,2024-12-15 03:00:00,-4.9,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,Push,321
+Pushkino,2024-12-15 06:00:00,-4.7,3,Ветер дующий с юго-юго-запада,5,12,measured,5,,aligned,Push,322
+Pushkino,2024-12-15 09:00:00,-5,2,Ветер дующий с юго-юго-запада,5,12,measured,5,,aligned,Push,323
+Pushkino,2024-12-15 12:00:00,-4.9,3,Ветер дующий с юга,,,missing,,,aligned,Push,324
+Pushkino,2024-12-15 15:00:00,-4.4,3,Ветер дующий с юга,,,missing,,,aligned,Push,325
+Pushkino,2024-12-15 18:00:00,-4.6,2,Ветер дующий с юго-юго-запада,1,12,measured,1,,aligned,Push,326
+Pushkino,2024-12-15 21:00:00,-3.8,1,Ветер дующий с юго-запада,1,12,measured,1,,aligned,Push,327
+Pushkino,2024-12-16 00:00:00,-2.4,1,Ветер дующий с юго-запада,,,missing,,,aligned,Push,328
+Pushkino,2024-12-16 03:00:00,-1.4,2,Ветер дующий с юго-запада,,,missing,,,aligned,Push,329
+Pushkino,2024-12-16 06:00:00,-1.4,2,Ветер дующий с западо-юго-запада,0.2,12,measured,0.2,,aligned,Push,330
+Pushkino,2024-12-16 09:00:00,-1.7,2,Ветер дующий с западо-юго-запада,0.2,12,measured,0.2,,aligned,Push,331
+Pushkino,2024-12-16 12:00:00,-1.6,2,Ветер дующий с юга,,,missing,,,aligned,Push,332
+Pushkino,2024-12-16 15:00:00,-1.4,2,Ветер дующий с юга,,,missing,,,aligned,Push,333
+Pushkino,2024-12-16 18:00:00,-2.8,3,Ветер дующий с юго-востока,1,12,measured,1,,aligned,Push,334
+Pushkino,2024-12-16 21:00:00,-2.2,1,Ветер дующий с юго-юго-востока,3,12,measured,3,,aligned,Push,335
+Pushkino,2024-12-17 00:00:00,-1,4,Ветер дующий с запада,,,missing,,,aligned,Push,336
+Pushkino,2024-12-17 03:00:00,-0.8,3,Ветер дующий с запада,,,missing,,,aligned,Push,337
+Pushkino,2024-12-17 06:00:00,-0.4,2,Ветер дующий с западо-юго-запада,3,12,measured,3,,aligned,Push,338
+Pushkino,2024-12-17 09:00:00,-0.2,3,Ветер дующий с западо-юго-запада,0.9,12,measured,0.9,,aligned,Push,339
+Pushkino,2024-12-17 12:00:00,0.4,4,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,340
+Pushkino,2024-12-17 15:00:00,0.3,3,Ветер дующий с западо-юго-запада,,,missing,,,aligned,Push,341
+Pushkino,2024-12-17 18:00:00,-1.5,3,Ветер дующий с запада,0.6,12,measured,0.6,,aligned,Push,342
+Pushkino,2024-12-17 21:00:00,-6.6,3,Ветер дующий с западо-северо-запада,0.6,12,measured,0.6,,aligned,Push,343
+Pushkino,2024-12-18 00:00:00,-8.7,4,Ветер дующий с запада,,,missing,,,aligned,Push,344
+Pushkino,2024-12-18 03:00:00,-9,3,Ветер дующий с западо-северо-запада,,,missing,,,aligned,Push,345
+Pushkino,2024-12-18 06:00:00,-9.9,3,Ветер дующий с западо-северо-запада,0,12,none,Осадков нет,,aligned,Push,346
+Pushkino,2024-12-18 09:00:00,-10,3,Ветер дующий с западо-северо-запада,0,12,none,Осадков нет,,aligned,Push,347
+Pushkino,2024-12-18 12:00:00,-10.1,4,Ветер дующий с западо-северо-запада,,,missing,,,aligned,Push,348
+Pushkino,2024-12-18 15:00:00,-11.2,5,Ветер дующий с западо-северо-запада,,,missing,,,aligned,Push,349
+Pushkino,2024-12-18 18:00:00,-11.6,3,Ветер дующий с западо-северо-запада,0,12,none,Осадков нет,,aligned,Push,350
+Pushkino,2024-12-18 21:00:00,-13.1,3,Ветер дующий с запада,0,12,none,Осадков нет,,aligned,Push,351
+Pushkino,2024-12-19 00:00:00,-14.3,3,Ветер дующий с запада,,,missing,,,aligned,Push,352
+Pushkino,2024-12-19 03:00:00,-16.3,1,Ветер дующий с запада,,,missing,,,aligned,Push,353
+Pushkino,2024-12-19 06:00:00,-18.1,0,Штиль безветрие,0,12,none,Осадков нет,,aligned,Push,354
+Pushkino,2024-12-19 09:00:00,-18.1,0,Штиль безветрие,0,12,none,Осадков нет,,aligned,Push,355
+Pushkino,2024-12-19 12:00:00,-13.5,1,Ветер дующий с востоко-юго-востока,,,missing,,,aligned,Push,356
+Pushkino,2024-12-19 15:00:00,-11.2,2,Ветер дующий с юго-востока,,,missing,,,aligned,Push,357
+Pushkino,2024-12-19 18:00:00,-10.7,3,Ветер дующий с юго-востока,0.7,12,measured,0.7,,aligned,Push,358
+Pushkino,2024-12-19 21:00:00,-8.7,3,Ветер дующий с юго-востока,0.7,12,measured,0.7,,aligned,Push,359
+Pushkino,2024-12-20 00:00:00,-6.8,2,Ветер дующий с юго-востока,,,missing,,,aligned,Push,360
+Pushkino,2024-12-20 03:00:00,-5.1,2,Ветер дующий с юго-востока,,,missing,,,aligned,Push,361
+Pushkino,2024-12-20 06:00:00,-3.4,2,Ветер дующий с юго-востока,0,12,none,Осадков нет,,aligned,Push,362
+Pushkino,2024-12-20 09:00:00,-1.3,2,Ветер дующий с юго-востока,0.2,12,measured,0.2,,aligned,Push,363
+Pushkino,2024-12-20 12:00:00,2,2,Ветер дующий с юго-юго-востока,,,missing,,,aligned,Push,364
+Pushkino,2024-12-20 15:00:00,2.6,1,Ветер дующий с юго-юго-востока,,,missing,,,aligned,Push,365
+Pushkino,2024-12-20 18:00:00,2.5,1,Ветер дующий с юго-юго-востока,1,12,measured,1,,aligned,Push,366
+Pushkino,2024-12-20 21:00:00,2.6,1,Ветер дующий с юга,1,12,measured,1,,aligned,Push,367
+Pushkino,2024-12-21 00:00:00,2.5,2,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,368
+Pushkino,2024-12-21 03:00:00,1.4,1,Ветер дующий с юга,,,missing,,,aligned,Push,369
+Pushkino,2024-12-21 06:00:00,1.7,2,Ветер дующий с юго-юго-запада,3,12,measured,3,,aligned,Push,370
+Pushkino,2024-12-21 09:00:00,1.5,3,Ветер дующий с юго-запада,2,12,measured,2,,aligned,Push,371
+Pushkino,2024-12-21 12:00:00,1.4,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,372
+Pushkino,2024-12-21 15:00:00,0.8,4,Ветер дующий с запада,,,missing,,,aligned,Push,373
+Pushkino,2024-12-21 18:00:00,-1,2,Ветер дующий с западо-юго-запада,0,12,none,Осадков нет,,aligned,Push,374
+Pushkino,2024-12-21 21:00:00,-2.3,1,Ветер дующий с юго-запада,0,12,none,Осадков нет,,aligned,Push,375
+Pushkino,2024-12-22 00:00:00,-3.1,1,Ветер дующий с юга,,,missing,,,aligned,Push,376
+Pushkino,2024-12-22 03:00:00,-4.2,1,Ветер дующий с юго-востока,,,missing,,,aligned,Push,377
+Pushkino,2024-12-22 06:00:00,-4.7,1,Ветер дующий с юго-востока,0,12,none,Осадков нет,,aligned,Push,378
+Pushkino,2024-12-22 09:00:00,-4.7,1,Ветер дующий с юго-юго-востока,0,12,none,Осадков нет,,aligned,Push,379
+Pushkino,2024-12-22 12:00:00,-2.7,3,Ветер дующий с юга,,,missing,,,aligned,Push,380
+Pushkino,2024-12-22 15:00:00,-2.7,3,Ветер дующий с юго-юго-запада,,,missing,,,aligned,Push,381
+Pushkino,2024-12-22 18:00:00,-2.4,1,Ветер дующий с юго-юго-востока,0,12,none,Осадков нет,,aligned,Push,382
+Pushkino,2024-12-22 21:00:00,-2.4,2,Ветер дующий с юга,0,12,none,Осадков нет,,aligned,Push,383
+Pushkino,2024-12-23 00:00:00,-3,2,Ветер дующий с юга,,,missing,,,aligned,Push,384
+Pushkino,2024-12-23 03:00:00,-3.1,2,Ветер дующий с юго-востока,,,missing,,,aligned,Push,385
+Pushkino,2024-12-23 06:00:00,-4.2,2,Ветер дующий с юго-востока,0,12,none,Осадков нет,,aligned,Push,386
+Pushkino,2024-12-23 09:00:00,-4.6,2,Ветер дующий с юго-востока,0,12,none,Осадков нет,,aligned,Push,387
+Pushkino,2024-12-23 12:00:00,-2.2,1,Ветер дующий с востока,,,missing,,,aligned,Push,388
+Pushkino,2024-12-23 15:00:00,-2,2,Ветер дующий с востока,,,missing,,,aligned,Push,389
+Pushkino,2024-12-23 18:00:00,-2.2,1,Ветер дующий с востока,0,12,none,Осадков нет,,aligned,Push,390
+Pushkino,2024-12-23 21:00:00,-2,1,Ветер дующий с северо-северо-востока,0,12,none,Осадков нет,,aligned,Push,391
+Pushkino,2024-12-24 00:00:00,-1.7,1,Ветер дующий с востока,,,missing,,,aligned,Push,392
+Pushkino,2024-12-24 03:00:00,-1.2,0,Штиль безветрие,,,missing,,,aligned,Push,393
+Pushkino,2024-12-24 06:00:00,-0.7,1,Ветер дующий с востока,0.6,12,measured,0.6,,aligned,Push,394
+Pushkino,2024-12-24 09:00:00,-0.1,1,Ветер дующий с юго-востока,0.6,12,measured,0.6,,aligned,Push,395
+Pushkino,2024-12-24 12:00:00,0.3,1,Ветер дующий с юго-востока,,,missing,,,aligned,Push,396
+Pushkino,2024-12-24 15:00:00,0.5,0,Штиль безветрие,,,missing,,,aligned,Push,397
+Pushkino,2024-12-24 18:00:00,0.4,0,Штиль безветрие,0,12,none,Осадков нет,,aligned,Push,398
+Pushkino,2024-12-24 21:00:00,0.4,0,Штиль безветрие,0,12,none,Осадков нет,,aligned,Push,399
+Pushkino,2024-12-25 00:00:00,0.1,1,Ветер дующий с запада,,,missing,,,aligned,Push,400
+Alexandrov,2024-11-01 00:00:00,0.1,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,2
+Alexandrov,2024-11-01 03:00:00,-0.1,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,3
+Alexandrov,2024-11-01 06:00:00,0,2,Ветер дующий с юга,1,12,measured,1,1,inferred shifted header,Alex,4
+Alexandrov,2024-11-01 09:00:00,0.1,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,5
+Alexandrov,2024-11-01 12:00:00,0.5,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,6
+Alexandrov,2024-11-01 15:00:00,1.6,1,Ветер дующий с востока,,,missing,,,inferred shifted header,Alex,7
+Alexandrov,2024-11-01 18:00:00,1.8,3,Ветер дующий с востока,10,12,measured,10,,inferred shifted header,Alex,8
+Alexandrov,2024-11-01 21:00:00,1.3,1,Ветер дующий с северо-востока,,,missing,,,inferred shifted header,Alex,9
+Alexandrov,2024-11-02 00:00:00,0.6,1,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,10
+Alexandrov,2024-11-02 03:00:00,-0.1,1,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,11
+Alexandrov,2024-11-02 06:00:00,-0.6,3,Ветер дующий с севера,5,12,measured,5,1,inferred shifted header,Alex,12
+Alexandrov,2024-11-02 09:00:00,-1.4,4,Ветер дующий с севера,,,missing,,,inferred shifted header,Alex,13
+Alexandrov,2024-11-02 12:00:00,-0.9,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,14
+Alexandrov,2024-11-02 15:00:00,-0.3,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,15
+Alexandrov,2024-11-02 18:00:00,-1.9,3,Ветер дующий с запада,0.4,12,measured,0.4,,inferred shifted header,Alex,16
+Alexandrov,2024-11-02 21:00:00,-2.8,3,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,17
+Alexandrov,2024-11-03 00:00:00,-1.9,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,18
+Alexandrov,2024-11-03 03:00:00,-0.8,3,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,19
+Alexandrov,2024-11-03 06:00:00,-0.7,2,Ветер дующий с северо-запада,0.3,12,measured,0.3,,inferred shifted header,Alex,20
+Alexandrov,2024-11-03 09:00:00,-1.1,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,21
+Alexandrov,2024-11-03 12:00:00,0.2,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,22
+Alexandrov,2024-11-03 15:00:00,0.1,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,23
+Alexandrov,2024-11-03 18:00:00,-0.3,2,Ветер дующий с запада,,12,trace,Следы осадков,,inferred shifted header,Alex,24
+Alexandrov,2024-11-03 21:00:00,-1.4,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,25
+Alexandrov,2024-11-04 00:00:00,-1.6,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,26
+Alexandrov,2024-11-04 03:00:00,-2,2,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,27
+Alexandrov,2024-11-04 06:00:00,-2.2,1,Ветер дующий с востока,3,12,measured,3,,inferred shifted header,Alex,28
+Alexandrov,2024-11-04 09:00:00,-1.9,2,Ветер дующий с северо-востока,,,missing,,,inferred shifted header,Alex,29
+Alexandrov,2024-11-04 12:00:00,-1.2,3,Ветер дующий с севера,,,missing,,,inferred shifted header,Alex,30
+Alexandrov,2024-11-04 15:00:00,-1.1,3,Ветер дующий с севера,,,missing,,,inferred shifted header,Alex,31
+Alexandrov,2024-11-04 18:00:00,-4.5,0,Штиль безветрие,3,12,measured,3,,inferred shifted header,Alex,32
+Alexandrov,2024-11-04 21:00:00,-2.7,1,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,33
+Alexandrov,2024-11-05 00:00:00,-2.6,1,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,34
+Alexandrov,2024-11-05 03:00:00,-2.5,1,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,35
+Alexandrov,2024-11-05 06:00:00,-2.8,2,Ветер дующий с севера,0.4,12,measured,0.4,4,inferred shifted header,Alex,36
+Alexandrov,2024-11-05 09:00:00,-2.5,1,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,37
+Alexandrov,2024-11-05 12:00:00,-0.8,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,38
+Alexandrov,2024-11-05 15:00:00,-0.7,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,39
+Alexandrov,2024-11-05 18:00:00,-1.6,2,Ветер дующий с запада,0,12,none,Осадков нет,,inferred shifted header,Alex,40
+Alexandrov,2024-11-05 21:00:00,-1.7,1,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,41
+Alexandrov,2024-11-06 00:00:00,-2,1,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,42
+Alexandrov,2024-11-06 03:00:00,-3.7,1,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,43
+Alexandrov,2024-11-06 06:00:00,-3.1,1,Ветер дующий с запада,0,12,none,Осадков нет,1,inferred shifted header,Alex,44
+Alexandrov,2024-11-06 09:00:00,-2.1,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,45
+Alexandrov,2024-11-06 12:00:00,-1.5,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,46
+Alexandrov,2024-11-06 15:00:00,-1,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,47
+Alexandrov,2024-11-06 18:00:00,-0.5,3,Ветер дующий с юго-запада,3,12,measured,3,,inferred shifted header,Alex,48
+Alexandrov,2024-11-06 21:00:00,0.9,1,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,49
+Alexandrov,2024-11-07 00:00:00,1.1,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,50
+Alexandrov,2024-11-07 03:00:00,1.2,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,51
+Alexandrov,2024-11-07 06:00:00,1.3,2,Ветер дующий с северо-запада,0.4,12,measured,0.4,5,inferred shifted header,Alex,52
+Alexandrov,2024-11-07 09:00:00,1.8,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,53
+Alexandrov,2024-11-07 12:00:00,3,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,54
+Alexandrov,2024-11-07 15:00:00,3,1,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,55
+Alexandrov,2024-11-07 18:00:00,3,1,Ветер дующий с северо-запада,,12,trace,Следы осадков,,inferred shifted header,Alex,56
+Alexandrov,2024-11-07 21:00:00,3.7,1,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,57
+Alexandrov,2024-11-08 00:00:00,4.3,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,58
+Alexandrov,2024-11-08 03:00:00,4.4,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,59
+Alexandrov,2024-11-08 06:00:00,3.3,2,Ветер дующий с северо-запада,0.1,12,measured,0.1,,inferred shifted header,Alex,60
+Alexandrov,2024-11-08 09:00:00,2.3,2,Ветер дующий с севера,,,missing,,,inferred shifted header,Alex,61
+Alexandrov,2024-11-08 12:00:00,2.9,2,Ветер дующий с севера,,,missing,,,inferred shifted header,Alex,62
+Alexandrov,2024-11-08 15:00:00,3.5,1,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,63
+Alexandrov,2024-11-08 18:00:00,3.2,2,Ветер дующий с северо-запада,0,12,none,Осадков нет,,inferred shifted header,Alex,64
+Alexandrov,2024-11-08 21:00:00,3.1,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,65
+Alexandrov,2024-11-09 00:00:00,3.1,3,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,66
+Alexandrov,2024-11-09 03:00:00,3,3,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,67
+Alexandrov,2024-11-09 06:00:00,2.6,2,Ветер дующий с запада,0,12,none,Осадков нет,,inferred shifted header,Alex,68
+Alexandrov,2024-11-09 09:00:00,3,3,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,69
+Alexandrov,2024-11-09 12:00:00,5,3,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,70
+Alexandrov,2024-11-09 15:00:00,5.9,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,71
+Alexandrov,2024-11-09 18:00:00,6,3,Ветер дующий с северо-запада,0,12,none,Осадков нет,,inferred shifted header,Alex,72
+Alexandrov,2024-11-09 21:00:00,5.6,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,73
+Alexandrov,2024-11-10 00:00:00,5.7,1,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,74
+Alexandrov,2024-11-10 03:00:00,4.5,1,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,75
+Alexandrov,2024-11-10 06:00:00,1.6,1,Ветер дующий с северо-запада,0.5,12,measured,0.5,,inferred shifted header,Alex,76
+Alexandrov,2024-11-10 09:00:00,2.1,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,77
+Alexandrov,2024-11-10 12:00:00,2.8,2,Ветер дующий с севера,,,missing,,,inferred shifted header,Alex,78
+Alexandrov,2024-11-10 15:00:00,2.8,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,79
+Alexandrov,2024-11-10 18:00:00,2.1,2,Ветер дующий с северо-запада,0,12,none,Осадков нет,,inferred shifted header,Alex,80
+Alexandrov,2024-11-10 21:00:00,0.8,2,Ветер дующий с севера,,,missing,,,inferred shifted header,Alex,81
+Alexandrov,2024-11-11 00:00:00,-2.2,0,Штиль безветрие,,,missing,,,inferred shifted header,Alex,82
+Alexandrov,2024-11-11 03:00:00,-3.8,0,Штиль безветрие,,,missing,,,inferred shifted header,Alex,83
+Alexandrov,2024-11-11 06:00:00,-2.3,0,Штиль безветрие,,,missing,,,inferred shifted header,Alex,84
+Alexandrov,2024-11-11 09:00:00,-2.1,0,Штиль безветрие,,,missing,,,inferred shifted header,Alex,85
+Alexandrov,2024-11-11 12:00:00,-1,1,Ветер дующий с севера,,,missing,,,inferred shifted header,Alex,86
+Alexandrov,2024-11-11 15:00:00,-0.5,1,Ветер дующий с севера,,,missing,,,inferred shifted header,Alex,87
+Alexandrov,2024-11-11 18:00:00,-1,1,Ветер дующий с севера,,12,trace,Следы осадков,,inferred shifted header,Alex,88
+Alexandrov,2024-11-11 21:00:00,-1,0,Штиль безветрие,,,missing,,,inferred shifted header,Alex,89
+Alexandrov,2024-11-12 00:00:00,-0.8,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,90
+Alexandrov,2024-11-12 03:00:00,-1.2,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,91
+Alexandrov,2024-11-12 06:00:00,-1.1,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,inferred shifted header,Alex,92
+Alexandrov,2024-11-12 09:00:00,-1.2,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,93
+Alexandrov,2024-11-12 12:00:00,-0.6,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,94
+Alexandrov,2024-11-12 15:00:00,-0.3,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,95
+Alexandrov,2024-11-12 18:00:00,-0.7,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,inferred shifted header,Alex,96
+Alexandrov,2024-11-12 21:00:00,-0.7,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,97
+Alexandrov,2024-11-13 00:00:00,-0.5,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,98
+Alexandrov,2024-11-13 03:00:00,-0.3,1,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,99
+Alexandrov,2024-11-13 06:00:00,0.1,2,Ветер дующий с запада,0.3,12,measured,0.3,0,inferred shifted header,Alex,100
+Alexandrov,2024-11-13 09:00:00,0.2,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,101
+Alexandrov,2024-11-13 12:00:00,1.1,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,102
+Alexandrov,2024-11-13 15:00:00,1.7,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,103
+Alexandrov,2024-11-13 18:00:00,0.9,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,inferred shifted header,Alex,104
+Alexandrov,2024-11-13 21:00:00,0.3,1,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,105
+Alexandrov,2024-11-14 00:00:00,0,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,106
+Alexandrov,2024-11-14 03:00:00,-0.8,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,107
+Alexandrov,2024-11-14 06:00:00,-1.3,3,Ветер дующий с юго-запада,0.6,12,measured,0.6,1,inferred shifted header,Alex,108
+Alexandrov,2024-11-14 09:00:00,-1.5,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,109
+Alexandrov,2024-11-14 12:00:00,-0.6,4,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,110
+Alexandrov,2024-11-14 15:00:00,-0.6,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,111
+Alexandrov,2024-11-14 18:00:00,-0.7,3,Ветер дующий с юго-запада,,12,trace,Следы осадков,,inferred shifted header,Alex,112
+Alexandrov,2024-11-14 21:00:00,-1,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,113
+Alexandrov,2024-11-15 00:00:00,-1.2,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,114
+Alexandrov,2024-11-15 03:00:00,-1.2,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,115
+Alexandrov,2024-11-15 06:00:00,-1.7,2,Ветер дующий с юга,0.5,12,measured,0.5,1,inferred shifted header,Alex,116
+Alexandrov,2024-11-15 09:00:00,-1.3,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,117
+Alexandrov,2024-11-15 12:00:00,0,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,118
+Alexandrov,2024-11-15 15:00:00,0.1,1,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,119
+Alexandrov,2024-11-15 18:00:00,-0.4,2,Ветер дующий с запада,2,12,measured,2,,inferred shifted header,Alex,120
+Alexandrov,2024-11-15 21:00:00,-1.4,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,121
+Alexandrov,2024-11-16 00:00:00,-0.7,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,122
+Alexandrov,2024-11-16 03:00:00,-0.3,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,123
+Alexandrov,2024-11-16 06:00:00,0.1,3,Ветер дующий с юго-запада,,12,trace,Следы осадков,,inferred shifted header,Alex,124
+Alexandrov,2024-11-16 09:00:00,0.5,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,125
+Alexandrov,2024-11-16 12:00:00,1.8,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,126
+Alexandrov,2024-11-16 15:00:00,3.1,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,127
+Alexandrov,2024-11-16 18:00:00,3.9,3,Ветер дующий с юго-запада,0.3,12,measured,0.3,,inferred shifted header,Alex,128
+Alexandrov,2024-11-16 21:00:00,4.6,4,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,129
+Alexandrov,2024-11-17 00:00:00,4.7,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,130
+Alexandrov,2024-11-17 03:00:00,4.6,4,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,131
+Alexandrov,2024-11-17 06:00:00,4.9,4,Ветер дующий с юго-запада,,12,trace,Следы осадков,,inferred shifted header,Alex,132
+Alexandrov,2024-11-17 09:00:00,5.1,4,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,133
+Alexandrov,2024-11-17 12:00:00,5.7,4,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,134
+Alexandrov,2024-11-17 15:00:00,5.7,4,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,135
+Alexandrov,2024-11-17 18:00:00,4.2,3,Ветер дующий с юга,0,12,none,Осадков нет,,inferred shifted header,Alex,136
+Alexandrov,2024-11-17 21:00:00,4.3,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,137
+Alexandrov,2024-11-18 00:00:00,4,4,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,138
+Alexandrov,2024-11-18 03:00:00,3.2,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,139
+Alexandrov,2024-11-18 06:00:00,2.7,3,Ветер дующий с юга,1,12,measured,1,,inferred shifted header,Alex,140
+Alexandrov,2024-11-18 09:00:00,3.4,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,141
+Alexandrov,2024-11-18 12:00:00,3.9,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,142
+Alexandrov,2024-11-18 15:00:00,3.6,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,143
+Alexandrov,2024-11-18 18:00:00,3,3,Ветер дующий с юга,1,12,measured,1,,inferred shifted header,Alex,144
+Alexandrov,2024-11-18 21:00:00,2.9,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,145
+Alexandrov,2024-11-19 00:00:00,2.9,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,146
+Alexandrov,2024-11-19 03:00:00,3.1,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,147
+Alexandrov,2024-11-19 06:00:00,2.8,3,Ветер дующий с юга,0,12,none,Осадков нет,,inferred shifted header,Alex,148
+Alexandrov,2024-11-19 09:00:00,2.2,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,149
+Alexandrov,2024-11-19 12:00:00,1.3,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,150
+Alexandrov,2024-11-19 15:00:00,2.1,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,151
+Alexandrov,2024-11-19 18:00:00,1.5,3,Ветер дующий с юго-запада,5,12,measured,5,,inferred shifted header,Alex,152
+Alexandrov,2024-11-19 21:00:00,1.5,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,153
+Alexandrov,2024-11-20 00:00:00,1.1,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,154
+Alexandrov,2024-11-20 03:00:00,0.2,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,155
+Alexandrov,2024-11-20 06:00:00,-0.3,3,Ветер дующий с юга,1,12,measured,1,,inferred shifted header,Alex,156
+Alexandrov,2024-11-20 09:00:00,-0.5,4,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,157
+Alexandrov,2024-11-20 12:00:00,-0.1,4,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,158
+Alexandrov,2024-11-20 15:00:00,0.9,4,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,159
+Alexandrov,2024-11-20 18:00:00,2,4,Ветер дующий с юга,2,12,measured,2,,inferred shifted header,Alex,160
+Alexandrov,2024-11-20 21:00:00,4.4,4,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,161
+Alexandrov,2024-11-21 00:00:00,4.2,5,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,162
+Alexandrov,2024-11-21 03:00:00,4.3,5,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,163
+Alexandrov,2024-11-21 06:00:00,5.2,6,Ветер дующий с юга,0,12,none,Осадков нет,,inferred shifted header,Alex,164
+Alexandrov,2024-11-21 09:00:00,6,6,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,165
+Alexandrov,2024-11-21 12:00:00,6.1,5,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,166
+Alexandrov,2024-11-21 15:00:00,5.9,6,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,167
+Alexandrov,2024-11-21 18:00:00,7,6,Ветер дующий с юга,6,12,measured,6,,inferred shifted header,Alex,168
+Alexandrov,2024-11-21 21:00:00,7.4,6,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,169
+Alexandrov,2024-11-22 00:00:00,8.2,8,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,170
+Alexandrov,2024-11-22 03:00:00,1.1,4,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,171
+Alexandrov,2024-11-22 06:00:00,1,3,Ветер дующий с запада,24,24,measured,24,,inferred shifted header,Alex,172
+Alexandrov,2024-11-22 09:00:00,0.2,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,173
+Alexandrov,2024-11-22 12:00:00,0.3,4,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,174
+Alexandrov,2024-11-22 15:00:00,0.1,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,175
+Alexandrov,2024-11-22 18:00:00,-0.4,3,Ветер дующий с юга,,12,trace,Следы осадков,,inferred shifted header,Alex,176
+Alexandrov,2024-11-22 21:00:00,-1.3,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,177
+Alexandrov,2024-11-23 00:00:00,-1.1,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,178
+Alexandrov,2024-11-23 03:00:00,-0.8,3,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,179
+Alexandrov,2024-11-23 06:00:00,-0.3,3,Ветер дующий с юго-востока,0,12,none,Осадков нет,,inferred shifted header,Alex,180
+Alexandrov,2024-11-23 09:00:00,0.2,3,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,181
+Alexandrov,2024-11-23 12:00:00,-0.1,2,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,182
+Alexandrov,2024-11-23 15:00:00,0.3,1,Ветер дующий с востока,,,missing,,,inferred shifted header,Alex,183
+Alexandrov,2024-11-23 18:00:00,0,1,Ветер дующий с севера,7,12,measured,7,,inferred shifted header,Alex,184
+Alexandrov,2024-11-23 21:00:00,-0.1,0,Штиль безветрие,,,missing,,,inferred shifted header,Alex,185
+Alexandrov,2024-11-24 00:00:00,-0.5,0,Штиль безветрие,,,missing,,,inferred shifted header,Alex,186
+Alexandrov,2024-11-24 03:00:00,-0.9,0,Штиль безветрие,,,missing,,,inferred shifted header,Alex,187
+Alexandrov,2024-11-24 06:00:00,-1.9,0,Штиль безветрие,4,12,measured,4,4,inferred shifted header,Alex,188
+Alexandrov,2024-11-24 09:00:00,-3.5,0,Штиль безветрие,,,missing,,,inferred shifted header,Alex,189
+Alexandrov,2024-11-24 12:00:00,-3.2,0,Штиль безветрие,,,missing,,,inferred shifted header,Alex,190
+Alexandrov,2024-11-24 15:00:00,-2.1,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,191
+Alexandrov,2024-11-24 18:00:00,-3.6,1,Ветер дующий с запада,0,12,none,Осадков нет,,inferred shifted header,Alex,192
+Alexandrov,2024-11-24 21:00:00,-2.8,1,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,193
+Alexandrov,2024-11-25 00:00:00,-2.9,1,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,194
+Alexandrov,2024-11-25 03:00:00,-2.5,1,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,195
+Alexandrov,2024-11-25 06:00:00,-2.5,1,Ветер дующий с северо-запада,0,12,none,Осадков нет,4,inferred shifted header,Alex,196
+Alexandrov,2024-11-25 09:00:00,-3.1,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,197
+Alexandrov,2024-11-25 12:00:00,-3.9,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,198
+Alexandrov,2024-11-25 15:00:00,-4.1,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,199
+Alexandrov,2024-11-25 18:00:00,-4.5,3,Ветер дующий с юга,0,12,none,Осадков нет,,inferred shifted header,Alex,200
+Alexandrov,2024-11-25 21:00:00,-4,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,201
+Alexandrov,2024-11-26 00:00:00,-3.8,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,202
+Alexandrov,2024-11-26 03:00:00,-3.8,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,203
+Alexandrov,2024-11-26 06:00:00,-3.7,3,Ветер дующий с юга,0,12,none,Осадков нет,4,inferred shifted header,Alex,204
+Alexandrov,2024-11-26 09:00:00,-3.5,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,205
+Alexandrov,2024-11-26 12:00:00,-2.5,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,206
+Alexandrov,2024-11-26 15:00:00,0.2,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,207
+Alexandrov,2024-11-26 18:00:00,-3.8,3,Ветер дующий с юга,0,12,none,Осадков нет,,inferred shifted header,Alex,208
+Alexandrov,2024-11-26 21:00:00,-6.9,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,209
+Alexandrov,2024-11-27 00:00:00,-7.1,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,210
+Alexandrov,2024-11-27 03:00:00,-6.6,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,211
+Alexandrov,2024-11-27 06:00:00,-6,3,Ветер дующий с юга,0,12,none,Осадков нет,4,inferred shifted header,Alex,212
+Alexandrov,2024-11-27 09:00:00,-5.8,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,213
+Alexandrov,2024-11-27 12:00:00,-4.5,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,214
+Alexandrov,2024-11-27 15:00:00,-4,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,215
+Alexandrov,2024-11-27 18:00:00,-4.2,2,Ветер дующий с юга,0,12,none,Осадков нет,,inferred shifted header,Alex,216
+Alexandrov,2024-11-27 21:00:00,-4.1,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,217
+Alexandrov,2024-11-28 00:00:00,-4.2,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,218
+Alexandrov,2024-11-28 03:00:00,-3.9,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,219
+Alexandrov,2024-11-28 06:00:00,-3.7,0,Штиль безветрие,0,12,none,Осадков нет,4,inferred shifted header,Alex,220
+Alexandrov,2024-11-28 09:00:00,-3.5,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,221
+Alexandrov,2024-11-28 12:00:00,-3.1,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,222
+Alexandrov,2024-11-28 15:00:00,-2.9,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,223
+Alexandrov,2024-11-28 18:00:00,-2.9,0,Штиль безветрие,0.5,12,measured,0.5,,inferred shifted header,Alex,224
+Alexandrov,2024-11-28 21:00:00,-2.7,1,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,225
+Alexandrov,2024-11-29 00:00:00,-2.8,1,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,226
+Alexandrov,2024-11-29 03:00:00,-2.8,0,Штиль безветрие,,,missing,,,inferred shifted header,Alex,227
+Alexandrov,2024-11-29 06:00:00,-2.9,0,Штиль безветрие,0.5,12,measured,0.5,5,inferred shifted header,Alex,228
+Alexandrov,2024-11-29 09:00:00,-2,1,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,229
+Alexandrov,2024-11-29 12:00:00,-0.4,1,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,230
+Alexandrov,2024-11-29 15:00:00,0.3,1,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,231
+Alexandrov,2024-11-29 18:00:00,0.4,1,Ветер дующий с юго-запада,0,12,none,Осадков нет,,inferred shifted header,Alex,232
+Alexandrov,2024-11-29 21:00:00,0.4,1,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,233
+Alexandrov,2024-11-30 00:00:00,0.3,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,234
+Alexandrov,2024-11-30 03:00:00,0.1,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,235
+Alexandrov,2024-11-30 06:00:00,0.2,2,Ветер дующий с запада,0,12,none,Осадков нет,4,inferred shifted header,Alex,236
+Alexandrov,2024-11-30 09:00:00,0.3,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,237
+Alexandrov,2024-11-30 12:00:00,0.4,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,238
+Alexandrov,2024-11-30 15:00:00,0.5,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,239
+Alexandrov,2024-11-30 18:00:00,0.4,2,Ветер дующий с запада,0.4,12,measured,0.4,,inferred shifted header,Alex,240
+Alexandrov,2024-11-30 21:00:00,0.1,1,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,241
+Alexandrov,2024-12-01 00:00:00,0,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,242
+Alexandrov,2024-12-01 03:00:00,-0.2,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,243
+Alexandrov,2024-12-01 06:00:00,0.2,3,Ветер дующий с юго-запада,0.7,12,measured,0.7,3,inferred shifted header,Alex,244
+Alexandrov,2024-12-01 09:00:00,0.3,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,245
+Alexandrov,2024-12-01 12:00:00,1,3,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,246
+Alexandrov,2024-12-01 15:00:00,1.2,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,247
+Alexandrov,2024-12-01 18:00:00,1.2,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,inferred shifted header,Alex,248
+Alexandrov,2024-12-01 21:00:00,1.1,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,249
+Alexandrov,2024-12-02 00:00:00,0.9,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,250
+Alexandrov,2024-12-02 03:00:00,0.6,2,Ветер дующий с западо-юго-запада,,,missing,,,inferred shifted header,Alex,251
+Alexandrov,2024-12-02 06:00:00,0.4,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,252
+Alexandrov,2024-12-02 09:00:00,0,2,Ветер дующий с юго-юго-запада,,,missing,,,inferred shifted header,Alex,253
+Alexandrov,2024-12-02 12:00:00,0.4,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,254
+Alexandrov,2024-12-02 15:00:00,0,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,255
+Alexandrov,2024-12-02 18:00:00,-0.8,3,Ветер дующий с юго-запада,0,12,none,Осадков нет,,inferred shifted header,Alex,256
+Alexandrov,2024-12-02 21:00:00,-1.5,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,257
+Alexandrov,2024-12-03 00:00:00,-1.6,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,258
+Alexandrov,2024-12-03 03:00:00,-0.9,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,259
+Alexandrov,2024-12-03 06:00:00,-0.4,3,Ветер дующий с юго-запада,0,12,none,Осадков нет,2,inferred shifted header,Alex,260
+Alexandrov,2024-12-03 09:00:00,-0.2,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,261
+Alexandrov,2024-12-03 12:00:00,-0.2,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,262
+Alexandrov,2024-12-03 15:00:00,-0.1,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,263
+Alexandrov,2024-12-03 18:00:00,-0.1,2,Ветер дующий с юга,0.4,12,measured,0.4,,inferred shifted header,Alex,264
+Alexandrov,2024-12-03 21:00:00,-0.1,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,265
+Alexandrov,2024-12-04 00:00:00,0.1,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,266
+Alexandrov,2024-12-04 03:00:00,0,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,267
+Alexandrov,2024-12-04 06:00:00,-0.4,3,Ветер дующий с юго-запада,0.6,12,measured,0.6,1,inferred shifted header,Alex,268
+Alexandrov,2024-12-04 09:00:00,-0.6,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,269
+Alexandrov,2024-12-04 12:00:00,0.1,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,270
+Alexandrov,2024-12-04 15:00:00,-1.5,2,Ветер дующий с северо-северо-запада,,,missing,,,inferred shifted header,Alex,271
+Alexandrov,2024-12-04 18:00:00,-4.4,1,Ветер дующий с севера,0.8,12,measured,0.8,,inferred shifted header,Alex,272
+Alexandrov,2024-12-04 21:00:00,-5.4,0,Штиль безветрие,,,missing,,,inferred shifted header,Alex,273
+Alexandrov,2024-12-05 00:00:00,-7.6,0,Штиль безветрие,,,missing,,,inferred shifted header,Alex,274
+Alexandrov,2024-12-05 03:00:00,-9.7,0,Штиль безветрие,,,missing,,,inferred shifted header,Alex,275
+Alexandrov,2024-12-05 06:00:00,-10.5,1,Ветер дующий с северо-востока,0,12,none,Осадков нет,1,inferred shifted header,Alex,276
+Alexandrov,2024-12-05 09:00:00,,0,Штиль безветрие,,,missing,,,inferred shifted header,Alex,277
+Alexandrov,2024-12-05 12:00:00,-6.4,1,Ветер дующий с востока,,,missing,,,inferred shifted header,Alex,278
+Alexandrov,2024-12-05 15:00:00,-6.9,1,Ветер дующий с востока,,,missing,,,inferred shifted header,Alex,279
+Alexandrov,2024-12-05 18:00:00,-6.6,1,Ветер дующий с юга,0,12,none,Осадков нет,,inferred shifted header,Alex,280
+Alexandrov,2024-12-05 21:00:00,-6.7,2,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,281
+Alexandrov,2024-12-06 00:00:00,-6.1,1,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,282
+Alexandrov,2024-12-06 03:00:00,-6.3,2,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,283
+Alexandrov,2024-12-06 06:00:00,-6.7,3,Ветер дующий с юго-востока,0,12,none,Осадков нет,1,inferred shifted header,Alex,284
+Alexandrov,2024-12-06 09:00:00,-7.6,3,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,285
+Alexandrov,2024-12-06 12:00:00,-6.7,2,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,286
+Alexandrov,2024-12-06 15:00:00,-6.5,2,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,287
+Alexandrov,2024-12-06 18:00:00,-6.3,2,Ветер дующий с юго-востока,0,12,none,Осадков нет,,inferred shifted header,Alex,288
+Alexandrov,2024-12-06 21:00:00,-5.9,2,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,289
+Alexandrov,2024-12-07 00:00:00,-5.8,3,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,290
+Alexandrov,2024-12-07 03:00:00,-5.6,3,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,291
+Alexandrov,2024-12-07 06:00:00,-5.5,2,Ветер дующий с юго-востока,,12,trace,Следы осадков,1,inferred shifted header,Alex,292
+Alexandrov,2024-12-07 09:00:00,-5.3,2,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,293
+Alexandrov,2024-12-07 12:00:00,-4.9,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,294
+Alexandrov,2024-12-07 15:00:00,-4.7,3,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,295
+Alexandrov,2024-12-07 18:00:00,-4.6,3,Ветер дующий с юго-востока,3,12,measured,3,,inferred shifted header,Alex,296
+Alexandrov,2024-12-07 21:00:00,-4.1,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,297
+Alexandrov,2024-12-08 00:00:00,-3.4,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,298
+Alexandrov,2024-12-08 03:00:00,-3.3,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,299
+Alexandrov,2024-12-08 06:00:00,-3.6,3,Ветер дующий с юга,7,12,measured,7,9,inferred shifted header,Alex,300
+Alexandrov,2024-12-08 09:00:00,-3.7,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,301
+Alexandrov,2024-12-08 12:00:00,-3.6,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,302
+Alexandrov,2024-12-08 15:00:00,-4.2,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,303
+Alexandrov,2024-12-08 18:00:00,-5,2,Ветер дующий с юга,7,12,measured,7,,inferred shifted header,Alex,304
+Alexandrov,2024-12-08 21:00:00,-4.9,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,305
+Alexandrov,2024-12-09 00:00:00,-4.5,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,306
+Alexandrov,2024-12-09 03:00:00,-4,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,307
+Alexandrov,2024-12-09 06:00:00,-3.5,1,Ветер дующий с юга,3,12,measured,3,15,inferred shifted header,Alex,308
+Alexandrov,2024-12-09 09:00:00,-3.3,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,309
+Alexandrov,2024-12-09 12:00:00,-2.5,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,310
+Alexandrov,2024-12-09 15:00:00,-2.2,1,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,311
+Alexandrov,2024-12-09 18:00:00,-2.5,1,Ветер дующий с запада,6,12,measured,6,,inferred shifted header,Alex,312
+Alexandrov,2024-12-09 21:00:00,-2.9,0,Штиль безветрие,,,missing,,,inferred shifted header,Alex,313
+Alexandrov,2024-12-10 00:00:00,-3,1,Ветер дующий с севера,,,missing,,,inferred shifted header,Alex,314
+Alexandrov,2024-12-10 03:00:00,-3.8,1,Ветер дующий с севера,,,missing,,,inferred shifted header,Alex,315
+Alexandrov,2024-12-10 06:00:00,-4.4,0,Штиль безветрие,0.5,12,measured,0.5,17,inferred shifted header,Alex,316
+Alexandrov,2024-12-10 09:00:00,-4.8,1,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,317
+Alexandrov,2024-12-10 12:00:00,-3.9,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,318
+Alexandrov,2024-12-10 15:00:00,-3.6,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,319
+Alexandrov,2024-12-10 18:00:00,-4.3,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,320
+Alexandrov,2024-12-10 21:00:00,-5.1,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,321
+Alexandrov,2024-12-11 00:00:00,-5.7,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,322
+Alexandrov,2024-12-11 03:00:00,-5.3,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,323
+Alexandrov,2024-12-11 06:00:00,-4.9,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,21,inferred shifted header,Alex,324
+Alexandrov,2024-12-11 09:00:00,-6.1,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,325
+Alexandrov,2024-12-11 12:00:00,-5.7,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,326
+Alexandrov,2024-12-11 15:00:00,-5.1,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,327
+Alexandrov,2024-12-11 18:00:00,-4.3,2,Ветер дующий с юго-запада,0,12,none,Осадков нет,,inferred shifted header,Alex,328
+Alexandrov,2024-12-11 21:00:00,-3.1,1,Ветер дующий с западо-северо-запада,,,missing,,,inferred shifted header,Alex,329
+Alexandrov,2024-12-12 00:00:00,-2.2,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,330
+Alexandrov,2024-12-12 03:00:00,-2.8,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,331
+Alexandrov,2024-12-12 06:00:00,-3.1,1,Ветер дующий с северо-запада,,12,trace,Следы осадков,21,inferred shifted header,Alex,332
+Alexandrov,2024-12-12 09:00:00,-3.1,2,Ветер дующий с западо-северо-запада,,,missing,,,inferred shifted header,Alex,333
+Alexandrov,2024-12-12 12:00:00,-2.8,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,334
+Alexandrov,2024-12-12 15:00:00,-3.1,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,335
+Alexandrov,2024-12-12 18:00:00,-3.7,2,Ветер дующий с запада,0.7,12,measured,0.7,,inferred shifted header,Alex,336
+Alexandrov,2024-12-12 21:00:00,-5.3,1,Ветер дующий с западо-северо-запада,,,missing,,,inferred shifted header,Alex,337
+Alexandrov,2024-12-13 00:00:00,-5.3,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,338
+Alexandrov,2024-12-13 03:00:00,-6.3,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,339
+Alexandrov,2024-12-13 06:00:00,-6.4,3,Ветер дующий с северо-запада,0.9,12,measured,0.9,24,inferred shifted header,Alex,340
+Alexandrov,2024-12-13 09:00:00,-7,3,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,341
+Alexandrov,2024-12-13 12:00:00,-6.8,3,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,342
+Alexandrov,2024-12-13 15:00:00,-7.5,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,343
+Alexandrov,2024-12-13 18:00:00,-8.1,3,Ветер дующий с северо-запада,0.7,12,measured,0.7,,inferred shifted header,Alex,344
+Alexandrov,2024-12-13 21:00:00,-9.4,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,345
+Alexandrov,2024-12-14 00:00:00,-10.8,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,346
+Alexandrov,2024-12-14 03:00:00,-11.7,1,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,347
+Alexandrov,2024-12-14 06:00:00,-10.6,2,Ветер дующий с юго-запада,0.2,12,measured,0.2,26,inferred shifted header,Alex,348
+Alexandrov,2024-12-14 09:00:00,-10.3,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,349
+Alexandrov,2024-12-14 12:00:00,-9.1,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,350
+Alexandrov,2024-12-14 15:00:00,-8.6,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,351
+Alexandrov,2024-12-14 18:00:00,-12.6,0,Штиль безветрие,0.5,12,measured,0.5,,inferred shifted header,Alex,352
+Alexandrov,2024-12-14 21:00:00,-9.2,2,Ветер дующий с юго-юго-востока,,,missing,,,inferred shifted header,Alex,353
+Alexandrov,2024-12-15 00:00:00,-7.7,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,354
+Alexandrov,2024-12-15 03:00:00,-6.2,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,355
+Alexandrov,2024-12-15 06:00:00,-5.6,3,Ветер дующий с юга,4,12,measured,4,27,inferred shifted header,Alex,356
+Alexandrov,2024-12-15 09:00:00,-5.9,2,Ветер дующий с юго-юго-запада,,,missing,,,inferred shifted header,Alex,357
+Alexandrov,2024-12-15 12:00:00,-5.8,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,358
+Alexandrov,2024-12-15 15:00:00,-5.4,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,359
+Alexandrov,2024-12-15 18:00:00,-5.6,2,Ветер дующий с юга,0.9,12,measured,0.9,,inferred shifted header,Alex,360
+Alexandrov,2024-12-15 21:00:00,-5.2,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,361
+Alexandrov,2024-12-16 00:00:00,-4.3,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,362
+Alexandrov,2024-12-16 03:00:00,-3.4,2,Ветер дующий с юго-юго-запада,,,missing,,,inferred shifted header,Alex,363
+Alexandrov,2024-12-16 06:00:00,-2.1,2,Ветер дующий с юго-запада,1,12,measured,1,28,inferred shifted header,Alex,364
+Alexandrov,2024-12-16 09:00:00,-2.2,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,365
+Alexandrov,2024-12-16 12:00:00,-2.6,2,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,366
+Alexandrov,2024-12-16 15:00:00,-2.6,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,367
+Alexandrov,2024-12-16 18:00:00,-2.9,3,Ветер дующий с юга,0.8,12,measured,0.8,,inferred shifted header,Alex,368
+Alexandrov,2024-12-16 21:00:00,-3.1,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,369
+Alexandrov,2024-12-17 00:00:00,-2.7,3,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,370
+Alexandrov,2024-12-17 03:00:00,-2.1,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,371
+Alexandrov,2024-12-17 06:00:00,-1.3,2,Ветер дующий с запада,4,12,measured,4,30,inferred shifted header,Alex,372
+Alexandrov,2024-12-17 09:00:00,-0.8,3,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,373
+Alexandrov,2024-12-17 12:00:00,-0.9,2,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,374
+Alexandrov,2024-12-17 15:00:00,-1.2,3,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,375
+Alexandrov,2024-12-17 18:00:00,-5.1,2,Ветер дующий с севера,2,12,measured,2,,inferred shifted header,Alex,376
+Alexandrov,2024-12-17 21:00:00,-7.4,2,Ветер дующий с западо-северо-запада,,,missing,,,inferred shifted header,Alex,377
+Alexandrov,2024-12-18 00:00:00,-10.3,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,378
+Alexandrov,2024-12-18 03:00:00,-11,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,379
+Alexandrov,2024-12-18 06:00:00,-11.8,3,Ветер дующий с северо-запада,0.9,12,measured,0.9,33,inferred shifted header,Alex,380
+Alexandrov,2024-12-18 09:00:00,-11,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,381
+Alexandrov,2024-12-18 12:00:00,-10.7,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,382
+Alexandrov,2024-12-18 15:00:00,-11.1,3,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,383
+Alexandrov,2024-12-18 18:00:00,-11.5,2,Ветер дующий с северо-запада,0.7,12,measured,0.7,,inferred shifted header,Alex,384
+Alexandrov,2024-12-18 21:00:00,-13.9,2,Ветер дующий с западо-северо-запада,,,missing,,,inferred shifted header,Alex,385
+Alexandrov,2024-12-19 00:00:00,-14.1,1,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,386
+Alexandrov,2024-12-19 03:00:00,-16.2,2,Ветер дующий с северо-запада,,,missing,,,inferred shifted header,Alex,387
+Alexandrov,2024-12-19 06:00:00,-17.5,1,Ветер дующий с запада,0.3,12,measured,0.3,34,inferred shifted header,Alex,388
+Alexandrov,2024-12-19 09:00:00,-19.2,1,Ветер дующий с юго-юго-запада,,,missing,,,inferred shifted header,Alex,389
+Alexandrov,2024-12-19 12:00:00,-17.4,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,390
+Alexandrov,2024-12-19 15:00:00,-13.4,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,391
+Alexandrov,2024-12-19 18:00:00,-12,3,Ветер дующий с юга,0,12,none,Осадков нет,,inferred shifted header,Alex,392
+Alexandrov,2024-12-19 21:00:00,-10.4,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,393
+Alexandrov,2024-12-20 00:00:00,-9.3,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,394
+Alexandrov,2024-12-20 03:00:00,-7.4,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,395
+Alexandrov,2024-12-20 06:00:00,-5.6,3,Ветер дующий с юга,0.7,12,measured,0.7,30,inferred shifted header,Alex,396
+Alexandrov,2024-12-20 09:00:00,-3.7,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,397
+Alexandrov,2024-12-20 12:00:00,-0.8,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,398
+Alexandrov,2024-12-20 15:00:00,0.8,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,399
+Alexandrov,2024-12-20 18:00:00,1.6,4,Ветер дующий с юга,1,12,measured,1,,inferred shifted header,Alex,400
+Alexandrov,2024-12-20 21:00:00,1.6,4,Ветер дующий с юго-юго-запада,,,missing,,,inferred shifted header,Alex,401
+Alexandrov,2024-12-21 00:00:00,1.5,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,402
+Alexandrov,2024-12-21 03:00:00,0.6,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,403
+Alexandrov,2024-12-21 06:00:00,0.5,3,Ветер дующий с юго-запада,4,12,measured,4,28,inferred shifted header,Alex,404
+Alexandrov,2024-12-21 09:00:00,0.8,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,405
+Alexandrov,2024-12-21 12:00:00,1.2,4,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,406
+Alexandrov,2024-12-21 15:00:00,-0.2,3,Ветер дующий с запада,,,missing,,,inferred shifted header,Alex,407
+Alexandrov,2024-12-21 18:00:00,-2.1,1,Ветер дующий с юго-запада,0.4,12,measured,0.4,,inferred shifted header,Alex,408
+Alexandrov,2024-12-21 21:00:00,-5,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,409
+Alexandrov,2024-12-22 00:00:00,-6.4,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,410
+Alexandrov,2024-12-22 03:00:00,-7.9,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,411
+Alexandrov,2024-12-22 06:00:00,-5.3,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,412
+Alexandrov,2024-12-22 09:00:00,-6.2,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,413
+Alexandrov,2024-12-22 12:00:00,-4.1,3,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,414
+Alexandrov,2024-12-22 15:00:00,-3.1,4,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,415
+Alexandrov,2024-12-22 18:00:00,-3.4,3,Ветер дующий с юга,0,12,none,Осадков нет,,inferred shifted header,Alex,416
+Alexandrov,2024-12-22 21:00:00,-5.3,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,417
+Alexandrov,2024-12-23 00:00:00,-4.3,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,418
+Alexandrov,2024-12-23 03:00:00,-3.9,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,419
+Alexandrov,2024-12-23 06:00:00,-4.7,2,Ветер дующий с юга,0,12,none,Осадков нет,25,inferred shifted header,Alex,420
+Alexandrov,2024-12-23 09:00:00,-5.3,3,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,421
+Alexandrov,2024-12-23 12:00:00,-4.8,2,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,422
+Alexandrov,2024-12-23 15:00:00,-3.6,1,Ветер дующий с востока,,,missing,,,inferred shifted header,Alex,423
+Alexandrov,2024-12-23 18:00:00,-3.2,1,Ветер дующий с юго-востока,0,12,none,Осадков нет,,inferred shifted header,Alex,424
+Alexandrov,2024-12-23 21:00:00,-2.3,0,Штиль безветрие,,,missing,,,inferred shifted header,Alex,425
+Alexandrov,2024-12-24 00:00:00,-1.9,0,Штиль безветрие,,,missing,,,inferred shifted header,Alex,426
+Alexandrov,2024-12-24 03:00:00,-1.2,1,Ветер дующий с востока,,,missing,,,inferred shifted header,Alex,427
+Alexandrov,2024-12-24 06:00:00,-0.7,1,Ветер дующий с юго-востока,,,missing,,,inferred shifted header,Alex,428
+Alexandrov,2024-12-24 09:00:00,-0.5,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,429
+Alexandrov,2024-12-24 12:00:00,-0.2,1,Ветер дующий с юго-юго-востока,,,missing,,,inferred shifted header,Alex,430
+Alexandrov,2024-12-24 15:00:00,-0.1,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,431
+Alexandrov,2024-12-24 18:00:00,-0.2,1,Ветер дующий с юга,0.4,12,measured,0.4,,inferred shifted header,Alex,432
+Alexandrov,2024-12-24 21:00:00,-0.3,1,Ветер дующий с юга,,,missing,,,inferred shifted header,Alex,433
+Alexandrov,2024-12-25 00:00:00,-0.3,1,Ветер дующий с юго-запада,,,missing,,,inferred shifted header,Alex,434
