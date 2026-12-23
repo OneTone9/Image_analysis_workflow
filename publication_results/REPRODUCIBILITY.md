@@ -19,6 +19,7 @@ python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r publication_results/requirements-analysis.txt
 python all_sites_analysis.py
+python tests/check_publication_results.py
 ```
 On Windows activate with `.venv\\Scripts\\activate`. The inputs are the three manually annotated JPEGs in `Data samples/`, not unannotated scans. Inspect `results/<site>/detection_check.png`. Compare the numerical outputs with the archived CSVs (allow small floating-point differences). This snapshot was independently checked by recomputing the descriptive statistics, nearest-neighbour distances, all 20 Ripley radii, 999 CSR simulations and global p-values from the artifact feature coordinates and areas.
 
@@ -26,3 +27,21 @@ On Windows activate with `.venv\\Scripts\\activate`. The inputs are the three ma
 Each circular plot has nominal area π × 3² = 28.27 m². Components are included by centroid; area is the entire included component, not a clipped border area. KDE is descriptive and uncorrected; intensity has units features/m². Ripley L uses translation correction and conditional uniform simulations (n fixed, seed 20261221, 999 draws, radii 0.05–1.00 m). Pointwise 95% envelopes are not simultaneous. The separate global p-value compares mean squared departure from L(r)=r over the radius grid. It is an exploratory within-plot test, not a test of replicated site effects. Finite feature extent, annotation subjectivity, scale distortion and non-overlap can affect apparent pattern. The slope is not included in point-pattern inference.
 
 Recovered meteorological observations and four snow-pit profiles (23 December 2024) are archived separately in [`../observational_data/`](../observational_data/). See the data README for source reconciliation, corrections, gaps, and limitations; the original Pushkino snow-depth series, individual column sampling records and paired ruler measurements are not included. Do not treat reported manuscript summaries as raw observations. The analysis and data snapshot is unchanged. Current licensing is documented in [LICENSE](../LICENSE) and [LICENSE-DATA.md](../LICENSE-DATA.md); third-party RP5 records are excluded from those licenses.
+
+
+## Publication release maintenance
+
+The v1.0.0 code-quality update preserves all processing settings, estimators,
+random seeds, output columns and figure styles. The script now exposes optional
+input and output paths, named constants, clearer errors and function descriptions.
+The automated check compares every generated CSV against this frozen snapshot
+using relative tolerance 1e-10 and absolute tolerance 1e-12 and checks that all
+ten PNG figures are readable. The CI workflow runs the analysis and regression
+check on main and on pull requests into main. No archived result was replaced.
+
+Local release verification on 23 December 2026 used Python 3.12.16,
+NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0, Matplotlib 3.10.8 and Pillow
+13.0.0. With the same exact GitHub image inputs, all 13 CSVs and ten PNGs
+were byte-for-byte identical before and after the code-quality update.
+All 13 CSVs also matched the frozen publication CSVs within the regression
+tolerances. The archived Python 3.11 CI dependency specification is retained.
